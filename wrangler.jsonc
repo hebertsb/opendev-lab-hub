@@ -6,5 +6,11 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "AUTH_KV",
+      "id": "414df77fddd94df980bfb7fe1a2619f6"
+    }
+  ]
 }

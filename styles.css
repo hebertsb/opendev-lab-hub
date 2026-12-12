@@ -1166,11 +1166,41 @@ body[data-theme="obsidian-neon"] .site-footer {
   padding: 22px clamp(16px, 3vw, 40px);
   display: flex;
   justify-content: space-between;
+  align-items: center;
   flex-wrap: wrap;
   gap: 12px;
   font-size: 0.86rem;
   color: var(--ink-soft);
   font-weight: 600;
+}
+
+.footer-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-admin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 0.76rem;
+  font-weight: 700;
+  opacity: 0.72;
+  transition: opacity 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-admin-btn:hover {
+  opacity: 1;
+  color: var(--ink);
+  border-color: var(--active-accent);
 }
 
 /* ENTRADAS ORQUESTADAS */

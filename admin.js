@@ -1,273 +1,318 @@
 (function () {
-  const STORAGE_KEY = "opendev_lab_admin_conn_v1";
-
   const PALETTES = [
-    {
-      id: "cobalto-cian",
-      name: "Cobalto & Cian",
-      gradient: "linear-gradient(135deg, #2563EB 0%, #06B6D4 52%, #7C3AED 100%)",
-      accent: "#2563EB",
-      accentSoft: "rgba(37, 99, 235, 0.16)",
-    },
-    {
-      id: "esmeralda-lima",
-      name: "Esmeralda & Lima",
-      gradient: "linear-gradient(135deg, #059669 0%, #10B981 55%, #84CC16 100%)",
-      accent: "#059669",
-      accentSoft: "rgba(5, 150, 105, 0.16)",
-    },
-    {
-      id: "coral-magenta",
-      name: "Coral & Magenta",
-      gradient: "linear-gradient(135deg, #F43F5E 0%, #FB923C 52%, #D946EF 100%)",
-      accent: "#F43F5E",
-      accentSoft: "rgba(244, 63, 94, 0.16)",
-    },
-    {
-      id: "indigo-cielo",
-      name: "Índigo & Cielo",
-      gradient: "linear-gradient(135deg, #4F46E5 0%, #0EA5E9 100%)",
-      accent: "#4F46E5",
-      accentSoft: "rgba(79, 70, 229, 0.15)",
-    },
-    {
-      id: "naranja-rosa",
-      name: "Naranja & Rosa",
-      gradient: "linear-gradient(135deg, #EA580C 0%, #EC4899 100%)",
-      accent: "#EA580C",
-      accentSoft: "rgba(234, 88, 12, 0.15)",
-    },
-    {
-      id: "violeta-fucsia",
-      name: "Violeta & Fucsia",
-      gradient: "linear-gradient(135deg, #7C3AED 0%, #EC4899 55%, #F59E0B 100%)",
-      accent: "#7C3AED",
-      accentSoft: "rgba(124, 58, 237, 0.16)",
-    },
-    {
-      id: "turquesa-neon",
-      name: "Turquesa Neón",
-      gradient: "linear-gradient(135deg, #0D9488 0%, #06B6D4 50%, #34D399 100%)",
-      accent: "#0D9488",
-      accentSoft: "rgba(13, 148, 136, 0.16)",
-    },
-    {
-      id: "rubi-fuego",
-      name: "Rubí & Fuego",
-      gradient: "linear-gradient(135deg, #DC2626 0%, #F97316 58%, #FACC15 100%)",
-      accent: "#DC2626",
-      accentSoft: "rgba(220, 38, 38, 0.16)",
-    },
-    {
-      id: "oro-ambar",
-      name: "Oro & Ámbar",
-      gradient: "linear-gradient(135deg, #D97706 0%, #F59E0B 50%, #F43F5E 100%)",
-      accent: "#D97706",
-      accentSoft: "rgba(217, 119, 6, 0.16)",
-    },
-    {
-      id: "uva-electrica",
-      name: "Uva Eléctrica",
-      gradient: "linear-gradient(135deg, #6D28D9 0%, #A855F7 50%, #38BDF8 100%)",
-      accent: "#6D28D9",
-      accentSoft: "rgba(109, 40, 217, 0.16)",
-    },
-    {
-      id: "oceano-profundo",
-      name: "Océano Profundo",
-      gradient: "linear-gradient(135deg, #1D4ED8 0%, #0284C7 55%, #10B981 100%)",
-      accent: "#1D4ED8",
-      accentSoft: "rgba(29, 78, 216, 0.16)",
-    },
-    {
-      id: "aurora-boreal",
-      name: "Aurora Boreal",
-      gradient: "linear-gradient(135deg, #10B981 0%, #06B6D4 50%, #8B5CF6 100%)",
-      accent: "#0891B2",
-      accentSoft: "rgba(8, 145, 178, 0.16)",
-    },
+    { id: "cobalto-cian", name: "Cobalto & Cian", gradient: "linear-gradient(135deg, #2563EB 0%, #06B6D4 52%, #7C3AED 100%)", accent: "#2563EB", accentSoft: "rgba(37, 99, 235, 0.16)" },
+    { id: "esmeralda-lima", name: "Esmeralda & Lima", gradient: "linear-gradient(135deg, #059669 0%, #10B981 55%, #84CC16 100%)", accent: "#059669", accentSoft: "rgba(5, 150, 105, 0.16)" },
+    { id: "coral-magenta", name: "Coral & Magenta", gradient: "linear-gradient(135deg, #F43F5E 0%, #FB923C 52%, #D946EF 100%)", accent: "#F43F5E", accentSoft: "rgba(244, 63, 94, 0.16)" },
+    { id: "indigo-cielo", name: "Índigo & Cielo", gradient: "linear-gradient(135deg, #4F46E5 0%, #0EA5E9 100%)", accent: "#4F46E5", accentSoft: "rgba(79, 70, 229, 0.15)" },
+    { id: "naranja-rosa", name: "Naranja & Rosa", gradient: "linear-gradient(135deg, #EA580C 0%, #EC4899 100%)", accent: "#EA580C", accentSoft: "rgba(234, 88, 12, 0.15)" },
+    { id: "violeta-fucsia", name: "Violeta & Fucsia", gradient: "linear-gradient(135deg, #7C3AED 0%, #EC4899 55%, #F59E0B 100%)", accent: "#7C3AED", accentSoft: "rgba(124, 58, 237, 0.16)" },
+    { id: "turquesa-neon", name: "Turquesa Neón", gradient: "linear-gradient(135deg, #0D9488 0%, #06B6D4 50%, #34D399 100%)", accent: "#0D9488", accentSoft: "rgba(13, 148, 136, 0.16)" },
+    { id: "rubi-fuego", name: "Rubí & Fuego", gradient: "linear-gradient(135deg, #DC2626 0%, #F97316 58%, #FACC15 100%)", accent: "#DC2626", accentSoft: "rgba(220, 38, 38, 0.16)" },
+    { id: "oro-ambar", name: "Oro & Ámbar", gradient: "linear-gradient(135deg, #D97706 0%, #F59E0B 50%, #F43F5E 100%)", accent: "#D97706", accentSoft: "rgba(217, 119, 6, 0.16)" },
+    { id: "uva-electrica", name: "Uva Eléctrica", gradient: "linear-gradient(135deg, #6D28D9 0%, #A855F7 50%, #38BDF8 100%)", accent: "#6D28D9", accentSoft: "rgba(109, 40, 217, 0.16)" },
+    { id: "oceano-profundo", name: "Océano Profundo", gradient: "linear-gradient(135deg, #1D4ED8 0%, #0284C7 55%, #10B981 100%)", accent: "#1D4ED8", accentSoft: "rgba(29, 78, 216, 0.16)" },
+    { id: "aurora-boreal", name: "Aurora Boreal", gradient: "linear-gradient(135deg, #10B981 0%, #06B6D4 50%, #8B5CF6 100%)", accent: "#0891B2", accentSoft: "rgba(8, 145, 178, 0.16)" },
   ];
 
-  // Estado
+  const $ = (id) => document.getElementById(id);
   let catalogData = window.HUB_CONFIG
     ? JSON.parse(JSON.stringify(window.HUB_CONFIG))
-    : { brand: { name: "OpenDev", accent: ".lab", headline: "", description: "", socials: [] }, projects: [] };
-  let catalogSha = null;
-  let isConnected = false;
+    : { theme: "aurora-pearl", brand: { name: "OpenDev", accent: ".lab", socials: [] }, projects: [] };
+
+  let authMeta = { googleReady: false, hasKv: false, totpEnabled: false };
+  let currentUser = null;
   let selectedPaletteIdx = 0;
   let selectedOrigin = "own";
-  let pendingImageBase64 = null; // JPEG base64 sin prefijo data:
+  let pendingImageBase64 = null;
   let pendingImagePreview = null;
   let dirtyList = false;
 
-  // Elementos
-  const $ = (id) => document.getElementById(id);
-  const connPill = $("connPill");
-  const connFormWrap = $("connFormWrap");
-  const toggleConnBtn = $("toggleConnBtn");
-  const toastEl = $("toast");
-
   let toastTimer = null;
   function showToast(msg, kind = "") {
-    toastEl.textContent = msg;
-    toastEl.className = `toast ${kind}`;
+    const el = $("toast");
+    el.textContent = msg;
+    el.className = `toast ${kind}`;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toastEl.classList.add("hidden"), 4200);
+    toastTimer = setTimeout(() => el.classList.add("hidden"), 4500);
   }
 
-  // Helpers Base64 UTF-8 seguros para GitHub Contents API
-  function utf8ToBase64(str) {
-    const bytes = new TextEncoder().encode(str);
-    let bin = "";
-    bytes.forEach((b) => (bin += String.fromCharCode(b)));
-    return btoa(bin);
+  function showAuthAlert(msg, ok = false) {
+    const el = $("authAlert");
+    el.textContent = msg;
+    el.className = `auth-alert ${ok ? "ok" : ""}`;
   }
 
-  function base64ToUtf8(b64) {
-    const bin = atob(b64.replace(/\s+/g, ""));
-    const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
-    return new TextDecoder().decode(bytes);
-  }
-
-  function parseCatalogJs(raw) {
-    const cleaned = raw
-      .replace(/^[\s\S]*?window\.HUB_CONFIG\s*=\s*/, "")
-      .replace(/;\s*$/, "")
-      .trim();
-    return JSON.parse(cleaned);
-  }
-
-  function serializeCatalogJs(obj) {
-    return `window.HUB_CONFIG = ${JSON.stringify(obj, null, 2)};\n`;
+  function clearAuthAlert() {
+    $("authAlert").classList.add("hidden");
   }
 
   function slugify(str) {
-    return (str || "proyecto")
-      .toLowerCase()
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "") || "proyecto";
+    return (
+      String(str || "proyecto")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "") || "proyecto"
+    );
   }
 
-  function getConn() {
-    return {
-      owner: $("ghOwner").value.trim(),
-      repo: $("ghRepo").value.trim(),
-      branch: $("ghBranch").value.trim() || "main",
-      token: $("ghToken").value.trim(),
-    };
-  }
-
-  function saveConnLocal() {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(getConn()));
-  }
-
-  function loadConnLocal() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
-      if (!saved) return false;
-      if (saved.owner) $("ghOwner").value = saved.owner;
-      if (saved.repo) $("ghRepo").value = saved.repo;
-      if (saved.branch) $("ghBranch").value = saved.branch;
-      if (saved.token) $("ghToken").value = saved.token;
-      return Boolean(saved.owner && saved.repo && saved.token);
-    } catch {
-      return false;
-    }
-  }
-
-  async function ghRequest(path, options = {}) {
-    const { token } = getConn();
-    const headers = {
-      Accept: "application/vnd.github+json",
-      ...(token ? { Authorization: `Bearer ${token}` } : {}),
-      ...(options.headers || {}),
-    };
-    const res = await fetch(`https://api.github.com${path}`, { ...options, headers });
+  async function apiFetch(path, options = {}) {
+    const res = await fetch(path, {
+      credentials: "same-origin",
+      ...options,
+      headers: {
+        ...(options.body ? { "Content-Type": "application/json" } : {}),
+        ...(options.headers || {}),
+      },
+    });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      throw new Error(data.message || `Error GitHub (${res.status})`);
-    }
-    return data;
+    return { status: res.status, ok: res.ok, data };
   }
 
-  async function connectAndLoad(silent = false) {
-    const { owner, repo, branch, token } = getConn();
-    if (!owner || !repo || !token) {
-      if (!silent) showToast("Completá usuario, repositorio y token de GitHub.", "err");
+  // --- AUTH GATE (LOGIN, GOOGLE, 2FA RECOVERY) ---
+  $("authTabs").addEventListener("click", (e) => {
+    const tab = e.target.closest(".auth-tab");
+    if (!tab) return;
+    clearAuthAlert();
+    $("authTabs").querySelectorAll(".auth-tab").forEach((t) => t.classList.remove("active"));
+    tab.classList.add("active");
+    const isLogin = tab.dataset.authTab === "login";
+    $("loginForm").classList.toggle("hidden", !isLogin);
+    $("recoverForm").classList.toggle("hidden", isLogin);
+  });
+
+  $("loginForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    clearAuthAlert();
+    $("loginSubmitBtn").disabled = true;
+    $("loginSubmitBtn").textContent = "Verificando...";
+    try {
+      const { data } = await apiFetch("/api/auth/login", {
+        method: "POST",
+        body: JSON.stringify({
+          username: $("loginUser").value.trim(),
+          password: $("loginPass").value,
+          totpCode: $("loginTotp").value.trim(),
+        }),
+      });
+      if (data.requireTotp) {
+        $("loginTotpWrap").classList.remove("hidden");
+        $("loginTotp").focus();
+        showAuthAlert(data.error || "Ingresá el código 2FA de 6 dígitos.");
+        return;
+      }
+      if (!data.ok) {
+        showAuthAlert(data.error || "No se pudo iniciar sesión.");
+        return;
+      }
+      currentUser = data.user;
+      await enterWorkspace();
+    } catch {
+      showAuthAlert("Abrí el panel desde tu URL de Cloudflare Workers para iniciar sesión.");
+    } finally {
+      $("loginSubmitBtn").disabled = false;
+      $("loginSubmitBtn").textContent = "Entrar al panel";
+    }
+  });
+
+  $("googleLoginBtn").addEventListener("click", () => {
+    if (!authMeta.googleReady) {
+      showAuthAlert(
+        "Google Sign-In listo para activar: agregá GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET y ADMIN_GOOGLE_EMAIL en Cloudflare Secrets.",
+      );
       return;
     }
-    $("connectBtn").disabled = true;
-    $("connectBtn").textContent = "Conectando...";
+    window.location.href = "/api/auth/google";
+  });
+
+  $("recoverForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    clearAuthAlert();
+    $("recSubmitBtn").disabled = true;
+    $("recSubmitBtn").textContent = "Verificando 2FA...";
     try {
-      const file = await ghRequest(
-        `/repos/${owner}/${repo}/contents/catalog.js?ref=${encodeURIComponent(branch)}`,
-      );
-      catalogSha = file.sha;
-      catalogData = parseCatalogJs(base64ToUtf8(file.content));
-      isConnected = true;
-      saveConnLocal();
-
-      connPill.textContent = `Conectado · ${catalogData.projects.length} proyectos`;
-      connPill.classList.add("ok");
-      connFormWrap.classList.add("hidden");
-      toggleConnBtn.classList.remove("hidden");
-      hydrateBrandFields();
-      renderProjectList();
-      if (!silent) showToast("Conectado a GitHub. Catálogo sincronizado.", "ok");
-    } catch (err) {
-      isConnected = false;
-      connPill.textContent = "Error conexión";
-      connPill.classList.remove("ok");
-      showToast(`No se pudo conectar: ${err.message}`, "err");
+      const { data } = await apiFetch("/api/auth/recover", {
+        method: "POST",
+        body: JSON.stringify({
+          username: $("recUser").value.trim(),
+          totpCode: $("recTotp").value.trim(),
+          newPassword: $("recNewPass").value,
+        }),
+      });
+      if (!data.ok) {
+        showAuthAlert(data.error || "No se pudo recuperar la contraseña.");
+        return;
+      }
+      showAuthAlert(data.message || "Contraseña restablecida. Ya podés entrar.", true);
+      $("recoverForm").reset();
+      $("authTabs").querySelector('[data-auth-tab="login"]').click();
+    } catch {
+      showAuthAlert("Error de conexión con Cloudflare Worker.");
     } finally {
-      $("connectBtn").disabled = false;
-      $("connectBtn").textContent = "Conectar y cargar catálogo";
+      $("recSubmitBtn").disabled = false;
+      $("recSubmitBtn").textContent = "Restablecer contraseña";
     }
+  });
+
+  function renderUserProfile() {
+    if (!currentUser) return;
+    const initials = (currentUser.avatarText || currentUser.displayName?.slice(0, 2) || "OD").toUpperCase();
+    $("hdrAvatar").textContent = initials;
+    $("hdrName").textContent = currentUser.displayName || currentUser.username || "Admin";
+    $("hdr2fa").textContent = currentUser.totpEnabled ? "2FA Activo" : "2FA pendiente";
+
+    $("profAvatarBig").textContent = initials;
+    $("profNameBig").textContent = currentUser.displayName || "Admin OpenDev.lab";
+    $("profRoleBig").textContent = currentUser.role || "Fundador · Open Source Lab";
+
+    $("pDisplayName").value = currentUser.displayName || "";
+    $("pAvatarText").value = initials;
+    $("pRole").value = currentUser.role || "";
+    $("pEmail").value = currentUser.email || currentUser.googleEmail || "";
+
+    const badge = $("totpStatusBadge");
+    badge.textContent = currentUser.totpEnabled ? "2FA Activo" : "Inactivo";
+    badge.classList.toggle("ok", Boolean(currentUser.totpEnabled));
+    $("kvNotice").classList.toggle("hidden", Boolean(authMeta.hasKv));
   }
 
-  async function commitCatalog(commitMsg) {
-    const { owner, repo, branch } = getConn();
-    if (!isConnected) {
-      throw new Error("Primero conectá tu repositorio de GitHub arriba.");
+  async function enterWorkspace() {
+    $("authGate").classList.add("hidden");
+    $("adminWorkspace").classList.remove("hidden");
+    renderUserProfile();
+    // Cargar catálogo vivo desde GitHub vía Worker
+    const { ok, data } = await apiFetch("/api/catalog");
+    if (ok && data.ok && data.data) {
+      catalogData = data.data;
     }
-    // Refrescar SHA más reciente antes de escribir para evitar conflictos
-    const latest = await ghRequest(
-      `/repos/${owner}/${repo}/contents/catalog.js?ref=${encodeURIComponent(branch)}`,
-    );
-    catalogSha = latest.sha;
-
-    const res = await ghRequest(`/repos/${owner}/${repo}/contents/catalog.js`, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        message: commitMsg,
-        content: utf8ToBase64(serializeCatalogJs(catalogData)),
-        sha: catalogSha,
-        branch,
-      }),
-    });
-    catalogSha = res.content.sha;
-    connPill.textContent = `Conectado · ${catalogData.projects.length} proyectos`;
+    hydrateBrandFields();
+    renderProjectList();
+    updateLivePreview();
   }
 
-  async function uploadImageToRepo(slug, base64Body) {
-    const { owner, repo, branch } = getConn();
-    const assetPath = `assets/${slug}-${Date.now().toString(36)}.jpg`;
-    await ghRequest(`/repos/${owner}/${repo}/contents/${assetPath}`, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        message: `assets: agrega captura para ${slug}`,
-        content: base64Body,
-        branch,
-      }),
+  // Navegación Catálogo <-> Perfil y Seguridad
+  function switchView(view) {
+    $("workspaceNav").querySelectorAll(".nav-pill").forEach((b) => {
+      b.classList.toggle("active", b.dataset.view === view);
     });
-    return `./${assetPath}`;
+    $("viewCatalog").classList.toggle("hidden", view !== "catalog");
+    $("viewProfile").classList.toggle("hidden", view !== "profile");
   }
 
-  // Comprimir imagen desde el celular/PC en Canvas (max 1280px, JPEG 0.86)
+  $("workspaceNav").addEventListener("click", (e) => {
+    const btn = e.target.closest(".nav-pill");
+    if (!btn) return;
+    switchView(btn.dataset.view);
+  });
+  $("headerProfileBtn").addEventListener("click", () => switchView("profile"));
+
+  $("logoutSessionBtn").addEventListener("click", async () => {
+    await apiFetch("/api/auth/logout", { method: "POST" });
+    currentUser = null;
+    $("adminWorkspace").classList.add("hidden");
+    $("authGate").classList.remove("hidden");
+    $("loginPass").value = "";
+    $("loginTotp").value = "";
+    showToast("Sesión cerrada.");
+  });
+
+  // --- PERFIL, CONTRASEÑA Y 2FA ---
+  $("profileForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    $("saveProfileBtn").disabled = true;
+    try {
+      const { data } = await apiFetch("/api/auth/profile", {
+        method: "POST",
+        body: JSON.stringify({
+          displayName: $("pDisplayName").value.trim(),
+          avatarText: $("pAvatarText").value.trim(),
+          role: $("pRole").value.trim(),
+          email: $("pEmail").value.trim(),
+        }),
+      });
+      if (!data.ok) {
+        showToast(data.error || "No se pudo guardar el perfil.", "err");
+        return;
+      }
+      currentUser = data.user;
+      renderUserProfile();
+      showToast("Perfil actualizado.", "ok");
+    } finally {
+      $("saveProfileBtn").disabled = false;
+    }
+  });
+
+  $("changePassForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const cur = $("cpCurrent").value;
+    const next = $("cpNew").value;
+    const conf = $("cpConfirm").value;
+    if (next !== conf) {
+      showToast("Las nuevas contraseñas no coinciden.", "err");
+      return;
+    }
+    $("changePassBtn").disabled = true;
+    try {
+      const { data } = await apiFetch("/api/auth/change-password", {
+        method: "POST",
+        body: JSON.stringify({ currentPassword: cur, newPassword: next }),
+      });
+      if (!data.ok) {
+        showToast(data.error || "No se pudo cambiar la contraseña.", "err");
+        return;
+      }
+      $("changePassForm").reset();
+      showToast(data.message || "Contraseña actualizada.", "ok");
+    } finally {
+      $("changePassBtn").disabled = false;
+    }
+  });
+
+  $("setupTotpBtn").addEventListener("click", async () => {
+    $("setupTotpBtn").disabled = true;
+    try {
+      const { data } = await apiFetch("/api/auth/totp/setup", { method: "POST" });
+      if (!data.ok) {
+        showToast(data.error || "No se pudo generar el QR 2FA.", "err");
+        return;
+      }
+      $("totpSecretText").textContent = data.secret;
+      $("totpQrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(data.otpauth)}`;
+      $("totpQrBox").classList.remove("hidden");
+      showToast("Escaneá el QR en Google Authenticator o Authy.", "ok");
+    } finally {
+      $("setupTotpBtn").disabled = false;
+    }
+  });
+
+  $("enableTotpBtn").addEventListener("click", async () => {
+    const code = $("totpVerifyCode").value.trim();
+    if (!/^\d{6}$/.test(code)) {
+      showToast("Ingresá los 6 dígitos de tu app Authenticator.", "err");
+      return;
+    }
+    $("enableTotpBtn").disabled = true;
+    try {
+      const { data } = await apiFetch("/api/auth/totp/enable", {
+        method: "POST",
+        body: JSON.stringify({ code }),
+      });
+      if (!data.ok) {
+        showToast(data.error || "Código incorrecto.", "err");
+        return;
+      }
+      currentUser.totpEnabled = true;
+      renderUserProfile();
+      $("totpQrBox").classList.add("hidden");
+      $("totpVerifyCode").value = "";
+      showToast(data.message || "2FA activado.", "ok");
+    } finally {
+      $("enableTotpBtn").disabled = false;
+    }
+  });
+
+  // --- CATÁLOGO: AUTOCOMPLETAR, PALETAS, IMAGEN Y PUBLICACIÓN ---
   function compressImageFile(file) {
     return new Promise((resolve, reject) => {
       const reader = new FileReader();
@@ -281,13 +326,9 @@
           const canvas = document.createElement("canvas");
           canvas.width = Math.round(img.width * scale);
           canvas.height = Math.round(img.height * scale);
-          const ctx = canvas.getContext("2d");
-          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
           const dataUrl = canvas.toDataURL("image/jpeg", 0.86);
-          resolve({
-            dataUrl,
-            base64: dataUrl.split(",")[1],
-          });
+          resolve({ dataUrl, base64: dataUrl.split(",")[1] });
         };
         img.src = reader.result;
       };
@@ -295,12 +336,11 @@
     });
   }
 
-  // Autocompletar desde cualquier link de repositorio GitHub
   $("autofillBtn").addEventListener("click", async () => {
     const rawUrl = $("repoLookupUrl").value.trim();
     const match = rawUrl.match(/github\.com\/([^/\s]+)\/([^/\s#?]+)/i);
     if (!match) {
-      showToast("Pegá un link válido de GitHub (ej. https://github.com/usuario/repo).", "err");
+      showToast("Pegá un link válido de GitHub.", "err");
       return;
     }
     const [, rOwner, rRepoRaw] = match;
@@ -312,30 +352,22 @@
         if (!r.ok) throw new Error("Repositorio no encontrado o privado.");
         return r.json();
       });
-
       let latestRelease = null;
       try {
-        const relRes = await fetch(`https://api.github.com/repos/${rOwner}/${rRepo}/releases/latest`);
-        if (relRes.ok) latestRelease = await relRes.json();
-      } catch {
-        // Sin release publicado
-      }
+        const rel = await fetch(`https://api.github.com/repos/${rOwner}/${rRepo}/releases/latest`);
+        if (rel.ok) latestRelease = await rel.json();
+      } catch {}
 
-      const isOwn = rOwner.toLowerCase() === $("ghOwner").value.trim().toLowerCase();
+      const isOwn = rOwner.toLowerCase() === "hebertsb";
       setOrigin(isOwn ? "own" : "community");
-
-      $("fName").value = repoInfo.name
-        .replace(/[-_]+/g, " ")
-        .replace(/\b\w/g, (c) => c.toUpperCase());
+      $("fName").value = repoInfo.name.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
       $("fBadge").value = latestRelease?.tag_name || (isOwn ? "Open Source" : "Radar");
       $("fTagline").value = (repoInfo.description || `Proyecto Open Source ${repoInfo.name}`).slice(0, 96);
-      $("fDescription").value =
-        repoInfo.description || `Repositorio Open Source disponible en GitHub (${rOwner}/${rRepo}).`;
+      $("fDescription").value = repoInfo.description || `Repositorio Open Source (${rOwner}/${rRepo}).`;
       const topics = (repoInfo.topics || []).slice(0, 4);
       if (repoInfo.language && !topics.includes(repoInfo.language)) topics.unshift(repoInfo.language);
       $("fHighlights").value = topics.length ? topics.join(", ") : "Open Source, GitHub";
       $("fPosterCode").value = (repoInfo.language || "OPEN SOURCE").toUpperCase();
-
       if (latestRelease?.html_url) {
         $("fPrimaryLabel").value = `Descargar ${latestRelease.tag_name}`;
         $("fPrimaryUrl").value = latestRelease.html_url;
@@ -347,7 +379,6 @@
         $("fSecondaryLabel").value = "";
         $("fSecondaryUrl").value = "";
       }
-
       updateLivePreview();
       showToast("Datos autocompletados desde GitHub.", "ok");
     } catch (err) {
@@ -358,44 +389,34 @@
     }
   });
 
-  // Render Swatches
   const swatchRow = $("swatchRow");
   swatchRow.innerHTML = PALETTES.map(
     (pal, idx) =>
       `<button type="button" class="swatch-btn ${idx === 0 ? "active" : ""}" data-p="${idx}" style="background:${pal.gradient};" title="${pal.name}"></button>`,
   ).join("");
-
   swatchRow.addEventListener("click", (e) => {
     const btn = e.target.closest(".swatch-btn");
-    if (!btn) return;
-    setPalette(Number(btn.dataset.p));
+    if (btn) setPalette(Number(btn.dataset.p));
   });
 
   function setPalette(idx) {
     selectedPaletteIdx = idx;
-    swatchRow.querySelectorAll(".swatch-btn").forEach((b, i) => {
-      b.classList.toggle("active", i === idx);
-    });
+    swatchRow.querySelectorAll(".swatch-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
     updateLivePreview();
   }
 
   function setOrigin(val) {
     selectedOrigin = val;
-    $("originSeg").querySelectorAll(".seg-btn").forEach((b) => {
-      b.classList.toggle("active", b.dataset.val === val);
-    });
-    updateLivePreview();
+    $("originSeg").querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.val === val));
   }
 
   $("originSeg").addEventListener("click", (e) => {
     const btn = e.target.closest(".seg-btn");
-    if (!btn) return;
-    setOrigin(btn.dataset.val);
+    if (btn) setOrigin(btn.dataset.val);
   });
 
-  // Subida de imagen
   $("fImageFile").addEventListener("change", async (e) => {
-    const file = e.target.files && e.target.files[0];
+    const file = e.target.files?.[0];
     if (!file) return;
     try {
       const { dataUrl, base64 } = await compressImageFile(file);
@@ -425,16 +446,11 @@
     const pal = PALETTES[selectedPaletteIdx];
     const name = $("fName").value.trim() || "Tu nuevo proyecto";
     const badge = $("fBadge").value.trim() || "v1.0.0";
-    const tagline = $("fTagline").value.trim() || "Tu descripción corta aparecerá aquí y en la esfera 3D.";
+    const tagline = $("fTagline").value.trim() || "Vista previa de la tarjeta y Esfera 3D.";
     const imgSrc = pendingImagePreview || $("fExistingImage").value;
-
     $("livePreview").innerHTML = `
       <div class="pv-banner" style="background:${pal.gradient};">
-        ${
-          imgSrc
-            ? `<img src="${imgSrc}" alt="${name}" />`
-            : `<div class="pv-poster">${name}</div>`
-        }
+        ${imgSrc ? `<img src="${imgSrc}" alt="${name}" />` : `<div class="pv-poster">${name}</div>`}
       </div>
       <div class="pv-body">
         <div class="pv-top">
@@ -446,9 +462,7 @@
     `;
   }
 
-  ["fName", "fBadge", "fTagline", "fPosterCode"].forEach((id) => {
-    $(id).addEventListener("input", updateLivePreview);
-  });
+  ["fName", "fBadge", "fTagline"].forEach((id) => $(id).addEventListener("input", updateLivePreview));
 
   function resetForm() {
     $("editingIndex").value = "-1";
@@ -469,19 +483,12 @@
 
   $("cancelEditBtn").addEventListener("click", resetForm);
 
-  // Publicar o actualizar proyecto
   $("projectForm").addEventListener("submit", async (e) => {
     e.preventDefault();
-    if (!isConnected) {
-      showToast("Conectá primero tu repositorio de GitHub arriba.", "err");
-      connFormWrap.classList.remove("hidden");
-      return;
-    }
-
     const name = $("fName").value.trim();
     const primaryUrl = $("fPrimaryUrl").value.trim();
     if (!name || !primaryUrl) {
-      showToast("Completá al menos el Nombre y el Link principal.", "err");
+      showToast("Completá al menos Nombre y Link principal.", "err");
       return;
     }
 
@@ -490,19 +497,19 @@
     const editIdx = Number($("editingIndex").value);
 
     $("publishBtn").disabled = true;
-    $("publishBtn").textContent = "Subiendo a GitHub...";
-
+    $("publishBtn").textContent = "Publicando en Cloudflare & GitHub...";
     try {
       let imagePath = $("fExistingImage").value.trim() || null;
       if (pendingImageBase64) {
-        imagePath = await uploadImageToRepo(slug, pendingImageBase64);
+        const up = await apiFetch("/api/upload", {
+          method: "POST",
+          body: JSON.stringify({ slug, base64: pendingImageBase64 }),
+        });
+        if (!up.data.ok) throw new Error(up.data.error || "Error subiendo imagen.");
+        imagePath = up.data.path;
       }
 
-      const highlights = $("fHighlights")
-        .value.split(",")
-        .map((s) => s.trim())
-        .filter(Boolean);
-
+      const highlights = $("fHighlights").value.split(",").map((s) => s.trim()).filter(Boolean);
       const newObj = {
         id: editIdx >= 0 ? catalogData.projects[editIdx].id : slug,
         origin: selectedOrigin,
@@ -517,67 +524,51 @@
         gradient: pal.gradient,
         accent: pal.accent,
         accentSoft: pal.accentSoft,
-        primaryAction: {
-          label: $("fPrimaryLabel").value.trim() || "Ver en GitHub",
-          url: primaryUrl,
-        },
+        primaryAction: { label: $("fPrimaryLabel").value.trim() || "Ver en GitHub", url: primaryUrl },
         ...($("fSecondaryUrl").value.trim()
-          ? {
-              secondaryAction: {
-                label: $("fSecondaryLabel").value.trim() || "Ver código",
-                url: $("fSecondaryUrl").value.trim(),
-              },
-            }
+          ? { secondaryAction: { label: $("fSecondaryLabel").value.trim() || "Ver código", url: $("fSecondaryUrl").value.trim() } }
           : {}),
       };
 
-      if (editIdx >= 0) {
-        catalogData.projects[editIdx] = {
-          ...catalogData.projects[editIdx],
-          ...newObj,
-        };
-        await commitCatalog(`hub: actualiza ${name}`);
-        showToast(`"${name}" actualizado. En ~15s estará en vivo.`, "ok");
-      } else {
-        catalogData.projects.unshift(newObj);
-        await commitCatalog(`hub: agrega ${name}`);
-        showToast(`"${name}" publicado. En ~15s aparecerá en tu web.`, "ok");
-      }
+      if (editIdx >= 0) catalogData.projects[editIdx] = { ...catalogData.projects[editIdx], ...newObj };
+      else catalogData.projects.unshift(newObj);
+
+      const saveRes = await apiFetch("/api/catalog/save", {
+        method: "POST",
+        body: JSON.stringify({ data: catalogData, message: `hub(admin): ${editIdx >= 0 ? "actualiza" : "agrega"} ${name}` }),
+      });
+      if (!saveRes.data.ok) throw new Error(saveRes.data.error || "Error guardando catálogo.");
 
       dirtyList = false;
       $("saveOrderBtn").classList.add("hidden");
       renderProjectList();
       resetForm();
+      showToast(`"${name}" publicado en OpenDev.lab y sincronizado (~15s en vivo).`, "ok");
     } catch (err) {
-      showToast(`Error al publicar: ${err.message}`, "err");
+      showToast(err.message, "err");
     } finally {
       $("publishBtn").disabled = false;
-      $("publishBtn").textContent =
-        Number($("editingIndex").value) >= 0 ? "Guardar edición en vivo" : "Publicar en la web ahora";
+      $("publishBtn").textContent = Number($("editingIndex").value) >= 0 ? "Guardar edición" : "Publicar en la web ahora";
     }
   });
 
-  // Lista de proyectos publicados
   function renderProjectList() {
     const list = catalogData.projects || [];
-    $("listCount").textContent = `${list.length} publicaciones activas en el catálogo`;
-
+    $("listCount").textContent = `${list.length} publicaciones activas`;
     $("projectList").innerHTML = list
       .map(
         (p, i) => `
       <div class="item-row">
         <div class="item-left">
-          <div class="item-dot" style="background:${p.gradient};">
-            ${p.image ? `<img src="${p.image}" alt="" />` : ""}
-          </div>
+          <div class="item-dot" style="background:${p.gradient};">${p.image ? `<img src="${p.image}" alt="" />` : ""}</div>
           <div class="item-meta">
             <div class="item-title">${p.name}</div>
             <div class="item-sub">${p.origin === "own" ? "Propio" : "De videos"} · ${p.badge}</div>
           </div>
         </div>
         <div class="item-actions">
-          <button class="icon-act" data-act="up" data-i="${i}" title="Subir">↑</button>
-          <button class="icon-act" data-act="down" data-i="${i}" title="Bajar">↓</button>
+          <button class="icon-act" data-act="up" data-i="${i}">↑</button>
+          <button class="icon-act" data-act="down" data-i="${i}">↓</button>
           <button class="icon-act" data-act="edit" data-i="${i}">Editar</button>
           <button class="icon-act del" data-act="del" data-i="${i}">✕</button>
         </div>
@@ -593,7 +584,6 @@
     const act = btn.dataset.act;
     const i = Number(btn.dataset.i);
     const list = catalogData.projects;
-
     if (act === "up" && i > 0) {
       [list[i - 1], list[i]] = [list[i], list[i - 1]];
       dirtyList = true;
@@ -605,17 +595,16 @@
       $("saveOrderBtn").classList.remove("hidden");
       renderProjectList();
     } else if (act === "del") {
-      if (!confirm(`¿Eliminar "${list[i].name}" del catálogo?`)) return;
+      if (!confirm(`¿Eliminar "${list[i].name}"?`)) return;
       list.splice(i, 1);
       dirtyList = true;
       $("saveOrderBtn").classList.remove("hidden");
       renderProjectList();
-      showToast("Eliminado en borrador. Tocá 'Guardar cambios' para aplicar en la web.");
     } else if (act === "edit") {
       const p = list[i];
       $("editingIndex").value = String(i);
       $("formHeading").textContent = `Editando: ${p.name}`;
-      $("publishBtn").textContent = "Guardar edición en vivo";
+      $("publishBtn").textContent = "Guardar edición";
       $("cancelEditBtn").classList.remove("hidden");
       setOrigin(p.origin || "own");
       $("fName").value = p.name || "";
@@ -649,42 +638,36 @@
   $("saveOrderBtn").addEventListener("click", async () => {
     if (!dirtyList) return;
     $("saveOrderBtn").disabled = true;
-    $("saveOrderBtn").textContent = "Guardando...";
     try {
-      await commitCatalog("hub: actualiza orden/lista de proyectos");
+      const { data } = await apiFetch("/api/catalog/save", {
+        method: "POST",
+        body: JSON.stringify({ data: catalogData, message: "hub(admin): actualiza orden de proyectos" }),
+      });
+      if (!data.ok) throw new Error(data.error);
       dirtyList = false;
       $("saveOrderBtn").classList.add("hidden");
-      showToast("Cambios guardados en GitHub. Tu web se actualizará en ~15s.", "ok");
+      showToast("Orden guardado en vivo.", "ok");
     } catch (err) {
       showToast(err.message, "err");
     } finally {
       $("saveOrderBtn").disabled = false;
-      $("saveOrderBtn").textContent = "Guardar cambios";
     }
   });
 
-  // Marca, tema global y redes
   function hydrateBrandFields() {
     $("bName").value = catalogData.brand?.name || "OpenDev";
     $("bAccent").value = catalogData.brand?.accent || ".lab";
-    const themeSel = $("bGlobalTheme");
-    if (themeSel) themeSel.value = catalogData.theme || "aurora-pearl";
+    $("bGlobalTheme").value = catalogData.theme || "aurora-pearl";
     const tk = (catalogData.brand?.socials || []).find((s) => s.type === "tiktok");
     $("bTiktok").value = tk?.url || "";
   }
 
   $("saveBrandBtn").addEventListener("click", async () => {
-    if (!isConnected) {
-      showToast("Conectá primero tu repositorio de GitHub arriba.", "err");
-      return;
-    }
     $("saveBrandBtn").disabled = true;
-    $("saveBrandBtn").textContent = "Actualizando...";
     try {
       catalogData.brand.name = $("bName").value.trim() || "OpenDev";
       catalogData.brand.accent = $("bAccent").value.trim();
-      const themeSel = $("bGlobalTheme");
-      if (themeSel) catalogData.theme = themeSel.value;
+      catalogData.theme = $("bGlobalTheme").value;
       const tkUrl = $("bTiktok").value.trim();
       if (tkUrl) {
         const socials = catalogData.brand.socials || [];
@@ -692,34 +675,50 @@
         if (tk) tk.url = tkUrl;
         else socials.unshift({ label: "TikTok", url: tkUrl, type: "tiktok" });
       }
-      await commitCatalog("hub: actualiza marca, tema y redes");
-      showToast("Marca y tema actualizados en GitHub.", "ok");
+      const { data } = await apiFetch("/api/catalog/save", {
+        method: "POST",
+        body: JSON.stringify({ data: catalogData, message: "hub(admin): actualiza marca y tema global" }),
+      });
+      if (!data.ok) throw new Error(data.error);
+      showToast("Marca y tema actualizados (~15s en vivo).", "ok");
     } catch (err) {
       showToast(err.message, "err");
     } finally {
       $("saveBrandBtn").disabled = false;
-      $("saveBrandBtn").textContent = "Actualizar marca y tema en GitHub";
     }
   });
 
-  // Botones conexión
-  $("connectBtn").addEventListener("click", () => connectAndLoad(false));
-  toggleConnBtn.addEventListener("click", () => connFormWrap.classList.toggle("hidden"));
-  $("logoutBtn").addEventListener("click", () => {
-    localStorage.removeItem(STORAGE_KEY);
-    $("ghToken").value = "";
-    isConnected = false;
-    connPill.textContent = "Sin conectar";
-    connPill.classList.remove("ok");
-    connFormWrap.classList.remove("hidden");
-    showToast("Token eliminado de este dispositivo.");
-  });
+  // --- BOOT: VERIFICAR SESIÓN AL CARGAR ---
+  async function boot() {
+    const params = new URLSearchParams(window.location.search);
+    const errParam = params.get("auth_err");
+    if (errParam) {
+      const map = {
+        google_not_configured: "Google Sign-In aún no tiene credenciales en Cloudflare Secrets.",
+        google_email_denied: "Ese correo de Google no está autorizado como administrador.",
+        google_state_invalid: "Sesión OAuth expirada. Probá nuevamente.",
+        google_token_failed: "Google no pudo completar la verificación.",
+      };
+      showAuthAlert(map[errParam] || "Error al autenticar con Google.");
+    }
 
-  // Init
-  hydrateBrandFields();
-  renderProjectList();
-  updateLivePreview();
-  if (loadConnLocal()) {
-    connectAndLoad(true);
+    try {
+      const { ok, data } = await apiFetch("/api/auth/me");
+      if (!ok) return;
+      authMeta = data;
+      if (data.totpEnabled) $("loginTotpWrap").classList.remove("hidden");
+      if (!data.googleReady) $("googleBtnText").textContent = "Continuar con Google (configurar en Secrets)";
+      if (!data.configured) {
+        showAuthAlert("Primer despliegue: agregá ADMIN_USER, ADMIN_PASS y GITHUB_TOKEN en Cloudflare → Settings → Variables & Secrets.");
+      }
+      if (data.authenticated && data.user) {
+        currentUser = data.user;
+        await enterWorkspace();
+      }
+    } catch {
+      $("authStatusHint").textContent = "Vista local · Requiere URL desplegada en Cloudflare";
+    }
   }
+
+  boot();
 })();

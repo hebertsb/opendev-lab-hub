@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin · OpenDev.lab</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./admin.css" />
+  </head>
+  <body>
+    <div class="bg-wash" aria-hidden="true"></div>
+
+    <header class="admin-bar">
+      <div class="admin-bar-inner">
+        <a class="brand-link" href="./index.html">
+          <span class="brand-badge">
+            <svg viewBox="0 0 36 36" width="20" height="20" fill="none">
+              <path
+                d="M14 5h8M15 5v8.2L8.4 25.8A3.6 3.6 0 0 0 11.6 31h12.8a3.6 3.6 0 0 0 3.2-5.2L21 13.2V5"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-name">OpenDev<span>.lab</span></span>
+          <span class="mode-tag">Admin</span>
+        </a>
+
+        <div class="bar-right">
+          <span class="conn-pill" id="connPill">Sin conectar</span>
+          <a class="view-site-btn" href="./index.html" target="_blank" rel="noopener noreferrer">Ver web</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="admin-shell">
+      <!-- CONEXIÓN GITHUB (1 SOLA VEZ POR DISPOSITIVO) -->
+      <section class="panel" id="connectPanel">
+        <div class="panel-head">
+          <div>
+            <h1>Conexión con tu repositorio</h1>
+            <p>Tu token se guarda solo en este celular/navegador y nunca se sube al código.</p>
+          </div>
+          <button class="text-btn hidden" id="toggleConnBtn" type="button">Configurar</button>
+        </div>
+
+        <div id="connFormWrap" class="conn-grid">
+          <label class="field">
+            <span>Usuario GitHub</span>
+            <input id="ghOwner" type="text" value="hebertsb" autocomplete="username" />
+          </label>
+          <label class="field">
+            <span>Repositorio del Hub</span>
+            <input id="ghRepo" type="text" value="opendev-lab-hub" />
+          </label>
+          <label class="field">
+            <span>Rama</span>
+            <input id="ghBranch" type="text" value="main" />
+          </label>
+          <label class="field full">
+            <span>
+              Fine-Grained Token (solo permiso <code>Contents: Read &amp; write</code> en este repo)
+              <a
+                href="https://github.com/settings/personal-access-tokens/new"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-link"
+              >Crear token en GitHub</a>
+            </span>
+            <input
+              id="ghToken"
+              type="password"
+              placeholder="github_pat_..."
+              autocomplete="off"
+            />
+          </label>
+
+          <div class="conn-actions full">
+            <button class="btn primary" id="connectBtn" type="button">Conectar y cargar catálogo</button>
+            <button class="btn danger-soft" id="logoutBtn" type="button">Borrar token local</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ÁREA PRINCIPAL: FORMULARIO + LISTA EN VIVO -->
+      <div class="workspace-grid">
+        <!-- COLUMNA 1: AGREGAR / EDITAR PROYECTO -->
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2 id="formHeading">Nuevo proyecto o herramienta</h2>
+              <p>Pegá el link de GitHub para rellenar los datos en 1 toque.</p>
+            </div>
+            <button class="text-btn hidden" id="cancelEditBtn" type="button">Cancelar edición</button>
+          </div>
+
+          <!-- AUTOCOMPLETAR DESDE GITHUB -->
+          <div class="autofill-box">
+            <input
+              id="repoLookupUrl"
+              type="url"
+              placeholder="https://github.com/usuario/repositorio"
+            />
+            <button class="btn dark" id="autofillBtn" type="button">Autocompletar</button>
+          </div>
+
+          <form id="projectForm" class="form-grid" novalidate>
+            <input type="hidden" id="editingIndex" value="-1" />
+
+            <div class="field full">
+              <span>Tipo de publicación</span>
+              <div class="segmented" id="originSeg">
+                <button type="button" class="seg-btn active" data-val="own">Proyecto propio</button>
+                <button type="button" class="seg-btn" data-val="community">Herramienta de video</button>
+              </div>
+            </div>
+
+            <label class="field">
+              <span>Nombre</span>
+              <input id="fName" type="text" placeholder="Ej. GlassIsland" required />
+            </label>
+
+            <label class="field">
+              <span>Versión / Etiqueta</span>
+              <input id="fBadge" type="text" placeholder="Ej. v2.0.0 o Radar" required />
+            </label>
+
+            <label class="field">
+              <span>Categoría</span>
+              <select id="fCategory">
+                <option value="windows">Windows / PC</option>
+                <option value="ia">IA &amp; Dev</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Texto del póster (si no subís foto)</span>
+              <input id="fPosterCode" type="text" placeholder="Ej. WIN · APP" />
+            </label>
+
+            <label class="field full">
+              <span>Frase corta (para la Esfera 3D)</span>
+              <input id="fTagline" type="text" placeholder="Qué hace en 1 línea clara..." required />
+            </label>
+
+            <label class="field full">
+              <span>Descripción completa</span>
+              <textarea id="fDescription" rows="3" placeholder="Explicá qué problema resuelve y por qué vale la pena..." required></textarea>
+            </label>
+
+            <label class="field full">
+              <span>Etiquetas separadas por coma</span>
+              <input id="fHighlights" type="text" placeholder="Windows 11, Gratis, Open Source" />
+            </label>
+
+            <label class="field">
+              <span>Botón principal (texto)</span>
+              <input id="fPrimaryLabel" type="text" value="Descargar" />
+            </label>
+
+            <label class="field">
+              <span>Botón principal (link)</span>
+              <input id="fPrimaryUrl" type="url" placeholder="https://github.com/..." required />
+            </label>
+
+            <label class="field">
+              <span>Botón secundario (opcional)</span>
+              <input id="fSecondaryLabel" type="text" placeholder="Ver repositorio" />
+            </label>
+
+            <label class="field">
+              <span>Link secundario (opcional)</span>
+              <input id="fSecondaryUrl" type="url" placeholder="https://github.com/..." />
+            </label>
+
+            <!-- SELECTOR DE PALETA VIVA -->
+            <div class="field full">
+              <span>Paleta de color viva</span>
+              <div class="swatch-row" id="swatchRow"></div>
+            </div>
+
+            <!-- SUBIR IMAGEN DESDE CELULAR / PC -->
+            <div class="field full">
+              <span>Captura o imagen (opcional · se comprime sola)</span>
+              <div class="upload-zone" id="uploadZone">
+                <input id="fImageFile" type="file" accept="image/*" />
+                <div class="upload-preview hidden" id="uploadPreviewWrap">
+                  <img id="uploadPreviewImg" alt="Vista previa" />
+                  <button type="button" class="remove-img-btn" id="removeImgBtn">Quitar imagen</button>
+                </div>
+                <div class="upload-placeholder" id="uploadPlaceholder">
+                  <strong>Tocar para elegir foto o captura</strong>
+                  <span>JPG, PNG o WebP · Se sube directo a assets/</span>
+                </div>
+              </div>
+              <input type="hidden" id="fExistingImage" value="" />
+            </div>
+
+            <!-- VISTA PREVIA EN VIVO -->
+            <div class="field full">
+              <span>Vista previa de la tarjeta</span>
+              <div class="live-preview-card" id="livePreview"></div>
+            </div>
+
+            <div class="form-submit full">
+              <button type="submit" class="btn primary large" id="publishBtn">
+                Publicar en la web ahora
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- COLUMNA 2: PROYECTOS PUBLICADOS + AJUSTES DE MARCA -->
+        <div class="right-col">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Proyectos en la web</h2>
+                <p id="listCount">Cargá tu catálogo para editar o reordenar.</p>
+              </div>
+              <button class="btn dark small hidden" id="saveOrderBtn" type="button">Guardar cambios</button>
+            </div>
+            <div class="project-list" id="projectList"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Marca y redes (opcional)</h2>
+                <p>Cambiá tu @usuario de TikTok o el nombre cuando quieras desde el celular.</p>
+              </div>
+            </div>
+            <div class="brand-grid">
+              <label class="field">
+                <span>Nombre marca</span>
+                <input id="bName" type="text" placeholder="OpenDev" />
+              </label>
+              <label class="field">
+                <span>Sufijo color</span>
+                <input id="bAccent" type="text" placeholder=".lab" />
+              </label>
+              <label class="field full">
+                <span>Tema global de la web</span>
+                <select id="bGlobalTheme">
+                  <option value="aurora-pearl">Aurora Pearl (Luminoso Cian/Coral/Menta)</option>
+                  <option value="solar-citrus">Solar Citrus (Mandarina/Oro/Rosa)</option>
+                  <option value="ocean-prism">Ocean Prism (Cobalto/Aqua/Iris)</option>
+                  <option value="mint-studio">Mint Studio (Esmeralda/Lima/Turquesa)</option>
+                  <option value="berry-pop">Berry Pop (Fucsia/Coral/Violeta)</option>
+                  <option value="obsidian-neon">Obsidian Neon (Nocturno Neón Vivo)</option>
+                </select>
+              </label>
+              <label class="field full">
+                <span>URL de TikTok</span>
+                <input id="bTiktok" type="url" placeholder="https://www.tiktok.com/@opendev.lab" />
+              </label>
+              <button class="btn dark full" id="saveBrandBtn" type="button">Actualizar marca y tema en GitHub</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./catalog.js"></script>
+    <script src="./admin.js"></script>
+  </body>
+</html>

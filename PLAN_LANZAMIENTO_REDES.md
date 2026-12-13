@@ -1,4 +1,4 @@
-# Calendario Oficial Multi-Red (14 Días Completos · 56 Publicaciones) — OpenDev.lab
+# Calendario Oficial Multi-Red (15 Días Completos · 60 Publicaciones) — OpenDev.lab
 
 - **Web oficial (Link en bio):** `https://opendev-lab.hebertsb08.workers.dev`
 - **GitHub GlassIsland v2.0:** `https://github.com/hebertsb/glass-island/releases/tag/v2.0.0`
@@ -12,32 +12,33 @@
 | **19:30** | **Instagram Reels** | `*_TikTok_Reels_Shorts.mp4` | Subir MP4 original (sin marca de agua TikTok) + fijar comentario. |
 | **20:00** | **Facebook Reels** | `*_TikTok_Reels_Shorts.mp4` | Sin links en descripción; pegar links SOLO en el primer comentario. |
 
-## Calendario Maestro (14 Días · 11 Videos GlassIsland + 3 Videos DiscoClaro)
+## Calendario Maestro (15 Días · 12 Videos GlassIsland + 3 Videos DiscoClaro)
 
 | Día | Fecha | Producto | Video | Portada sugerida | Palabra clave |
 | :---: | :---: | :--- | :--- | :--- | :---: |
 | **Día 1** | Sáb 12 | **GlassIsland v2.0** | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck) | 0:04 — Dynamic Island + Stream Deck GRATIS | `ISLA` |
 | **Día 2** | HOY Dom 13 | **GlassIsland v2.0** | #9 (18s Viral): Windows ya puede tener Isla Dinámica mejorada + Celular | 0:10 — Isla Dinámica en Windows 11 (GRATIS) | `ISLA` |
 | **Día 3** | Lun 14 | **DiscoClaro** | #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic | 0:05 — ¿Disco C: en rojo? Límpialo GRATIS | `DISCO` |
-| **Día 4** | Mar 15 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
+| **Día 4** | Mar 15 | **GlassIsland v2.0** | #11 (Storytelling 46s): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA | 0:03 — Tu PC en tu celular (GRATIS) | `GLASS` |
 | **Día 5** | Mié 16 | **GlassIsland v2.0** | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC) | 0:04 — Isla Dinámica para Programadores | `DEV` |
-| **Día 6** | Jue 17 (Cambio @) | **DiscoClaro** | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar @ a @opendev.lab | 0:12 — 50 GB ocultos en tu SSD | `SSD` |
-| **Día 7** | Vie 18 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
+| **Día 6** | Jue 17 (Nombre → OpenDev.lab) | **DiscoClaro** | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar Nombre a OpenDev.lab (el @ recién el 9 de ene) | 0:12 — 50 GB ocultos en tu SSD | `SSD` |
+| **Día 7** | Vie 18 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
 | **Día 8** | Sáb 19 | **GlassIsland v2.0** | #4: GlassDrop — AirDrop local gratis para Windows | 0:04 — AirDrop GRATIS para Windows | `DROP` |
 | **Día 9** | Dom 20 | **DiscoClaro** | #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
-| **Día 10** | Lun 21 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
-| **Día 11** | Mar 22 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
-| **Día 12** | Mié 23 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
-| **Día 13** | Jue 24 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
-| **Día 14** | Vie 25 | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
+| **Día 10** | Lun 21 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
+| **Día 11** | Mar 22 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
+| **Día 12** | Mié 23 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
+| **Día 13** | Jue 24 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
+| **Día 14** | Vie 25 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
+| **Día 15** | Sáb 26 | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
 
 ---
-## Próximos bloques después del Día 14
-- **Bloque 2 (DiscoClaro v2):** Ajustes/mejoras en DiscoClaro + nueva tanda de videos (incluyendo formato 18s cinético).
+## Próximos bloques después del Día 15
+- **Bloque 2 (DiscoClaro v2):** Ajustes/mejoras en DiscoClaro + nueva tanda de videos (incluyendo formato 18s cinético y 46s storytelling).
 - **Bloque 3 (Skills & Ecosistema OpenDev):** Diagramas UML Skill, OpenDev.lab + MCP por voz, y Serie de 10 Estilos de **OpenDev UI Studio** + Radar Open Source semanal.
 
 ---
-## Copybook Completo (14 Días × 4 Redes = 56 Publicaciones Listas)
+## Copybook Completo (15 Días × 4 Redes = 60 Publicaciones Listas)
 
 ### Día 1 (Sáb 12) — GlassIsland v2.0 | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4`
@@ -226,72 +227,76 @@ Creé DiscoClaro (100% gratis, local y Open Source): te muestra qué carpetas es
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 4 (Mar 15) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4`
-- **Portada:** 0:03 — $150 vs $0 · Stream Deck GRATIS
+### Día 4 (Mar 15) — GlassIsland v2.0 | #11 (Storytelling 46s): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_WhatsApp_Estado.mp4`
+- **Portada:** 0:03 — Tu PC en tu celular (GRATIS)
 
 #### TikTok
 ```text
-Estaba por gastar $150 en un Stream Deck, así que mejor programé GlassIsland v2.0 gratis y Open Source para usar cualquier celular o tablet vieja como panel de control de Windows.
+¿Querés manejar tu PC desde el celular, cambiar ventanas de monitor, abrir tus apps y juegos favoritos y contestarle a Antigravity o Claude Code sin pagar nada?
 
-Comenta "ISLA" y te paso el repo de GitHub 👇
+Se llama GlassIsland v2.0: Dynamic Island en Windows 11 + panel táctil GlassDeck en tu celular por Wi-Fi local (QR 1 uso + PIN de 6 dígitos), sin instalar apps en el teléfono, sin cuenta y sin anuncios.
 
-#opensource #windows #programacion #setup
+Guardá el video para instalarlo después — link directo en mi bio (OpenDev.lab) o comentá "GLASS" 👇
+
+#opensource #windows11 #programacion #setup
 
 ---
-📌 PRIMER COMENTARIO FIJADO (publicarlo apenas subas el video):
-Comenta "ISLA" y te respondo con el link directo de GitHub (v2.0.0 gratis y sin suscripciones) 👇🔥
+📌 PRIMER COMENTARIO FIJADO:
+100% gratis, sin cuenta y código abierto (MIT). Guardá el video y comentá "GLASS" para recibir el link directo (también está en mi perfil OpenDev.lab) 👇🔖
 ```
 
 #### Instagram Reels
 ```text
-Convertí mi celular viejo en un Stream Deck y panel táctil en vivo para mi laptop Windows — 100% Open Source y sin instalar apps en el teléfono.
+Controlá tu PC con Windows 11 desde tu celular o tablet — sin instalar apps en el teléfono, sin cuenta y sin pagar nada.
 
-Tiene widgets de CPU/RAM, música, Wi-Fi/Bluetooth, controles multi-monitor y tus apps con sus íconos reales (hasta juegos de Steam).
+Con GlassIsland v2.0 (Open Source):
+• Dynamic Island en tu escritorio con música, Focus y asistente de voz Nova.
+• Movés ventanas entre tus 2 monitores o minimizás todo en 1 toque.
+• Abrís tus apps y juegos favoritos con sus íconos reales.
+• Contestás y aprobás acciones a Antigravity y Claude Code en vivo.
+• Pasás fotos por Wi-Fi sin cables y vinculás 2 PCs en red local.
+• Seguridad real: QR de 1 uso + PIN de 6 dígitos que se destruye tras 3 fallos.
 
-Comentá "ISLA" y te mando el enlace de GitHub por DM 📩
+Guardá este video para no perderlo y comentá "GLASS" para recibir el link (o entrá desde mi bio OpenDev.lab) 📩
 
-#opensource #programacion #setupdesk #windows11
+#opensource #windows11 #programadores #setupdesk
 
 ---
 📌 PRIMER COMENTARIO:
-Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en tu PC, comentá "ISLA" o mirá el link en mi bio 👇
+Disponible gratis en GitHub (`hebertsb/glass-island`) y en mi catálogo OpenDev.lab (link en bio). Comentá "GLASS" 👇🔖
 ```
 
 #### Facebook Reels
 ```text
-﻿¿Tenés un celular viejo o una tablet guardada? La podés convertir en un Stream Deck y panel de control en vivo para tu PC con Windows, totalmente gratis.
+¿Querés manejar tu PC con Windows 11 desde el celular, cambiar ventanas de monitor, abrir tus apps favoritas y aprobar acciones de Antigravity o Claude Code sin pagar nada?
 
-Acabo de lanzar GlassIsland v2.0 (Open Source):
-- Abre tus apps y juegos (VS Code, YouTube, Steam) en 1 toque y podés reordenar los íconos arrastrando.
-- Muestra CPU, RAM, batería y música en tiempo real.
-- Controla Wi-Fi, Bluetooth, brillo, micrófono y doble monitor desde tu mano.
-- Funciona en el navegador del celular, sin instalar nada extra.
+GlassIsland v2.0 une una Dynamic Island para tu escritorio con GlassDeck, un panel táctil por Wi-Fi local que funciona en Android y iPhone sin instalar ninguna app móvil:
+- Movés ventanas entre 2 monitores y minimizás todo en 1 toque.
+- Abrís tus programas y juegos con sus íconos reales.
+- Controlás Wi-Fi, Bluetooth, brillo y volumen.
+- Contestás y confirmás acciones a Antigravity o Claude Code en tiempo real.
+- Pasás fotos y archivos por Wi-Fi local sin perder calidad (GlassDrop) y vinculás 2 PCs.
+- Sin cuenta, sin anuncios y protegido con QR de 1 uso + PIN de 6 dígitos.
 
-Te dejé el link directo de descarga en GitHub en el primer comentario 👇
+Guardá el video y descargalo gratis desde el primer comentario 👇
 
-#OpenSource #Windows #Programacion #Tecnologia
+#OpenSource #Windows11 #Programacion #Tecnologia
 
 ---
-📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ, NUNCA EN EL POST):
-Aquí tenés el repositorio oficial en GitHub (v2.0.0 gratis y código abierto) 👇
-https://github.com/hebertsb/glass-island
-Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+📌 PRIMER COMENTARIO:
+Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0
 ```
 
 #### Estado de WhatsApp
 ```text
-﻿[TEXTO PARA ESTADO DE WHATSAPP]
-Acabo de lanzar la v2.0 de mi proyecto Open Source 🚀
-Convertís cualquier celular viejo en un Stream Deck táctil para controlar tu Windows (apps, música, CPU, doble monitor).
-Escribime "ISLA" y te paso el link gratis 👇
+📱 ¿Querés manejar tu PC desde tu celular sin pagar nada ni instalar apps?
 
----
-[MENSAJE LISTO PARA REENVIAR / SIGUIENTE ESTADO]
-Aquí está el repo en GitHub de GlassIsland v2.0 (es gratis y Open Source, si le dejás una ⭐ me ayudás un montón):
-https://github.com/hebertsb/glass-island
-Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+GlassIsland v2.0 (Open Source): Dynamic Island en Windows 11 + cambias ventanas de monitor, abrís tus apps, contestás a Antigravity/Claude Code y pasás fotos por Wi-Fi con QR + PIN.
+
+Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
 ### Día 5 (Mié 16) — GlassIsland v2.0 | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)
@@ -357,7 +362,7 @@ Avisos en vivo de Antigravity/Claude Code + envío Wi-Fi sin cables + Multi-PC +
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 6 (Jue 17 (Cambio @)) — DiscoClaro | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar @ a @opendev.lab
+### Día 6 (Jue 17 (Nombre → OpenDev.lab)) — DiscoClaro | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar Nombre a OpenDev.lab (el @ recién el 9 de ene)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
 - **Portada:** 0:12 — 50 GB ocultos en tu SSD
@@ -420,57 +425,56 @@ Con DiscoClaro (Open Source) ves al instante qué se está comiendo tu disco por
 Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 7 (Vie 18) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4`
-- **Portada:** 0:04 — Agentes IA desde tu celular
+### Día 7 (Vie 18) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4`
+- **Portada:** 0:03 — $150 vs $0 · Stream Deck GRATIS
 
 #### TikTok
 ```text
-Ya no me quedo pegado a la pantalla esperando a que mi agente de IA termine de programar. Con GlassIsland v2 veo qué ventana de VS Code está editando, qué archivos tocó y le apruebo o respondo desde el celular.
+Estaba por gastar $150 en un Stream Deck, así que mejor programé GlassIsland v2.0 gratis y Open Source para usar cualquier celular o tablet vieja como panel de control de Windows.
 
-Comenta "AGENTE" y te paso el repo gratis en GitHub 👇
+Comenta "ISLA" y te paso el repo de GitHub 👇
 
-#ia #programacion #vscode #opensource
+#opensource #windows #programacion #setup
 
 ---
-📌 PRIMER COMENTARIO FIJADO:
-Comenta "AGENTE" y te respondo con el link de GitHub (compatible con Antigravity y Claude Code) 👇🤖
+📌 PRIMER COMENTARIO FIJADO (publicarlo apenas subas el video):
+Comenta "ISLA" y te respondo con el link directo de GitHub (v2.0.0 gratis y sin suscripciones) 👇🔥
 ```
 
 #### Instagram Reels
 ```text
-Así monitoreo y controlo mis agentes de IA (Antigravity y Claude Code) desde el celular en tiempo real:
-- Qué ventana de VS Code y qué chat están activos
-- Memoria del chat en vivo + archivos modificados
-- Botones rápidos (/compact, Continúa, Aprobar / Denegar) directo a la ventana exacta
+Convertí mi celular viejo en un Stream Deck y panel táctil en vivo para mi laptop Windows — 100% Open Source y sin instalar apps en el teléfono.
 
-Es 100% gratis y Open Source. Comentá "AGENTE" y te mando el link 📩
+Tiene widgets de CPU/RAM, música, Wi-Fi/Bluetooth, controles multi-monitor y tus apps con sus íconos reales (hasta juegos de Steam).
 
-#inteligenciaartificial #desarrolloweb #programadores #opensource
+Comentá "ISLA" y te mando el enlace de GitHub por DM 📩
+
+#opensource #programacion #setupdesk #windows11
 
 ---
 📌 PRIMER COMENTARIO:
-Repo abierto en GitHub (v2.0.0) — comentá "AGENTE" o entrá desde mi perfil 👇
+Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en tu PC, comentá "ISLA" o mirá el link en mi bio 👇
 ```
 
 #### Facebook Reels
 ```text
-﻿Si programás con agentes de IA en VS Code (Antigravity o Claude Code), armé algo que te ahorra estar pegado a la silla esperando cada confirmación.
+﻿¿Tenés un celular viejo o una tablet guardada? La podés convertir en un Stream Deck y panel de control en vivo para tu PC con Windows, totalmente gratis.
 
-En GlassIsland v2.0 ahora podés ver desde tu celular:
-- Qué ventana exacta de VS Code está trabajando
-- Archivos que el agente acaba de editar en tiempo real
-- Memoria del chat y progreso de pasos
-- Aprobar, denegar o enviarle instrucciones directo desde el móvil
+Acabo de lanzar GlassIsland v2.0 (Open Source):
+- Abre tus apps y juegos (VS Code, YouTube, Steam) en 1 toque y podés reordenar los íconos arrastrando.
+- Muestra CPU, RAM, batería y música en tiempo real.
+- Controla Wi-Fi, Bluetooth, brillo, micrófono y doble monitor desde tu mano.
+- Funciona en el navegador del celular, sin instalar nada extra.
 
-Es 100% Open Source y gratis. Link del repositorio en el primer comentario 👇
+Te dejé el link directo de descarga en GitHub en el primer comentario 👇
 
-#InteligenciaArtificial #Programacion #VSCode #OpenSource
+#OpenSource #Windows #Programacion #Tecnologia
 
 ---
-📌 PRIMER COMENTARIO:
-Descargalo gratis desde GitHub (v2.0.0) 👇
+📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ, NUNCA EN EL POST):
+Aquí tenés el repositorio oficial en GitHub (v2.0.0 gratis y código abierto) 👇
 https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
@@ -478,13 +482,13 @@ Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 #### Estado de WhatsApp
 ```text
 ﻿[TEXTO PARA ESTADO DE WHATSAPP]
-Ahora puedo monitorear y aprobar mis agentes de IA de VS Code directo desde mi celular 🤖📱
-(Hasta con tanque de memoria en vivo y archivos editados).
-Escribime si querés el link del repo gratis 👇
+Acabo de lanzar la v2.0 de mi proyecto Open Source 🚀
+Convertís cualquier celular viejo en un Stream Deck táctil para controlar tu Windows (apps, música, CPU, doble monitor).
+Escribime "ISLA" y te paso el link gratis 👇
 
 ---
-[SIGUIENTE ESTADO / LINK]
-GlassIsland v2.0 Open Source en GitHub:
+[MENSAJE LISTO PARA REENVIAR / SIGUIENTE ESTADO]
+Aquí está el repo en GitHub de GlassIsland v2.0 (es gratis y Open Source, si le dejás una ⭐ me ayudás un montón):
 https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
@@ -623,7 +627,76 @@ Con DiscoClaro (gratis y Open Source) ves salud, temperatura real y recuperás g
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 10 (Lun 21) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
+### Día 10 (Lun 21) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4`
+- **Portada:** 0:04 — Agentes IA desde tu celular
+
+#### TikTok
+```text
+Ya no me quedo pegado a la pantalla esperando a que mi agente de IA termine de programar. Con GlassIsland v2 veo qué ventana de VS Code está editando, qué archivos tocó y le apruebo o respondo desde el celular.
+
+Comenta "AGENTE" y te paso el repo gratis en GitHub 👇
+
+#ia #programacion #vscode #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Comenta "AGENTE" y te respondo con el link de GitHub (compatible con Antigravity y Claude Code) 👇🤖
+```
+
+#### Instagram Reels
+```text
+Así monitoreo y controlo mis agentes de IA (Antigravity y Claude Code) desde el celular en tiempo real:
+- Qué ventana de VS Code y qué chat están activos
+- Memoria del chat en vivo + archivos modificados
+- Botones rápidos (/compact, Continúa, Aprobar / Denegar) directo a la ventana exacta
+
+Es 100% gratis y Open Source. Comentá "AGENTE" y te mando el link 📩
+
+#inteligenciaartificial #desarrolloweb #programadores #opensource
+
+---
+📌 PRIMER COMENTARIO:
+Repo abierto en GitHub (v2.0.0) — comentá "AGENTE" o entrá desde mi perfil 👇
+```
+
+#### Facebook Reels
+```text
+﻿Si programás con agentes de IA en VS Code (Antigravity o Claude Code), armé algo que te ahorra estar pegado a la silla esperando cada confirmación.
+
+En GlassIsland v2.0 ahora podés ver desde tu celular:
+- Qué ventana exacta de VS Code está trabajando
+- Archivos que el agente acaba de editar en tiempo real
+- Memoria del chat y progreso de pasos
+- Aprobar, denegar o enviarle instrucciones directo desde el móvil
+
+Es 100% Open Source y gratis. Link del repositorio en el primer comentario 👇
+
+#InteligenciaArtificial #Programacion #VSCode #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Descargalo gratis desde GitHub (v2.0.0) 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+```
+
+#### Estado de WhatsApp
+```text
+﻿[TEXTO PARA ESTADO DE WHATSAPP]
+Ahora puedo monitorear y aprobar mis agentes de IA de VS Code directo desde mi celular 🤖📱
+(Hasta con tanque de memoria en vivo y archivos editados).
+Escribime si querés el link del repo gratis 👇
+
+---
+[SIGUIENTE ESTADO / LINK]
+GlassIsland v2.0 Open Source en GitHub:
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 11 (Mar 22) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Asistente IA Nova en tu barra
@@ -685,7 +758,7 @@ Controlás música, apps, brillo, Pomodoro y comandos MCP solo hablando. 100% gr
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 11 (Mar 22) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
+### Día 12 (Mié 23) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4`
 - **Portada:** 0:05 — Así aseguras tu PC por Wi-Fi
@@ -752,7 +825,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 12 (Mié 23) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
+### Día 13 (Jue 24) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 trucos en tu Dynamic Island
@@ -815,7 +888,7 @@ Liquid Glass reactivo a tu música + Estante de archivos + Portapapeles + Modo F
 100% gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 13 (Jue 24) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
+### Día 14 (Vie 25) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Reordena apps como iOS en Windows
@@ -874,7 +947,7 @@ GlassIsland v2.0 se adapta a cualquier pantalla (vertical, horizontal o iPad) y 
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 14 (Vie 25) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
+### Día 15 (Sáb 26) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 mejoras nuevas + Multi-PC

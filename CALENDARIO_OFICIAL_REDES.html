@@ -1,0 +1,1329 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Calendario Oficial Multi-Red — OpenDev.lab (12 Días)</title>
+<style>
+  :root {
+    --bg: #f6f8fc; --surface: #ffffff; --ink: #0f172a; --muted: #475569;
+    --border: #e2e8f0; --primary: #2563eb; --accent: #0ea5e9; --dc: #ea580c; --ok: #059669;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: radial-gradient(circle at 12% 8%, #dbeafe 0%, transparent 40%), radial-gradient(circle at 88% 12%, #fce7f3 0%, transparent 38%), var(--bg); color: var(--ink); }
+  .wrap { max-width: 1360px; margin: 0 auto; padding: 28px 20px 64px; }
+  header { background: linear-gradient(135deg, #0f172a, #1e293b); color: #f8fafc; border-radius: 24px; padding: 28px 32px; box-shadow: 0 20px 44px rgba(15,23,42,.16); margin-bottom: 24px; }
+  header h1 { margin: 0 0 8px; font-size: 30px; }
+  header p { margin: 0 0 14px; color: #cbd5e1; }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .links a { color: #38bdf8; text-decoration: none; background: rgba(56,189,248,.14); border: 1px solid rgba(56,189,248,.35); padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: 13px; }
+  .nav-days { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 24px; }
+  .nav-days a { text-decoration: none; background: #fff; border: 1px solid var(--border); color: var(--ink); padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: 13px; }
+  .nav-days a:hover { border-color: var(--primary); color: var(--primary); }
+  .schedule-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .slot { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; }
+  .slot strong { display: block; color: var(--primary); font-size: 14px; }
+  .slot span { font-size: 13px; color: var(--muted); }
+  .day-card { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 22px 24px; margin-bottom: 22px; box-shadow: 0 10px 28px rgba(15,23,42,.05); }
+  .day-header h2 { margin: 10px 0 12px; font-size: 21px; }
+  .day-pill, .prod-pill, .kw-pill { display: inline-block; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; margin-right: 8px; }
+  .day-pill { background: #e0f2fe; color: #0369a1; }
+  .badge-gi { background: #ede9fe; color: #6d28d9; }
+  .badge-dc { background: #ffedd5; color: #c2410c; }
+  .kw-pill { background: #dcfce7; color: #15803d; }
+  .meta-paths { background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; font-size: 13px; line-height: 1.65; color: var(--muted); margin-bottom: 16px; overflow-wrap: anywhere; }
+  .meta-paths code { color: var(--ink); font-family: Consolas, monospace; font-size: 12px; }
+  .nets-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+  .net-card { border: 1px solid var(--border); border-radius: 16px; padding: 14px; background: #fbfdff; display: flex; flex-direction: column; }
+  .net-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .net-name { font-weight: 800; font-size: 14px; color: var(--ink); }
+  .net-actions { display: flex; align-items: center; gap: 10px; }
+  .done-chk { font-size: 12px; color: var(--muted); font-weight: 700; display: flex; align-items: center; gap: 4px; cursor: pointer; }
+  .copy-btn { border: 0; background: var(--primary); color: #fff; padding: 6px 12px; border-radius: 999px; font-weight: 700; font-size: 12px; cursor: pointer; }
+  .copy-btn.ok { background: var(--ok); }
+  pre { margin: 0; white-space: pre-wrap; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; line-height: 1.48; color: #1e293b; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; flex: 1; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Calendario Oficial Multi-Red — OpenDev.lab (12 Días · 48 Publicaciones)</h1>
+    <p>Tocá <strong>Copiar texto</strong> en cualquier red, pegalo y marcá <strong>Publicado</strong> (tu progreso se guarda automáticamente en este navegador).</p>
+    <div class="links">
+      <a href="https://opendev-lab.hebertsb08.workers.dev" target="_blank">Web OpenDev.lab</a>
+      <a href="https://github.com/hebertsb/glass-island/releases/tag/v2.0.0" target="_blank">GlassIsland v2.0.0</a>
+      <a href="https://github.com/hebertsb/discoclaro" target="_blank">DiscoClaro GitHub</a>
+    </div>
+  </header>
+
+  <div class="schedule-bar">
+    <div class="slot"><strong>12:30 · Estado de WhatsApp</strong><span>Versión liviana (&lt;15 MB) + link directo a OpenDev.lab</span></div>
+    <div class="slot"><strong>19:00 · TikTok</strong><span>MP4 principal · 0 links en descripción · Fijar primer comentario</span></div>
+    <div class="slot"><strong>19:30 · Instagram Reels</strong><span>MP4 original sin marca de agua · Fijar primer comentario</span></div>
+    <div class="slot"><strong>20:00 · Facebook Reels</strong><span>0 links en el post · Pegar links SOLO en el primer comentario</span></div>
+  </div>
+
+  <nav class="nav-days">
+    <a href="#dia-1">Día 1 (Hoy Sáb 12)</a><a href="#dia-2">Día 2 (Dom 13)</a><a href="#dia-3">Día 3 (Lun 14)</a><a href="#dia-4">Día 4 (Mar 15)</a><a href="#dia-5">Día 5 (Mié 16)</a><a href="#dia-6">Día 6 (Jue 17 (Cambio @))</a><a href="#dia-7">Día 7 (Vie 18)</a><a href="#dia-8">Día 8 (Sáb 19)</a><a href="#dia-9">Día 9 (Dom 20)</a><a href="#dia-10">Día 10 (Lun 21)</a><a href="#dia-11">Día 11 (Mar 22)</a><a href="#dia-12">Día 12 (Mié 23)</a>
+  </nav>
+
+  
+      <section class="day-card" id="dia-1">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 1 · Hoy Sáb 12</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: ISLA</span>
+          </div>
+          <h2>#0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:04 — Dynamic Island + Stream Deck GRATIS</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d1_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d1_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d1_tiktok">Unifiqué dos proyectos en una sola app Open Source para Windows 11: Dynamic Island flotante con asistente de voz Nova + tu celular viejo convertido en Stream Deck y consola de Agentes IA (GlassDeck).
+
+100% gratis, corre local en tu PC y sin suscripciones. Link directo en mi bio (OpenDev.lab) o comentá &quot;ISLA&quot; y te paso el GitHub 👇
+
+#windows11 #opensource #programacion #setup
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Comentá &quot;ISLA&quot; y te respondo con el link directo de descarga (también lo tenés en el link de mi perfil OpenDev.lab) 👇✨</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d1_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d1_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d1_instagram_reels">Dynamic Island en Windows 11 + tu celular viejo como Stream Deck y consola de IA en una sola app Open Source.
+
+GlassIsland v2.0 une ambos mundos:
+• Isla flotante con música, Focus, estante de archivos y asistente por voz Nova.
+• GlassDeck móvil con QR + PIN seguro, íconos reales de apps/juegos, monitor en vivo de Antigravity y Claude Code, transferencia Wi-Fi sin cables y Multi-PC.
+
+Comentá &quot;ISLA&quot; y te paso el enlace del repositorio (o entrá directo desde el link de mi bio).
+
+#opensource #windows11 #setupdev #tecnologia
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Comentá &quot;ISLA&quot; para recibir el link directo al Release v2.0 en GitHub 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d1_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d1_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d1_facebook">Unifiqué dos proyectos en una sola app Open Source para Windows 11: GlassIsland v2.0.
+
+En tu PC tenés una Dynamic Island flotante con música, modo Focus, estante de archivos, portapapeles y el asistente por voz Nova. Y al escanear el QR con PIN seguro, tu celular o tablet se convierte en GlassDeck: Stream Deck con íconos reales, consola en vivo para Antigravity y Claude Code, transferencia Wi-Fi sin perder calidad y puente Multi-PC.
+
+Es 100% gratis y de código abierto. Comentá &quot;ISLA&quot; o descargalo directo desde mi catálogo en el primer comentario 👇
+
+#Windows11 #OpenSource #Programacion #Tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Descarga directa y código abierto en OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d1_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d1_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d1_whatsapp_estado">🚀 Lanzamiento oficial: GlassIsland v2.0 (Open Source para Windows 11)
+
+Dynamic Island con asistente Nova en tu PC + tu celular convertido en Stream Deck y consola de IA. Todo en 1 sola app gratis.
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-2">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 2 · Dom 13</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: ISLA</span>
+          </div>
+          <h2>#1: Tu celular viejo como Stream Deck ($150 vs $0)</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:03 — $150 vs $0 · Stream Deck GRATIS</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d2_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d2_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d2_tiktok">Estaba por gastar $150 en un Stream Deck, así que mejor programé GlassIsland v2.0 gratis y Open Source para usar cualquier celular o tablet vieja como panel de control de Windows.
+
+Comenta &quot;ISLA&quot; y te paso el repo de GitHub 👇
+
+#opensource #windows #programacion #setup
+
+---
+📌 PRIMER COMENTARIO FIJADO (publicarlo apenas subas el video):
+Comenta &quot;ISLA&quot; y te respondo con el link directo de GitHub (v2.0.0 gratis y sin suscripciones) 👇🔥</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d2_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d2_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d2_instagram_reels">Convertí mi celular viejo en un Stream Deck y panel táctil en vivo para mi laptop Windows — 100% Open Source y sin instalar apps en el teléfono.
+
+Tiene widgets de CPU/RAM, música, Wi-Fi/Bluetooth, controles multi-monitor y tus apps con sus íconos reales (hasta juegos de Steam).
+
+Comentá &quot;ISLA&quot; y te mando el enlace de GitHub por DM 📩
+
+#opensource #programacion #setupdesk #windows11
+
+---
+📌 PRIMER COMENTARIO:
+Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en tu PC, comentá &quot;ISLA&quot; o mirá el link en mi bio 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d2_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d2_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d2_facebook">﻿¿Tenés un celular viejo o una tablet guardada? La podés convertir en un Stream Deck y panel de control en vivo para tu PC con Windows, totalmente gratis.
+
+Acabo de lanzar GlassIsland v2.0 (Open Source):
+- Abre tus apps y juegos (VS Code, YouTube, Steam) en 1 toque y podés reordenar los íconos arrastrando.
+- Muestra CPU, RAM, batería y música en tiempo real.
+- Controla Wi-Fi, Bluetooth, brillo, micrófono y doble monitor desde tu mano.
+- Funciona en el navegador del celular, sin instalar nada extra.
+
+Te dejé el link directo de descarga en GitHub en el primer comentario 👇
+
+#OpenSource #Windows #Programacion #Tecnologia
+
+---
+📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ, NUNCA EN EL POST):
+Aquí tenés el repositorio oficial en GitHub (v2.0.0 gratis y código abierto) 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d2_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d2_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d2_whatsapp_estado">﻿[TEXTO PARA ESTADO DE WHATSAPP]
+Acabo de lanzar la v2.0 de mi proyecto Open Source 🚀
+Convertís cualquier celular viejo en un Stream Deck táctil para controlar tu Windows (apps, música, CPU, doble monitor).
+Escribime &quot;ISLA&quot; y te paso el link gratis 👇
+
+---
+[MENSAJE LISTO PARA REENVIAR / SIGUIENTE ESTADO]
+Aquí está el repo en GitHub de GlassIsland v2.0 (es gratis y Open Source, si le dejás una ⭐ me ayudás un montón):
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-3">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 3 · Lun 14</span>
+            <span class="prod-pill badge-dc">DiscoClaro</span>
+            <span class="kw-pill">Palabra clave: DISCO</span>
+          </div>
+          <h2>#1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:05 — ¿Disco C: en rojo? Límpialo GRATIS</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d3_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d3_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d3_tiktok">¿Tu disco C: se puso en rojo y no tenés idea de qué se está comiendo el espacio?
+
+Armé DiscoClaro: una app Open Source y 100% local para Windows 10/11 que te muestra el espacio oculto, te pronostica en cuántos días se llena tu disco y limpia cachés seguras (Docker, pip, npm) en 1 clic sin borrar tus archivos personales.
+
+Link en mi bio (OpenDev.lab) o comentá &quot;DISCO&quot; y te paso el GitHub 👇
+
+#windows11 #opensource #trucosdepc #programacion
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+100% gratis, sin anuncios y código abierto (MIT). Comentá &quot;DISCO&quot; y te paso el enlace de descarga (también está en mi bio OpenDev.lab) 👇✨</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d3_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d3_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d3_instagram_reels">Cuando el disco C: de Windows se pone en rojo y ni borrando fotos baja… casi siempre son cachés ocultas de desarrollo (Docker, pip, uv, npm) y archivos temporales.
+
+Creé DiscoClaro (100% local y Open Source para Windows 10/11):
+• Detecta espacio no explicado fuera de carpetas visibles.
+• Pronostica en cuántos días se llena tu disco según tu crecimiento real.
+• Limpia hasta 30–40 GB en &quot;Nivel 01 Seguro&quot; sin tocar nada importante.
+
+Comentá &quot;DISCO&quot; y te mando el enlace de GitHub por DM (o entrá desde mi bio OpenDev.lab) 📩
+
+#windows11 #opensource #programacion #productividad
+
+---
+📌 PRIMER COMENTARIO:
+Gratis y código abierto bajo licencia MIT. Comentá &quot;DISCO&quot; o descargalo desde el link de mi perfil OpenDev.lab 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d3_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d3_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d3_facebook">¿Alguna vez tu disco C: en Windows se puso en rojo y no sabías qué estaba ocupando tantos gigas?
+
+Armé DiscoClaro, un ejecutable 100% local y Open Source para Windows 10 y 11 que analiza tu almacenamiento sin subir nada a la nube:
+- Te muestra cuántos GB &quot;invisibles&quot; hay fuera de tus carpetas normales.
+- Calcula un pronóstico real de cuántos días te quedan antes de llenarlo.
+- Clasifica todo en niveles de riesgo para que limpies cachés regenerables (Docker, npm, pip, temporales) en 1 clic sin miedo a romper nada.
+
+Te dejé el link de descarga gratis y el repositorio de GitHub en el primer comentario 👇
+
+#Windows11 #OpenSource #Tecnologia #Programacion
+
+---
+📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ):
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio oficial DiscoClaro (MIT): https://github.com/hebertsb/discoclaro</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d3_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d3_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d3_whatsapp_estado">💾 ¿Tu disco C: en Windows se llena solo y no sabés qué borrar?
+
+Creé DiscoClaro (100% gratis, local y Open Source): te muestra qué carpetas están creciendo y limpia GB de caché segura en 1 clic sin riesgo.
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-4">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 4 · Mar 15</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: AGENTE</span>
+          </div>
+          <h2>#2: Controla Antigravity y Claude Code desde el celular</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:04 — Agentes IA desde tu celular</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d4_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d4_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d4_tiktok">Ya no me quedo pegado a la pantalla esperando a que mi agente de IA termine de programar. Con GlassIsland v2 veo qué ventana de VS Code está editando, qué archivos tocó y le apruebo o respondo desde el celular.
+
+Comenta &quot;AGENTE&quot; y te paso el repo gratis en GitHub 👇
+
+#ia #programacion #vscode #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Comenta &quot;AGENTE&quot; y te respondo con el link de GitHub (compatible con Antigravity y Claude Code) 👇🤖</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d4_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d4_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d4_instagram_reels">Así monitoreo y controlo mis agentes de IA (Antigravity y Claude Code) desde el celular en tiempo real:
+- Qué ventana de VS Code y qué chat están activos
+- Memoria del chat en vivo + archivos modificados
+- Botones rápidos (/compact, Continúa, Aprobar / Denegar) directo a la ventana exacta
+
+Es 100% gratis y Open Source. Comentá &quot;AGENTE&quot; y te mando el link 📩
+
+#inteligenciaartificial #desarrolloweb #programadores #opensource
+
+---
+📌 PRIMER COMENTARIO:
+Repo abierto en GitHub (v2.0.0) — comentá &quot;AGENTE&quot; o entrá desde mi perfil 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d4_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d4_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d4_facebook">﻿Si programás con agentes de IA en VS Code (Antigravity o Claude Code), armé algo que te ahorra estar pegado a la silla esperando cada confirmación.
+
+En GlassIsland v2.0 ahora podés ver desde tu celular:
+- Qué ventana exacta de VS Code está trabajando
+- Archivos que el agente acaba de editar en tiempo real
+- Memoria del chat y progreso de pasos
+- Aprobar, denegar o enviarle instrucciones directo desde el móvil
+
+Es 100% Open Source y gratis. Link del repositorio en el primer comentario 👇
+
+#InteligenciaArtificial #Programacion #VSCode #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Descargalo gratis desde GitHub (v2.0.0) 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d4_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d4_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d4_whatsapp_estado">﻿[TEXTO PARA ESTADO DE WHATSAPP]
+Ahora puedo monitorear y aprobar mis agentes de IA de VS Code directo desde mi celular 🤖📱
+(Hasta con tanque de memoria en vivo y archivos editados).
+Escribime si querés el link del repo gratis 👇
+
+---
+[SIGUIENTE ESTADO / LINK]
+GlassIsland v2.0 Open Source en GitHub:
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-5">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 5 · Mié 16</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: DROP</span>
+          </div>
+          <h2>#4: GlassDrop — AirDrop local gratis para Windows</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:04 — AirDrop GRATIS para Windows</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d5_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d5_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d5_tiktok">¿Todavía te mandás tus propias fotos o videos por WhatsApp para pasarlos a tu laptop? Armé un &quot;AirDrop&quot; local para Windows dentro de GlassIsland v2: sin cables, sin internet, sin perder calidad y te ordena todo solo en carpetas.
+
+Comenta &quot;DROP&quot; y te paso el link gratis 👇
+
+#windows #trucosdepc #opensource #tecnologia
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Funciona con Android y iPhone sin instalar ninguna app en el celular. Comenta &quot;DROP&quot; y te paso el link de GitHub 👇📁</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d5_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d5_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d5_instagram_reels">Deja de pasarte fotos por WhatsApp o buscar cables USB 🔌❌
+
+Con GlassDrop (incluido en GlassIsland v2):
+- Pasás fotos, videos y PDFs del celular a Windows por Wi-Fi local sin pérdida de calidad
+- Se ordenan solos por categoría (Imágenes, Videos, Documentos)
+- También enviás texto directo al Ctrl+V de tu PC
+
+Gratis y Open Source. Comentá &quot;DROP&quot; y te mando el enlace 📩
+
+#trucoswindows #tecnologia #opensource #productividad
+
+---
+📌 PRIMER COMENTARIO:
+Compatible con Android y iPhone desde el navegador. Comentá &quot;DROP&quot; o mirá el link en mi bio 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d5_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d5_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d5_facebook">﻿Si todavía te mandás tus propias fotos o archivos por WhatsApp para pasarlos del celular a la computadora, esto te va a ahorrar un montón de tiempo.
+
+GlassDrop (incluido en GlassIsland v2.0) funciona como un AirDrop local para Windows:
+- Sin cables ni subir tus archivos privados a internet.
+- Sin compresión ni pérdida de calidad.
+- Te ordena automáticamente todo en Descargas\GlassDrop (Imágenes, Videos, Documentos).
+- Incluye envío rápido al portapapeles (Ctrl+V).
+
+Link gratis en GitHub en el primer comentario 👇
+
+#Windows #Tecnologia #Productividad #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Descargalo gratis desde GitHub 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d5_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d5_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d5_whatsapp_estado">﻿[TEXTO PARA ESTADO DE WHATSAPP]
+Deja de pasarte fotos a vos mismo por WhatsApp 😅
+Con GlassDrop (mi app Open Source) pasás fotos, videos y docs del cel a tu laptop por Wi-Fi sin perder calidad y se ordenan solos en carpetas.
+Escribime y te paso el link gratis 👇
+
+---
+[SIGUIENTE ESTADO / LINK]
+Link directo en GitHub (GlassIsland v2.0):
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-6">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 6 · Jue 17 (Cambio @)</span>
+            <span class="prod-pill badge-dc">DiscoClaro</span>
+            <span class="kw-pill">Palabra clave: SSD</span>
+          </div>
+          <h2>#2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar @ a @opendev.lab</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:12 — 50 GB ocultos en tu SSD</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d6_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d6_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d6_tiktok">Si usás Docker, WSL2 o modelos de IA locales (como Ollama), seguro tenés 50 GB atrapados en tu SSD sin darte cuenta.
+
+Con DiscoClaro podés hacerle una &quot;autopsia&quot; real a tu disco en segundos: detecta docker_data.vhdx, modelos de IA, node_modules y restos de apps desinstaladas. Y nada se borra solo, vos decidís todo.
+
+Comentá &quot;SSD&quot; y te paso el repo gratis en GitHub (o mirá el link en mi bio OpenDev.lab) 👇
+
+#docker #ia #windows11 #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Reglas abiertas en TOML, 100% local y gratis (MIT). Comentá &quot;SSD&quot; y te respondo con el link directo 👇⚡</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d6_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d6_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d6_instagram_reels">Hice una autopsia a mi SSD de desarrollo y encontré más de 50 GB escondidos entre Docker WSL2 (`docker_data.vhdx`) y modelos viejos de Ollama.
+
+Con DiscoClaro (Open Source para Windows 10/11):
+• Explora por categorías reales: Contenedores, Modelos IA, Proyectos y Restos.
+• Reglas transparentes en TOML — nada se ejecuta ni se borra solo.
+• 100% local, sin telemetría y licencia MIT.
+
+Comentá &quot;SSD&quot; y te mando el enlace del repo 📩
+
+#programacion #docker #inteligenciaartificial #opensource
+
+---
+📌 PRIMER COMENTARIO:
+Disponible gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá &quot;SSD&quot; 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d6_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d6_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d6_facebook">Si programás en Windows con Docker, WSL2 o corrés modelos de IA locales con Ollama, probablemente tenés decenas de gigas escondidos en archivos virtuales `.vhdx` y cachés que el Explorador de Windows no te deja ver fácil.
+
+DiscoClaro es mi herramienta Open Source que hace una &quot;autopsia&quot; clara por categorías (Contenedores, Modelos IA, Mapa de disco, Restos de apps) con reglas transparentes: nada se elimina automáticamente sin tu confirmación.
+
+Link gratis en GitHub en el primer comentario 👇
+
+#Docker #Programacion #Windows11 #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Descargalo gratis desde OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Código fuente en GitHub: https://github.com/hebertsb/discoclaro</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d6_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d6_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d6_whatsapp_estado">🔍 ¿Usás Docker o modelos de IA en tu laptop y desapareció el espacio del SSD?
+
+Con DiscoClaro (Open Source) ves al instante qué se está comiendo tu disco por categorías y lo limpiás seguro.
+
+Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-7">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 7 · Vie 18</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: NOVA</span>
+          </div>
+          <h2>#6: Asistente por voz Nova + Cara animada + MCP en Windows 11</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:04 — Asistente IA Nova en tu barra</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d7_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d7_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d7_tiktok">Le puse un asistente por voz con cara animada dentro de mi Dynamic Island en Windows 11 (se llama Nova). Le hablás y controla música, brillo, apps, Pomodoro y hasta herramientas MCP sin tocar el teclado.
+
+100% local, gratis y Open Source. Link en mi bio (OpenDev.lab) o comentá &quot;NOVA&quot; y te paso el GitHub 👇
+
+#windows11 #opensource #ia #programacion
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Corre local en tu PC y es código abierto (MIT). Comentá &quot;NOVA&quot; y te paso el link de descarga (también está en mi perfil OpenDev.lab) 👇🤖</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d7_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d7_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d7_instagram_reels">Integré a Nova dentro de mi Dynamic Island para Windows 11: un asistente por voz con expresiones animadas en tiempo real.
+
+Sin soltar lo que estás haciendo podés pedirle:
+• Cambiar música, volumen o brillo.
+• Abrir VS Code, navegador o cualquier app.
+• Iniciar un bloque Pomodoro Focus.
+• Disparar acciones conectadas por MCP (como actualizar un catálogo web por voz).
+
+100% gratis y Open Source. Comentá &quot;NOVA&quot; y te mando el link por DM (o entrá desde mi bio OpenDev.lab) 📩
+
+#windows11 #inteligenciaartificial #opensource #setupdev
+
+---
+📌 PRIMER COMENTARIO:
+Disponible en GlassIsland v2.0 (gratis en GitHub y en mi bio OpenDev.lab). Comentá &quot;NOVA&quot; 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d7_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d7_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d7_facebook">Le sumé a mi Dynamic Island para Windows 11 un asistente por voz llamado Nova, con cara animada reactiva.
+
+Le podés hablar directamente para controlar tu computadora sin tocar el teclado: cambiar música, ajustar brillo, abrir programas, arrancar un temporizador Pomodoro Focus o incluso disparar comandos MCP para automatizar tareas.
+
+Es gratis, corre en tu PC y el código es 100% abierto. Te dejé el enlace en el primer comentario 👇
+
+#Windows11 #InteligenciaArtificial #OpenSource #Programacion
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d7_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d7_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d7_whatsapp_estado">🎙️ Le puse un asistente por voz con cara animada dentro de mi Dynamic Island para Windows 11 (Nova).
+
+Controlás música, apps, brillo, Pomodoro y comandos MCP solo hablando. 100% gratis y Open Source.
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-8">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 8 · Sáb 19</span>
+            <span class="prod-pill badge-dc">DiscoClaro</span>
+            <span class="kw-pill">Palabra clave: NVME</span>
+          </div>
+          <h2>#3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:14 — Revisa tu SSD antes de perder todo</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d8_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d8_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d8_tiktok">Antes de que muera tu SSD NVMe de golpe, revisá estos 3 datos: salud restante, temperatura real y horas encendidas.
+
+En DiscoClaro integré monitoreo S.M.A.R.T. real + limpieza en 3 niveles de riesgo (Seguro, Revisar y Mover) en 1 solo clic, 100% gratis y sin instalar programas llenos de publicidad.
+
+Comentá &quot;NVME&quot; y te paso el link gratis (o entrá directo por mi bio OpenDev.lab) 👇
+
+#ssd #hardware #windows11 #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Gratis, Open Source y 100% local para Windows 10/11. Comentá &quot;NVME&quot; y te respondo con el enlace de GitHub 👇💾</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d8_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d8_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d8_instagram_reels">¿Sabés cuánta vida útil le queda realmente a tu SSD NVMe antes de que falle?
+
+DiscoClaro no solo limpia tu Windows sin riesgo:
+• Lee el desgaste real S.M.A.R.T. de tu SSD (% de salud, temperatura y horas de uso).
+• Separa tus gigas recuperables en 3 niveles: Seguro, Revisar y Mover.
+• Vacía papelera y cachés seguras en 1 clic, sin anuncios ni cuentas.
+
+Comentá &quot;NVME&quot; y te mando el repo por DM (o entrá desde mi perfil OpenDev.lab) 📩
+
+#hardware #windows11 #opensource #tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Proyecto Open Source bajo licencia MIT. Comentá &quot;NVME&quot; o mirá el link de mi perfil OpenDev.lab 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d8_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d8_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d8_facebook">Mucha gente recién se acuerda de respaldar sus archivos cuando el SSD ya dejó de arrancar.
+
+En DiscoClaro (herramienta gratis y Open Source para Windows 10/11) podés ver en segundos el estado real S.M.A.R.T. de tu SSD NVMe — vida restante, temperatura y horas de uso — además de liberar gigas con 3 niveles claros de riesgo (Seguro, Revisar y Mover).
+
+Link directo de descarga y código fuente en el primer comentario 👇
+
+#SSD #Windows11 #Hardware #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Descargalo gratis desde OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio en GitHub: https://github.com/hebertsb/discoclaro</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d8_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d8_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d8_whatsapp_estado">⚠️ ¿Revisaste alguna vez cuánta vida útil le queda a tu SSD NVMe?
+
+Con DiscoClaro (gratis y Open Source) ves salud, temperatura real y recuperás gigas en 1 clic sin borrar nada importante.
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-9">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 9 · Dom 20</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: SEGURIDAD</span>
+          </div>
+          <h2>#3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:05 — Así aseguras tu PC por Wi-Fi</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d9_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d9_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d9_tiktok">Cuando haces una app para controlar tu PC desde el celular por Wi-Fi, un simple link sin protección es un riesgo. Así blindé GlassIsland v2: QR de 1 solo uso (3 min), PIN de 6 dígitos, cookie HttpOnly y bloqueo automático si cierro la app.
+
+Comenta &quot;SEGURIDAD&quot; y te paso el código en GitHub 👇
+
+#ciberseguridad #programacion #opensource #desarrollador
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Todo el código está abierto para que lo revises o lo uses en tus proyectos. Comenta &quot;SEGURIDAD&quot; y te paso el link 👇🔒</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d9_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d9_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d9_instagram_reels">3 capas de seguridad que le puse a mi app Open Source para controlar Windows desde el celular sin exponer mi laptop:
+1. QR de 1 solo uso (expira en 3 min) + PIN dinámico de 6 dígitos
+2. Al 3er intento fallido se autodestruye y alerta en la PC
+3. Cookie HttpOnly exclusiva para tu celular + pantalla de bloqueo automática al cerrar GlassIsland
+
+Comentá &quot;SEGURIDAD&quot; y te paso el repo de GitHub 📩
+
+#ciberseguridad #programacion #dev #opensource
+
+---
+📌 PRIMER COMENTARIO:
+Si querés ver cómo está programado el flujo QR + PIN en Node/Electron, comentá &quot;SEGURIDAD&quot; 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d9_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d9_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d9_facebook">﻿Muchos programas para controlar la PC desde el celular abren un puerto local sin protección real. En GlassIsland v2.0 lo diseñé así:
+- QR de un solo uso con token de 128 bits (caduca en 3 minutos).
+- PIN de 6 dígitos visible solo en la laptop (máximo 3 intentos).
+- Apenas se verifica tu celular, el QR y el PIN se destruyen para siempre.
+- Si cerrás GlassIsland en la PC, el celular limpia y bloquea la sesión solo en 2 segundos.
+
+El código es 100% Open Source en GitHub (link en el primer comentario 👇).
+
+#Ciberseguridad #Programacion #OpenSource #Windows
+
+---
+📌 PRIMER COMENTARIO:
+Aquí podés revisar el código completo en GitHub 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d9_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d9_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d9_whatsapp_estado">﻿[TEXTO PARA ESTADO DE WHATSAPP]
+Le metí seguridad tipo banco al control remoto Wi-Fi de mi laptop 🔒
+QR de 1 solo uso + PIN de 6 dígitos + bloqueo automático si se cierra la app.
+Código abierto en GitHub, pedime el link 👇
+
+---
+[SIGUIENTE ESTADO / LINK]
+Repo oficial de GlassIsland v2.0:
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-10">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 10 · Lun 21</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: FOCUS</span>
+          </div>
+          <h2>#7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:04 — 4 trucos en tu Dynamic Island</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d10_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d10_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d10_tiktok">4 herramientas escondidas dentro de mi Dynamic Island Open Source para Windows 11 que uso todos los días: Liquid Glass que cambia de color con tu música, Estante para arrastrar archivos, historial de portapapeles y modo Pomodoro Focus.
+
+Gratis en mi bio (OpenDev.lab) o comentá &quot;FOCUS&quot; y te paso el GitHub 👇
+
+#windows11 #setup #productividad #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+100% gratis y sin suscripciones. Comentá &quot;FOCUS&quot; y te respondo con el enlace de descarga (también en mi perfil OpenDev.lab) 👇✨</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d10_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d10_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d10_instagram_reels">4 funciones que integré en la Dynamic Island de Windows 11 (GlassIsland v2.0) y terminaron reemplazando varias apps sueltas:
+
+1. Efecto Liquid Glass que adapta su color a la portada de tu canción en vivo.
+2. Estante (Shelf) para soltar fotos o PDFs y arrastrarlos a otra ventana.
+3. Historial de portapapeles en 1 clic.
+4. Modo Focus con Pomodoro + monitor de CPU y RAM.
+
+Comentá &quot;FOCUS&quot; y te paso el repo gratis (o mirá el link en mi bio OpenDev.lab) 📩
+
+#windows11 #productividad #opensource #setupdesk
+
+---
+📌 PRIMER COMENTARIO:
+Código abierto en GitHub y descarga directa en OpenDev.lab (link en bio). Comentá &quot;FOCUS&quot; 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d10_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d10_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d10_facebook">La Dynamic Island de GlassIsland v2.0 para Windows 11 no es solo decoración: reúne 4 herramientas que uso todo el día sin salir de mi ventana actual.
+
+1. Reproductor con efecto Liquid Glass que cambia de color según la portada de tu música.
+2. Estante de archivos (Shelf) para dejar archivos temporalmente mientras cambiás de carpeta o navegador.
+3. Historial rápido de portapapeles.
+4. Modo Focus con Pomodoro y métricas de CPU/RAM en vivo.
+
+Gratis y Open Source — link directo en el primer comentario 👇
+
+#Windows11 #Productividad #OpenSource #Tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Descarga directa en OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio en GitHub: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d10_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d10_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d10_whatsapp_estado">✨ 4 herramientas escondidas en mi Dynamic Island para Windows 11:
+Liquid Glass reactivo a tu música + Estante de archivos + Portapapeles + Modo Focus Pomodoro.
+
+100% gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-11">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 11 · Mar 22</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: TABLET</span>
+          </div>
+          <h2>#8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:04 — Reordena apps como iOS en Windows</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d11_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d11_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d11_tiktok">¿Tenés un iPhone viejo chiquito o una tablet juntando polvo? GlassIsland v2 se adapta a cualquier pantalla (vertical, horizontal o iPad), te deja reordenar tus apps temblando igual que en iOS y carga los íconos reales de tus programas y juegos de Steam.
+
+Gratis y Open Source en mi bio (OpenDev.lab) o comentá &quot;TABLET&quot; 👇
+
+#setup #windows11 #opensource #tecnologia
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+No instalás ninguna app en el celular ni en la tablet, corre directo en el navegador local. Comentá &quot;TABLET&quot; y te paso el GitHub 👇📱</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d11_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d11_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d11_instagram_reels">No importa si es un iPhone SE viejo, un Android en horizontal o un iPad guardado en el cajón: GlassIsland v2.0 se adapta automáticamente al tamaño de tu pantalla.
+
+• Tocás &quot;Ordenar&quot; y las apps tiemblan estilo iOS para acomodarlas a tu gusto.
+• Extrae automáticamente los íconos reales de tus programas y juegos instalados (VS Code, Antigravity, Steam, Counter-Strike 2).
+• Cero apps que instalar en el teléfono y 100% Open Source.
+
+Comentá &quot;TABLET&quot; y te mando el link por DM (o entrá desde mi perfil OpenDev.lab) 📩
+
+#setupdesk #windows11 #opensource #gaming
+
+---
+📌 PRIMER COMENTARIO:
+Compatible con Android, iPhone y iPad sin instalar apps móviles. Comentá &quot;TABLET&quot; o mirá mi bio OpenDev.lab 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d11_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d11_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d11_facebook">Si tenés una tablet vieja o un teléfono pequeño que ya no usás, con GlassIsland v2.0 lo convertís en un panel táctil adaptativo para tu PC con Windows 11.
+
+Se acomoda automáticamente a pantallas pequeñas, modo horizontal o iPad completo, extrae los íconos reales de tus programas y juegos de Steam, y tiene modo &quot;Ordenar&quot; estilo iOS para arrastrar y acomodar cada botón a tu manera.
+
+Es gratis, sin instalar apps en el celular y código abierto. Link en el primer comentario 👇
+
+#Windows11 #Setup #OpenSource #Tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Descarga directa en OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio en GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d11_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d11_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d11_whatsapp_estado">📱 ¿Tenés un celular viejo o una tablet guardada?
+GlassIsland v2.0 se adapta a cualquier pantalla (vertical, horizontal o iPad) y te deja reordenar tus apps y juegos de Windows como en iOS.
+
+Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-12">
+        <div class="day-header">
+          <div>
+            <span class="day-pill">Día 12 · Mié 23</span>
+            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+            <span class="kw-pill">Palabra clave: REPO</span>
+          </div>
+          <h2>#5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN</h2>
+          <div class="meta-paths">
+            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4</code></div>
+            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4</code></div>
+            <div><strong>Portada sugerida:</strong> 0:04 — 4 mejoras nuevas + Multi-PC</div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d12_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d12_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d12_tiktok">Ya salió GlassIsland v2.0 (Open Source para Windows): Wi-Fi y Bluetooth reales desde el cel, control multi-monitor, consola de Agentes IA y modo Multi-PC para vincular tu laptop y tu PC de escritorio.
+
+Comenta &quot;REPO&quot; y te paso el link de GitHub 👇
+
+#github #opensource #windows11 #programacion
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Acabo de subir el release v2.0.0 en GitHub totalmente gratis. Comenta &quot;REPO&quot; y te respondo con el enlace 👇🚀</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d12_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d12_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d12_instagram_reels">Lanzamiento oficial: GlassIsland v2.0 (Open Source) 🚀
+
+4 funciones nuevas que podés usar hoy gratis en Windows:
+1. Wi-Fi y Bluetooth reales (1 toque o mantener presionado para elegir red/audífonos)
+2. Control multi-monitor y botón Escritorio para todas tus pantallas
+3. Consola en vivo de Antigravity y Claude Code desde el celular
+4. Multi-PC en red local para compartir archivos y controlar 2 computadoras
+
+Comentá &quot;REPO&quot; y te mando el link de GitHub 📩
+
+#opensource #github #programacion #windows
+
+---
+📌 PRIMER COMENTARIO:
+Si le dejás una ⭐ en GitHub ayudás muchísimo al proyecto. Comentá &quot;REPO&quot; o entrá por el link de mi perfil 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d12_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d12_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d12_facebook">﻿Acabo de publicar la versión 2.0.0 de GlassIsland, mi proyecto Open Source de Dynamic Island + Panel táctil remoto para Windows 🚀
+
+Qué trae de nuevo:
+1. Controles reales de Wi-Fi y Bluetooth desde el celular (ves redes disponibles y dispositivos emparejados).
+2. Modo Multi-PC: vinculá tu PC y tu Laptop en la misma red con PIN para compartir archivos y controlarlas.
+3. Consola móvil para agentes de IA (Antigravity y Claude Code).
+4. Seguridad con QR de 1 solo uso + PIN de 6 dígitos.
+
+Te dejo el link del Release v2.0.0 en GitHub en el primer comentario 👇
+
+#OpenSource #GitHub #Windows #Programacion
+
+---
+📌 PRIMER COMENTARIO:
+Aquí tenés el repositorio y el Release v2.0.0 en GitHub 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d12_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d12_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d12_whatsapp_estado">﻿[TEXTO PARA ESTADO DE WHATSAPP]
+¡Lanzamiento oficial de GlassIsland v2.0! 🚀
+Dynamic Island para Windows + Stream Deck en tu cel + Agentes IA + Multi-PC, todo gratis y Open Source.
+Escribime &quot;REPO&quot; y te paso el link 👇
+
+---
+[SIGUIENTE ESTADO / LINK]
+GlassIsland v2.0.0 en GitHub:
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+</div>
+<script>
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const el = document.getElementById(btn.dataset.target);
+    await navigator.clipboard.writeText(el.innerText);
+    const old = btn.textContent;
+    btn.textContent = '¡Copiado!';
+    btn.classList.add('ok');
+    setTimeout(() => { btn.textContent = old; btn.classList.remove('ok'); }, 1600);
+  });
+});
+document.querySelectorAll('input[data-key]').forEach(chk => {
+  const k = 'opendev_cal_' + chk.dataset.key;
+  chk.checked = localStorage.getItem(k) === '1';
+  chk.addEventListener('change', () => localStorage.setItem(k, chk.checked ? '1' : '0'));
+});
+</script>
+</body>
+</html>

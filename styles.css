@@ -1271,13 +1271,26 @@ body[data-theme="obsidian-neon"] .site-footer {
   }
   .topbar-actions {
     width: 100%;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 8px;
   }
   .search-box {
-    flex: 1;
+    flex: 1 1 180px;
+    min-width: 160px;
   }
   .search-box input {
     width: 100%;
+  }
+  .social-links {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .social-icon-btn {
+    padding: 7px 12px;
+    font-size: 0.78rem;
   }
 }
 

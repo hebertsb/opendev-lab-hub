@@ -7,6 +7,12 @@ window.HUB_CONFIG = {
     "description": "Apps reales de código abierto que programamos y probamos en video. Sin anuncios, sin acortadores y listas para instalar.",
     "socials": [
       {
+        "label": "Instagram",
+        "handle": "@opendev.lab",
+        "url": "https://www.instagram.com/opendev.lab/",
+        "type": "instagram"
+      },
+      {
         "label": "TikTok",
         "handle": "@techia_oficial",
         "url": "https://www.tiktok.com/@techia_oficial",

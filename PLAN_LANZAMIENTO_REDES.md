@@ -22,7 +22,7 @@
 | **Día 4** | Mar 15 | **OpenDev UI Studio** | UI #1 (38s Demos Reales): ¿Por qué todas las webs de IA se ven iguales? 6 estilos vivos | 0:21 — 6 estilos UI reales para tu agente IA | `ESTILO` |
 | **Día 5** | Mié 16 | **GlassIsland v2.0** | #11 (46s Storytelling): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA | 0:03 — Tu PC en tu celular (GRATIS) | `GLASS` |
 | **Día 6** | Jue 17 (Nombre → OpenDev.lab) | **DiscoClaro v2.0** | DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis | 0:10 — Particiones y Clonador GRATIS | `CLONAR` |
-| **Día 7** | Vie 18 | **Diagramas UML Skill** | UML #1 (28s Dev): Genera los 5 diagramas UML e ICONIX para Sparx EA en 30s | 0:14 — 5 modelos UML e ICONIX con IA | `UML` |
+| **Día 7** | Vie 18 | **Diagramas UML Skill** | UML #1 (32s Dev): Genera tus 5 diagramas UML listos para Enterprise Architect en menos de 1 min | 0:14 — 5 diagramas UML en Enterprise Architect | `UML` |
 | **Día 8** | Sáb 19 | **GlassIsland v2.0** | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC) | 0:04 — Isla Dinámica para Programadores | `DEV` |
 | **Día 9** | Dom 20 | **DiscoClaro v2.0** | DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic | 0:05 — ¿Disco C: en rojo? Límpialo GRATIS | `DISCO` |
 | **Día 10** | Lun 21 | **OpenDev.lab MCP** | HUB #1 (25s MCP + Voz): Actualizo mi web y portafolio hablándole a mi Dynamic Island | 0:03 — Actualizo mi web por voz (MCP) | `MCP` |
@@ -433,16 +433,16 @@ Gestor visual de particiones + clonador verificado DiscoDrop para Windows, Mac y
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 7 (Vie 18) — Diagramas UML Skill | UML #1 (28s Dev): Genera los 5 diagramas UML e ICONIX para Sparx EA en 30s
+### Día 7 (Vie 18) — Diagramas UML Skill | UML #1 (32s Dev): Genera tus 5 diagramas UML listos para Enterprise Architect en menos de 1 min
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_WhatsApp_Estado.mp4`
-- **Portada:** 0:14 — 5 modelos UML e ICONIX con IA
+- **Portada:** 0:14 — 5 diagramas UML en Enterprise Architect
 
 #### TikTok
 ```text
-Si todavía dibujás a mano tus diagramas UML e ICONIX para la universidad o el trabajo, mirá esto.
+¿Seguís diseñando tus diagramas UML uno a uno en Enterprise Architect para la universidad o el trabajo? Mirá esto.
 
-Armé una skill Open Source para Claude Code y Antigravity que toma tus requerimientos y genera Modelo de Dominio, Casos de Uso, Robustez, Secuencia y Mapa de Navegación listos para abrir directo en Sparx Enterprise Architect. En segundos en vez de días.
+Armé una skill Open Source para Claude Code y Antigravity que toma tus requisitos y genera en segundos los diagramas completos (Modelo de Dominio, Casos de Uso, Clases, Secuencia y Componentes) listos para importar y abrir directo en Enterprise Architect.
 
 Guardalo y comentá "UML" (o descargalo en mi bio OpenDev.lab) 👇
 
@@ -450,34 +450,36 @@ Guardalo y comentá "UML" (o descargalo en mi bio OpenDev.lab) 👇
 
 ---
 📌 PRIMER COMENTARIO FIJADO:
-100% gratis y Open Source. Guardá este video y comentá "UML" para recibir el link de GitHub (también en mi perfil OpenDev.lab) 👇📐
+100% gratis y Open Source. Guardá este video y comentá "UML" para recibir el link de GitHub (también en mi perfil OpenDev.lab) 👇
 ```
 
 #### Instagram Reels
 ```text
-De requerimientos en texto a los 5 diagramas UML e ICONIX listos para abrir en Sparx Enterprise Architect — en 30 segundos.
+¿Seguís diseñando tus diagramas UML uno a uno en Enterprise Architect? De requisitos en texto a los 5 diagramas completos en menos de un minuto.
 
 Armé esta Skill Open Source para Claude Code y Antigravity que genera automáticamente:
 • Modelo de Dominio
 • Casos de Uso
-• Diagrama de Robustez (ICONIX)
+• Diagrama de Clases
 • Diagramas de Secuencia
-• Mapa de Navegación
+• Componentes y Arquitectura
 
-Guardá este video para tu próximo proyecto de ingeniería y comentá "UML" (o entrá desde mi bio OpenDev.lab) 📩
+Listos para importar y abrir directo en Enterprise Architect sin perder horas ordenando bloques ni flechas.
+
+Guardá este video para tu próximo proyecto de ingeniería y comentá "UML" (o entrá desde mi bio OpenDev.lab) 👇
 
 #programadores #ingenieriadesoftware #inteligenciaartificial #opensource
 
 ---
 📌 PRIMER COMENTARIO:
-Gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "UML" 👇🔖
+Gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "UML" 👇
 ```
 
 #### Facebook Reels
 ```text
-Si estudiás Ingeniería de Software o documentás sistemas en Sparx Enterprise Architect, sabés cuántas horas se van dibujando flechas y cajas de UML e ICONIX a mano.
+Si estudiás Ingeniería de Software o documentás sistemas en Enterprise Architect, sabés cuántas horas se van diseñando y alineando cada diagrama UML uno a uno.
 
-Creé una Skill Open Source para Claude Code y Antigravity que lee tus requerimientos y genera los 5 modelos completos (Dominio, Casos de Uso, Robustez ICONIX, Secuencia y Mapa de Navegación) listos para abrir directo en Enterprise Architect en segundos.
+Creé una Skill Open Source para Claude Code y Antigravity que lee tus requisitos y genera los 5 diagramas completos (Modelo de Dominio, Casos de Uso, Clases, Secuencia y Componentes) listos para importar y abrir directo en Enterprise Architect en segundos.
 
 Guardá el video y descargala gratis en el primer comentario 👇
 
@@ -491,7 +493,7 @@ Repositorio Diagramas UML Skill: https://github.com/hebertsb/diagramas-uml-ea
 
 #### Estado de WhatsApp
 ```text
-📐 Generá todos tus diagramas UML e ICONIX para Sparx Enterprise Architect en 30 segundos con IA.
+¿Seguís diseñando tus diagramas UML uno a uno en Enterprise Architect? Ahora salen en menos de un minuto con IA.
 
 Skill 100% gratis y Open Source para Claude Code y Antigravity 👉 https://opendev-lab.hebertsb08.workers.dev
 ```

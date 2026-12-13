@@ -1,44 +1,45 @@
-# Calendario Oficial Intercalado Multi-Red (18 Días · 72 Publicaciones) — OpenDev.lab
+# Calendario Oficial Intercalado Multi-App (21 Días · 84 Publicaciones) — OpenDev.lab
 
 - **Web oficial (Link en bio):** `https://opendev-lab.hebertsb08.workers.dev`
-- **GitHub GlassIsland v2.0:** `https://github.com/hebertsb/glass-island/releases/tag/v2.0.0`
-- **GitHub DiscoClaro v2.0 (Win/Mac/Linux):** `https://github.com/hebertsb/discoclaro/releases/latest`
-
-> **Próxima inserción intercalada:** En cuanto generemos los videos de **OpenDev UI Studio**, **Diagramas UML Skill** y **OpenDev.lab MCP**, los intercalamos cada 2 días para que nunca se repita producto y el calendario supere el mes completo.
+- **Instagram:** `@opendev.lab` (`https://www.instagram.com/opendev.lab/`)
+- **TikTok:** `@techia_oficial` *(Nombre visible → `OpenDev.lab` el 17 dic · `@` el 9 ene)*
 
 ## Rutina diaria (Hora Bolivia)
 | Hora | Red | Archivo | Regla clave |
 | :---: | :--- | :--- | :--- |
 | **12:30** | **Estado de WhatsApp** | `*_WhatsApp_Estado.mp4` (o DiscoClaro `9x16.mp4`) | Texto corto + link directo `opendev-lab.hebertsb08.workers.dev`. |
 | **19:00** | **TikTok** | `*_TikTok_Reels_Shorts.mp4` | Sin links en descripción. Portada brillante + fijar primer comentario. |
-| **19:30** | **Instagram Reels** | `*_TikTok_Reels_Shorts.mp4` | Subir MP4 original (sin marca de agua TikTok) + fijar comentario. |
+| **19:30** | **Instagram Reels** | `*_TikTok_Reels_Shorts.mp4` | Subir MP4 original en `9:16` (o Meta Business Suite) + fijar comentario. |
 | **20:00** | **Facebook Reels** | `*_TikTok_Reels_Shorts.mp4` | Sin links en descripción; pegar links SOLO en el primer comentario. |
 
-## Calendario Maestro Intercalado (12 Videos GlassIsland v2.0 + 6 Videos DiscoClaro v2.0)
+## Calendario Maestro Intercalado (5 Proyectos Open Source · 21 Videos Listos)
 
 | Día | Fecha | Producto | Video | Portada sugerida | Palabra clave |
 | :---: | :---: | :--- | :--- | :--- | :---: |
 | **Día 1** | Sáb 12 | **GlassIsland v2.0** | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck) | 0:04 — Dynamic Island + Stream Deck GRATIS | `ISLA` |
 | **Día 2** | HOY Dom 13 | **GlassIsland v2.0** | #9 (18s Viral): Windows ya puede tener Isla Dinámica mejorada + Celular | 0:10 — Isla Dinámica en Windows 11 (GRATIS) | `ISLA` |
-| **Día 3** | Lun 14 | **DiscoClaro v2.0** | DC #4 (Storytelling 49s): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos) | 0:07 — DiscoClaro v2.0 (Win · Mac · Linux) | `DISCO` |
-| **Día 4** | Mar 15 | **GlassIsland v2.0** | #11 (Storytelling 46s): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA | 0:03 — Tu PC en tu celular (GRATIS) | `GLASS` |
-| **Día 5** | Mié 16 | **DiscoClaro v2.0** | DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis | 0:10 — Particiones y Clonador GRATIS | `CLONAR` |
-| **Día 6** | Jue 17 (Nombre → OpenDev.lab) | **GlassIsland v2.0** | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC) | 0:04 — Isla Dinámica para Programadores | `DEV` |
-| **Día 7** | Vie 18 | **DiscoClaro v2.0** | DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic | 0:05 — ¿Disco C: en rojo? Límpialo GRATIS | `DISCO` |
-| **Día 8** | Sáb 19 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
-| **Día 9** | Dom 20 | **DiscoClaro v2.0** | DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos | 0:14 — Íconos reales + Limpieza segura | `LIMPIAR` |
-| **Día 10** | Lun 21 | **GlassIsland v2.0** | #4: GlassDrop — AirDrop local gratis para Windows sin cables | 0:04 — AirDrop GRATIS para Windows | `DROP` |
-| **Día 11** | Mar 22 | **DiscoClaro v2.0** | DC #2: Autopsia SSD (Docker WSL2 + Ollama IA) | 0:12 — 50 GB ocultos en tu SSD | `SSD` |
-| **Día 12** | Mié 23 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
-| **Día 13** | Jue 24 | **DiscoClaro v2.0** | DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
-| **Día 14** | Vie 25 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
-| **Día 15** | Sáb 26 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
-| **Día 16** | Dom 27 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
-| **Día 17** | Lun 28 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
-| **Día 18** | Mar 29 | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
+| **Día 3** | Lun 14 | **DiscoClaro v2.0** | DC #4 (49s Storytelling): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos) | 0:07 — DiscoClaro v2.0 (Win · Mac · Linux) | `DISCO` |
+| **Día 4** | Mar 15 | **OpenDev UI Studio** | UI #1 (38s Demos Reales): ¿Por qué todas las webs de IA se ven iguales? 6 estilos vivos | 0:21 — 6 estilos UI reales para tu agente IA | `ESTILO` |
+| **Día 5** | Mié 16 | **GlassIsland v2.0** | #11 (46s Storytelling): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA | 0:03 — Tu PC en tu celular (GRATIS) | `GLASS` |
+| **Día 6** | Jue 17 (Nombre → OpenDev.lab) | **DiscoClaro v2.0** | DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis | 0:10 — Particiones y Clonador GRATIS | `CLONAR` |
+| **Día 7** | Vie 18 | **Diagramas UML Skill** | UML #1 (28s Dev): Genera los 5 diagramas UML e ICONIX para Sparx EA en 30s | 0:14 — 5 modelos UML e ICONIX con IA | `UML` |
+| **Día 8** | Sáb 19 | **GlassIsland v2.0** | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC) | 0:04 — Isla Dinámica para Programadores | `DEV` |
+| **Día 9** | Dom 20 | **DiscoClaro v2.0** | DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic | 0:05 — ¿Disco C: en rojo? Límpialo GRATIS | `DISCO` |
+| **Día 10** | Lun 21 | **OpenDev.lab MCP** | HUB #1 (25s MCP + Voz): Actualizo mi web y portafolio hablándole a mi Dynamic Island | 0:03 — Actualizo mi web por voz (MCP) | `MCP` |
+| **Día 11** | Mar 22 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
+| **Día 12** | Mié 23 | **DiscoClaro v2.0** | DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos | 0:14 — Íconos reales + Limpieza segura | `LIMPIAR` |
+| **Día 13** | Jue 24 | **GlassIsland v2.0** | #4: GlassDrop — AirDrop local gratis para Windows sin cables | 0:04 — AirDrop GRATIS para Windows | `DROP` |
+| **Día 14** | Vie 25 | **DiscoClaro v2.0** | DC #2: Autopsia SSD (Docker WSL2 + Ollama IA) | 0:12 — 50 GB ocultos en tu SSD | `SSD` |
+| **Día 15** | Sáb 26 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
+| **Día 16** | Dom 27 | **DiscoClaro v2.0** | DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
+| **Día 17** | Lun 28 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
+| **Día 18** | Mar 29 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
+| **Día 19** | Mié 30 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
+| **Día 20** | Jue 31 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
+| **Día 21** | Vie 1 Ene | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
 
 ---
-## Copybook Completo (18 Días × 4 Redes = 72 Publicaciones Listas)
+## Copybook Completo (21 Días × 4 Redes = 84 Publicaciones Listas)
 
 ### Día 1 (Sáb 12) — GlassIsland v2.0 | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4`
@@ -161,7 +162,7 @@ Se llama GlassIsland v2.0 — 100% gratis y Open Source.
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 3 (Lun 14) — DiscoClaro v2.0 | DC #4 (Storytelling 49s): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos)
+### Día 3 (Lun 14) — DiscoClaro v2.0 | DC #4 (49s Storytelling): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_WhatsApp_Estado.mp4`
 - **Portada:** 0:07 — DiscoClaro v2.0 (Win · Mac · Linux)
@@ -232,7 +233,73 @@ Release v2.0.0 en GitHub (Windows / macOS / Linux): https://github.com/hebertsb/
 Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 4 (Mar 15) — GlassIsland v2.0 | #11 (Storytelling 46s): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA
+### Día 4 (Mar 15) — OpenDev UI Studio | UI #1 (38s Demos Reales): ¿Por qué todas las webs de IA se ven iguales? 6 estilos vivos
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-ui-studio\marketing_redes\01_OPENDEV_UI_STUDIO_6_ESTILOS\OpenDevUIStudio_01_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-ui-studio\marketing_redes\01_OPENDEV_UI_STUDIO_6_ESTILOS\OpenDevUIStudio_01_WhatsApp_Estado.mp4`
+- **Portada:** 0:21 — 6 estilos UI reales para tu agente IA
+
+#### TikTok
+```text
+¿Notaste que casi todas las webs hechas con IA se ven iguales? Fondo negro, columna flaca y llena de emojis.
+
+Creé OpenDev UI Studio v1.5.0: un plugin Open Source para Antigravity, Claude Code, Codex, Cursor y Windsurf que se instala en 1 comando y le enseña a tu agente 6 estilos reales con física viva (React, Next.js, Vue, Angular, Astro o HTML).
+
+100% gratis en mi bio (OpenDev.lab). Guardalo y comentá "ESTILO" 👇
+
+#desarrolloweb #ia #opensource #frontend
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Instalación en 1 comando y código abierto (MIT). Guardá el video y comentá "ESTILO" para recibir el GitHub (también en mi bio OpenDev.lab) 👇✨
+```
+
+#### Instagram Reels
+```text
+Basta de webs genéricas con fondo oscuro y tarjetas idénticas hechas por IA.
+
+Lancé OpenDev UI Studio v1.5.0 (Open Source): un plugin multi-agente para Antigravity, Claude Code, Codex, Cursor y Windsurf que se instala en 1 comando e incluye 6 estilos completos con demos reales:
+• Chromatic Motion (Esfera 3D + Dock elástico SVG)
+• Corporate Precision
+• Luxury Editorial
+• Thematic Realism
+• Kinetic Sport
+• Playful Animated Studio
+
+Funciona en React, Next.js, Vue, Angular, Astro o HTML puro. Guardalo y comentá "ESTILO" (o entrá desde mi bio OpenDev.lab) 📩
+
+#frontend #uidesign #inteligenciaartificial #opensource
+
+---
+📌 PRIMER COMENTARIO:
+100% gratis bajo licencia MIT. Comentá "ESTILO" o descargalo directo desde mi bio OpenDev.lab 👇🔖
+```
+
+#### Facebook Reels
+```text
+Si usás agentes de IA para programar interfaces (Antigravity, Claude Code, Codex, Cursor o Windsurf), seguro notaste que por defecto casi todas las webs salen iguales: fondo negro, una columna flaca en el medio y cero animaciones reales.
+
+Creé OpenDev UI Studio v1.5.0, un plugin Open Source de 1 comando que le enseña a tu agente 6 estilos profesionales distintos con física viva (Chromatic Motion, Corporate Precision, Luxury Editorial, Thematic Realism, Kinetic Sport y Playful Studio) para React, Next.js, Vue, Angular, Astro o HTML puro.
+
+Guardá el video y encontrá el repositorio gratis en el primer comentario 👇
+
+#DesarrolloWeb #InteligenciaArtificial #Frontend #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio OpenDev UI Studio (MIT): https://github.com/hebertsb/opendev-ui-studio
+```
+
+#### Estado de WhatsApp
+```text
+🎨 ¿Por qué todas las webs hechas con IA se ven iguales?
+
+Lancé OpenDev UI Studio v1.5.0 (Open Source): 1 comando para Antigravity, Claude Code, Codex, Cursor y Windsurf con 6 estilos reales y demos interactivos.
+
+Probalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 5 (Mié 16) — GlassIsland v2.0 | #11 (46s Storytelling): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_WhatsApp_Estado.mp4`
 - **Portada:** 0:03 — Tu PC en tu celular (GRATIS)
@@ -304,7 +371,7 @@ GlassIsland v2.0 (Open Source): Dynamic Island en Windows 11 + cambias ventanas 
 Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 5 (Mié 16) — DiscoClaro v2.0 | DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis
+### Día 6 (Jue 17 (Nombre → OpenDev.lab)) — DiscoClaro v2.0 | DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_WhatsApp_Estado.mp4`
 - **Portada:** 0:10 — Particiones y Clonador GRATIS
@@ -366,7 +433,70 @@ Gestor visual de particiones + clonador verificado DiscoDrop para Windows, Mac y
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 6 (Jue 17 (Nombre → OpenDev.lab)) — GlassIsland v2.0 | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)
+### Día 7 (Vie 18) — Diagramas UML Skill | UML #1 (28s Dev): Genera los 5 diagramas UML e ICONIX para Sparx EA en 30s
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_WhatsApp_Estado.mp4`
+- **Portada:** 0:14 — 5 modelos UML e ICONIX con IA
+
+#### TikTok
+```text
+Si todavía dibujás a mano tus diagramas UML e ICONIX para la universidad o el trabajo, mirá esto.
+
+Armé una skill Open Source para Claude Code y Antigravity que toma tus requerimientos y genera Modelo de Dominio, Casos de Uso, Robustez, Secuencia y Mapa de Navegación listos para abrir directo en Sparx Enterprise Architect. En segundos en vez de días.
+
+Guardalo y comentá "UML" (o descargalo en mi bio OpenDev.lab) 👇
+
+#ingenieriadesoftware #uml #ia #programacion
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+100% gratis y Open Source. Guardá este video y comentá "UML" para recibir el link de GitHub (también en mi perfil OpenDev.lab) 👇📐
+```
+
+#### Instagram Reels
+```text
+De requerimientos en texto a los 5 diagramas UML e ICONIX listos para abrir en Sparx Enterprise Architect — en 30 segundos.
+
+Armé esta Skill Open Source para Claude Code y Antigravity que genera automáticamente:
+• Modelo de Dominio
+• Casos de Uso
+• Diagrama de Robustez (ICONIX)
+• Diagramas de Secuencia
+• Mapa de Navegación
+
+Guardá este video para tu próximo proyecto de ingeniería y comentá "UML" (o entrá desde mi bio OpenDev.lab) 📩
+
+#programadores #ingenieriadesoftware #inteligenciaartificial #opensource
+
+---
+📌 PRIMER COMENTARIO:
+Gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "UML" 👇🔖
+```
+
+#### Facebook Reels
+```text
+Si estudiás Ingeniería de Software o documentás sistemas en Sparx Enterprise Architect, sabés cuántas horas se van dibujando flechas y cajas de UML e ICONIX a mano.
+
+Creé una Skill Open Source para Claude Code y Antigravity que lee tus requerimientos y genera los 5 modelos completos (Dominio, Casos de Uso, Robustez ICONIX, Secuencia y Mapa de Navegación) listos para abrir directo en Enterprise Architect en segundos.
+
+Guardá el video y descargala gratis en el primer comentario 👇
+
+#IngenieriaDeSoftware #UML #InteligenciaArtificial #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio Diagramas UML Skill: https://github.com/hebertsb/diagramas-uml-ea
+```
+
+#### Estado de WhatsApp
+```text
+📐 Generá todos tus diagramas UML e ICONIX para Sparx Enterprise Architect en 30 segundos con IA.
+
+Skill 100% gratis y Open Source para Claude Code y Antigravity 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 8 (Sáb 19) — GlassIsland v2.0 | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Isla Dinámica para Programadores
@@ -429,7 +559,7 @@ Avisos en vivo de Antigravity/Claude Code + envío Wi-Fi sin cables + Multi-PC +
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 7 (Vie 18) — DiscoClaro v2.0 | DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic
+### Día 9 (Dom 20) — DiscoClaro v2.0 | DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4`
 - **Portada:** 0:05 — ¿Disco C: en rojo? Límpialo GRATIS
@@ -495,7 +625,67 @@ Creé DiscoClaro (100% gratis, local y Open Source): te muestra qué carpetas es
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 8 (Sáb 19) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
+### Día 10 (Lun 21) — OpenDev.lab MCP | HUB #1 (25s MCP + Voz): Actualizo mi web y portafolio hablándole a mi Dynamic Island
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\02_OPENDEV_HUB_MCP_VOZ\OpenDevHubMCP_01_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\02_OPENDEV_HUB_MCP_VOZ\OpenDevHubMCP_01_WhatsApp_Estado.mp4`
+- **Portada:** 0:03 — Actualizo mi web por voz (MCP)
+
+#### TikTok
+```text
+Así actualizo mi catálogo web de proyectos Open Source sin abrir el editor ni tocar el teclado: conecté OpenDev.lab (Cloudflare Workers) a un servidor MCP propio y lo enlacé con Nova dentro de mi Dynamic Island.
+
+Le hablo por voz → actualiza el catálogo → hace push a GitHub → despliega en Cloudflare y sincroniza mi portafolio solo.
+
+Comentá "MCP" o mirá el resultado en vivo en mi bio (OpenDev.lab) 👇
+
+#mcp #ia #programacion #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Todo el flujo (GlassIsland + servidor MCP + web en Cloudflare Workers) es Open Source. Comentá "MCP" o entrá por mi bio OpenDev.lab 👇⚡
+```
+
+#### Instagram Reels
+```text
+Automatización de principio a fin hablando con mi escritorio:
+
+1. Le digo por voz a Nova (en mi Dynamic Island GlassIsland) qué repositorio agregar.
+2. Ejecuta mi servidor MCP propio (`opendev-hub`).
+3. Actualiza el catálogo, sube a GitHub, despliega en Cloudflare Workers y sincroniza mi portafolio automáticamente.
+
+Todo corre en abierto y sin tocar el editor. Comentá "MCP" o entrá a probar la web desde mi bio OpenDev.lab 📩
+
+#programacion #inteligenciaartificial #cloudflare #opensource
+
+---
+📌 PRIMER COMENTARIO:
+Podés ver la web en vivo y todos los repos Open Source en mi bio OpenDev.lab. Comentá "MCP" 👇
+```
+
+#### Facebook Reels
+```text
+¿Te imaginás actualizar tu sitio web y tu portafolio de proyectos solo hablándole a tu computadora?
+
+Conecté mi catálogo web OpenDev.lab (en Cloudflare Workers) a un servidor MCP propio y lo integré con Nova dentro de mi Dynamic Island para Windows 11. Con una frase por voz actualiza el catálogo, sube los cambios a GitHub, despliega en la nube y sincroniza mi portafolio sin tocar una tecla.
+
+Te dejé el enlace a la web en vivo y al repositorio Open Source en el primer comentario 👇
+
+#MCP #InteligenciaArtificial #Programacion #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Web en vivo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio OpenDev.lab Hub: https://github.com/hebertsb/opendev-lab-hub
+```
+
+#### Estado de WhatsApp
+```text
+🎙️ Actualizo mi web OpenDev.lab y mi portafolio solo hablándole a mi Dynamic Island (Nova + servidor MCP + Cloudflare Workers).
+
+Mirá el catálogo en vivo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 11 (Mar 22) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4`
 - **Portada:** 0:03 — $150 vs $0 · Stream Deck GRATIS
@@ -563,7 +753,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 9 (Dom 20) — DiscoClaro v2.0 | DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos
+### Día 12 (Mié 23) — DiscoClaro v2.0 | DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_WhatsApp_Estado.mp4`
 - **Portada:** 0:14 — Íconos reales + Limpieza segura
@@ -623,7 +813,7 @@ DiscoClaro v2.0 te muestra tus programas con íconos reales, caza restos ocultos
 Gratis (Win/Mac/Linux) 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 10 (Lun 21) — GlassIsland v2.0 | #4: GlassDrop — AirDrop local gratis para Windows sin cables
+### Día 13 (Jue 24) — GlassIsland v2.0 | #4: GlassDrop — AirDrop local gratis para Windows sin cables
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — AirDrop GRATIS para Windows
@@ -694,7 +884,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 11 (Mar 22) — DiscoClaro v2.0 | DC #2: Autopsia SSD (Docker WSL2 + Ollama IA)
+### Día 14 (Vie 25) — DiscoClaro v2.0 | DC #2: Autopsia SSD (Docker WSL2 + Ollama IA)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
 - **Portada:** 0:12 — 50 GB ocultos en tu SSD
@@ -757,7 +947,7 @@ Con DiscoClaro (Open Source) ves al instante qué se está comiendo tu disco por
 Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 12 (Mié 23) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
+### Día 15 (Sáb 26) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Agentes IA desde tu celular
@@ -826,7 +1016,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 13 (Jue 24) — DiscoClaro v2.0 | DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera
+### Día 16 (Dom 27) — DiscoClaro v2.0 | DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
 - **Portada:** 0:14 — Revisa tu SSD antes de perder todo
@@ -889,7 +1079,7 @@ Con DiscoClaro (gratis y Open Source) ves salud, temperatura real y recuperás g
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 14 (Vie 25) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
+### Día 17 (Lun 28) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Asistente IA Nova en tu barra
@@ -951,7 +1141,7 @@ Controlás música, apps, brillo, Pomodoro y comandos MCP solo hablando. 100% gr
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 15 (Sáb 26) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
+### Día 18 (Mar 29) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4`
 - **Portada:** 0:05 — Así aseguras tu PC por Wi-Fi
@@ -1018,7 +1208,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 16 (Dom 27) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
+### Día 19 (Mié 30) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 trucos en tu Dynamic Island
@@ -1081,7 +1271,7 @@ Liquid Glass reactivo a tu música + Estante de archivos + Portapapeles + Modo F
 100% gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 17 (Lun 28) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
+### Día 20 (Jue 31) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Reordena apps como iOS en Windows
@@ -1140,7 +1330,7 @@ GlassIsland v2.0 se adapta a cualquier pantalla (vertical, horizontal o iPad) y 
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 18 (Mar 29) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
+### Día 21 (Vie 1 Ene) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 mejoras nuevas + Multi-PC

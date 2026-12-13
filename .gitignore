@@ -4,3 +4,8 @@ Thumbs.db
 .env.local
 node_modules/
 .vercel/
+
+# Videos promocionales locales (no subir binarios pesados)
+marketing_redes/
+CALENDARIO_OFICIAL_REDES.html
+PLAN_LANZAMIENTO_REDES.md

@@ -12,7 +12,7 @@
 | **19:30** | **Instagram Reels** | `*_TikTok_Reels_Shorts.mp4` | Subir MP4 original en `9:16` (o Meta Business Suite) + fijar comentario. |
 | **20:00** | **Facebook Reels** | `*_TikTok_Reels_Shorts.mp4` | Sin links en descripción; pegar links SOLO en el primer comentario. |
 
-## Calendario Maestro Intercalado (5 Proyectos Open Source · 21 Videos Listos)
+## Calendario Maestro Intercalado (5 Proyectos Open Source · 25 Videos Listos)
 
 | Día | Fecha | Producto | Video | Portada sugerida | Palabra clave |
 | :---: | :---: | :--- | :--- | :--- | :---: |
@@ -33,13 +33,17 @@
 | **Día 15** | Sáb 26 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
 | **Día 16** | Dom 27 | **DiscoClaro v2.0** | DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
 | **Día 17** | Lun 28 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
-| **Día 18** | Mar 29 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
-| **Día 19** | Mié 30 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
-| **Día 20** | Jue 31 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
-| **Día 21** | Vie 1 Ene | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
+| **Día 18** | Mar 29 | **DiscoClaro v2.0** | DC #7 (Laptop 3D · 24s): Lanzamiento v2.0 — 3 niveles seguros sin romper el sistema | 0:04 — DiscoClaro v2.0 en Laptop 3D | `DISCO` |
+| **Día 19** | Mié 30 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
+| **Día 20** | Jue 31 | **DiscoClaro v2.0** | DC #8 (Laptop 3D · 31s): Tour paso a paso — Mapa, SQLite, 3 niveles y Salud NVMe | 0:23 — Tour completo + Salud NVMe | `DISCO` |
+| **Día 21** | Vie 1 Ene | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
+| **Día 22** | Sáb 2 Ene | **DiscoClaro v2.0** | DC #9 (Laptop 3D · 25s): Programas y Restos + Terminal PowerShell Integrada | 0:10 — Terminal Integrada + Cazador Restos | `DISCO` |
+| **Día 23** | Dom 3 Ene | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
+| **Día 24** | Lun 4 Ene | **DiscoClaro v2.0** | DC #10 (GitHub 3D · 51s): Joya Open Source en GitHub — recorrido completo del repo v2.0 | 0:18 — Joya Open Source en GitHub | `DISCO` |
+| **Día 25** | Mar 5 Ene | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
 
 ---
-## Copybook Completo (21 Días × 4 Redes = 84 Publicaciones Listas)
+## Copybook Completo (25 Días × 4 Redes = 100 Publicaciones Listas)
 
 ### Día 1 (Sáb 12) — GlassIsland v2.0 | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4`
@@ -1143,7 +1147,67 @@ Controlás música, apps, brillo, Pomodoro y comandos MCP solo hablando. 100% gr
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 18 (Mar 29) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
+### Día 18 (Mar 29) — DiscoClaro v2.0 | DC #7 (Laptop 3D · 24s): Lanzamiento v2.0 — 3 niveles seguros sin romper el sistema
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\07_LAPTOP_3D_LANZAMIENTO_V2\DiscoClaro_v2_07_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\07_LAPTOP_3D_LANZAMIENTO_V2\DiscoClaro_v2_07_WhatsApp_Estado.mp4`
+- **Portada:** 0:04 — DiscoClaro v2.0 en Laptop 3D
+
+#### TikTok
+```text
+¿Tu disco C: se llena solo y no sabés qué borrar sin romper el sistema?
+
+Conocé DiscoClaro v2.0: 9 módulos visuales, limpieza segura en 3 niveles, salud NVMe y papelera en 1 clic. 100% local, gratis y Open Source para Windows, macOS y Linux.
+
+Guardalo y comentá "DISCO" (o descargalo directo desde mi bio OpenDev.lab) 👇
+
+#pc #windows #opensource #tecnologia
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+100% gratis y Open Source (MIT) para Win, Mac y Linux. Comentá "DISCO" o descargalo en mi perfil OpenDev.lab 👇
+```
+
+#### Instagram Reels
+```text
+¿Tu disco C: se llena sin explicación? Mirá DiscoClaro v2.0.
+
+• 9 módulos visuales + limpieza en 3 niveles (Seguro · Revisar · Mover)
+• 100% local, sin anuncios ni telemetría
+• Gratis y Open Source para Windows, macOS y Linux
+
+Guardá este reel para cuando tu SSD pida auxilio y comentá "DISCO" 👇
+
+#programadores #windows11 #opensource #tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Descarga oficial en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "DISCO" 👇
+```
+
+#### Facebook Reels
+```text
+¿Cansado de que tu disco C: se llene solo y no saber qué borrar sin dañar tu PC?
+
+DiscoClaro v2.0 es un centro de control visual 100% local y Open Source (Windows, macOS y Linux) que organiza tu limpieza en 3 niveles seguros (Seguro, Revisar y Mover), vacía tu papelera en 1 clic y te explica exactamente qué ocupa espacio.
+
+Guardá el video y descargalo gratis en el primer comentario 👇
+
+#Windows #OpenSource #Tecnologia #SoftwareGratis
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+GitHub DiscoClaro v2.0: https://github.com/hebertsb/discoclaro
+```
+
+#### Estado de WhatsApp
+```text
+¿Tu disco C: se llena solo? DiscoClaro v2.0 te muestra qué ocupa espacio y limpia en 3 niveles seguros.
+
+100% gratis y Open Source (Win · Mac · Linux) 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 19 (Mié 30) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4`
 - **Portada:** 0:05 — Así aseguras tu PC por Wi-Fi
@@ -1210,7 +1274,73 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 19 (Mié 30) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
+### Día 20 (Jue 31) — DiscoClaro v2.0 | DC #8 (Laptop 3D · 31s): Tour paso a paso — Mapa, SQLite, 3 niveles y Salud NVMe
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\08_LAPTOP_3D_TOUR_PASO_A_PASO\DiscoClaro_v2_08_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\08_LAPTOP_3D_TOUR_PASO_A_PASO\DiscoClaro_v2_08_WhatsApp_Estado.mp4`
+- **Portada:** 0:23 — Tour completo + Salud NVMe
+
+#### TikTok
+```text
+Así funciona DiscoClaro v2.0 paso a paso en tu laptop:
+
+1. Centro de Control con pronóstico real de llenado
+2. Mapa del Disco + duplicados al instante
+3. Crecimiento histórico en SQLite
+4. 3 niveles seguros (Seguro · Revisar · Mover)
+5. Salud física S.M.A.R.T. de tu SSD NVMe sin pedir permisos
+
+Guardalo y comentá "DISCO" (link en mi bio OpenDev.lab) 👇
+
+#ssd #windows11 #opensource #pc
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Gratis, Open Source y ahora para Windows, macOS y Linux. Comentá "DISCO" o entrá a mi perfil OpenDev.lab 👇
+```
+
+#### Instagram Reels
+```text
+Tour completo de DiscoClaro v2.0 paso a paso:
+
+Centro de Control, Mapa de carpetas pesadas, gráfica de crecimiento en SQLite, 3 niveles de limpieza segura y salud S.M.A.R.T. real de tu SSD NVMe (vida útil, temperatura y TB escritos).
+
+Guardá este video y comentá "DISCO" para llevártelo gratis 👇
+
+#tecnologia #ssd #opensource #productividad
+
+---
+📌 PRIMER COMENTARIO:
+Disponible para Windows, macOS y Linux en GitHub y en mi bio OpenDev.lab 👇
+```
+
+#### Facebook Reels
+```text
+Te muestro paso a paso cómo funciona DiscoClaro v2.0 para mantener tu SSD sano y con espacio libre sin instalar limpiadores con anuncios:
+
+• Centro de Control y pronóstico de llenado
+• Mapa del Disco y archivos duplicados
+• Crecimiento histórico con SQLite
+• Limpieza en 3 niveles (Seguro · Revisar · Mover)
+• Diagnóstico físico S.M.A.R.T. para SSD NVMe
+
+Descargalo gratis (Windows, macOS y Linux) en el primer comentario 👇
+
+#Tecnologia #SSD #OpenSource #Productividad
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+GitHub DiscoClaro v2.0: https://github.com/hebertsb/discoclaro
+```
+
+#### Estado de WhatsApp
+```text
+Tour paso a paso de DiscoClaro v2.0: mapa de disco, crecimiento SQLite, limpieza segura y salud S.M.A.R.T. NVMe.
+
+Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 21 (Vie 1 Ene) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 trucos en tu Dynamic Island
@@ -1273,7 +1403,69 @@ Liquid Glass reactivo a tu música + Estante de archivos + Portapapeles + Modo F
 100% gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 20 (Jue 31) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
+### Día 22 (Sáb 2 Ene) — DiscoClaro v2.0 | DC #9 (Laptop 3D · 25s): Programas y Restos + Terminal PowerShell Integrada
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL\DiscoClaro_v2_09_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL\DiscoClaro_v2_09_WhatsApp_Estado.mp4`
+- **Portada:** 0:10 — Terminal Integrada + Cazador Restos
+
+#### TikTok
+```text
+3 funciones pro que casi ningún limpiador gratis tiene (y DiscoClaro v2.0 sí):
+
+• Programas y Restos: desinstalá apps y cazá carpetas huérfanas sin dejar rastro
+• Terminal Integrada: ejecutá comandos con confirmación nativa de seguridad
+• Papelera y Acceso Directo en 1 solo clic
+
+100% Open Source para Win, Mac y Linux. Comentá "DISCO" 👇
+
+#windows #programacion #opensource #tipsdepc
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Sin anuncios, sin telemetría y 100% código abierto. Comentá "DISCO" o descargalo en mi bio OpenDev.lab 👇
+```
+
+#### Instagram Reels
+```text
+Las funciones pro que hacen único a DiscoClaro v2.0:
+
+• Desinstalador con cazador de restos ocultos
+• Terminal PowerShell integrada con confirmación nativa
+• Vaciar Papelera y crear Acceso Directo en 1 clic
+
+Gratis y Open Source para Windows, macOS y Linux. Guardalo y comentá "DISCO" 👇
+
+#programadores #windows #opensource #softwaregratis
+
+---
+📌 PRIMER COMENTARIO:
+Link directo a GitHub y catálogo completo en mi bio OpenDev.lab 👇
+```
+
+#### Facebook Reels
+```text
+Cuando desinstalás un programa normal, siempre quedan gigas de carpetas residuales olvidadas en el disco.
+
+DiscoClaro v2.0 incluye un módulo de Programas y Restos, Terminal Integrada con confirmación nativa de seguridad y herramientas en 1 clic. Todo gratis, local y Open Source para Windows, macOS y Linux.
+
+Descargalo en el primer comentario 👇
+
+#Windows #SoftwareGratis #OpenSource #Programacion
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+GitHub DiscoClaro v2.0: https://github.com/hebertsb/discoclaro
+```
+
+#### Estado de WhatsApp
+```text
+Desinstalá programas sin dejar restos + Terminal Integrada con DiscoClaro v2.0 (gratis y Open Source).
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 23 (Dom 3 Ene) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Reordena apps como iOS en Windows
@@ -1332,7 +1524,69 @@ GlassIsland v2.0 se adapta a cualquier pantalla (vertical, horizontal o iPad) y 
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 21 (Vie 1 Ene) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
+### Día 24 (Lun 4 Ene) — DiscoClaro v2.0 | DC #10 (GitHub 3D · 51s): Joya Open Source en GitHub — recorrido completo del repo v2.0
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\10_GITHUB_REPO_3D_SCROLL_V2\DiscoClaro_v2_10_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\10_GITHUB_REPO_3D_SCROLL_V2\DiscoClaro_v2_10_WhatsApp_Estado.mp4`
+- **Portada:** 0:18 — Joya Open Source en GitHub
+
+#### TikTok
+```text
+Mirá este repositorio Open Source en GitHub que reemplaza 3 programas pagos de limpieza y disco en 1 sola app:
+
+DiscoClaro v2.0 — analiza tu disco en tiempo real, lee salud S.M.A.R.T. de tu NVMe, compacta Docker/WSL2, borra restos de programas y trae 9 módulos completos. Gratis (MIT) y ahora en Win, Mac y Linux.
+
+Guardalo y comentá "DISCO" (también en mi bio OpenDev.lab) 👇
+
+#github #opensource #programacion #tecnologia
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Repo oficial: github.com/hebertsb/discoclaro — comentá "DISCO" o descargalo desde mi perfil OpenDev.lab 👇
+```
+
+#### Instagram Reels
+```text
+Joyas Open Source de GitHub: DiscoClaro v2.0.
+
+En un solo proyecto 100% local y sin telemetría tenés:
+• Mapa de disco, duplicados y crecimiento SQLite
+• Salud física S.M.A.R.T. NVMe
+• Compactación de Docker / WSL2 y limpieza de node_modules
+• 9 módulos + Particiones y DiscoDrop (Win · Mac · Linux)
+
+Guardalo y comentá "DISCO" 👇
+
+#github #opensource #programadores #tech
+
+---
+📌 PRIMER COMENTARIO:
+Gratis en GitHub (hebertsb/discoclaro) y en mi bio OpenDev.lab 👇
+```
+
+#### Facebook Reels
+```text
+Si buscás un proyecto Open Source serio en GitHub para controlar el espacio y la salud de tu PC sin telemetría ni licencias pagas, mirá DiscoClaro v2.0.
+
+Analiza qué llena tu disco, detecta duplicados y crecimiento en SQLite, lee la salud S.M.A.R.T. de tu SSD NVMe, compacta Docker y WSL2, y suma 9 módulos completos para Windows, macOS y Linux.
+
+Repo oficial y descarga gratis en el primer comentario 👇
+
+#GitHub #OpenSource #Programacion #Tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+GitHub DiscoClaro v2.0: https://github.com/hebertsb/discoclaro
+```
+
+#### Estado de WhatsApp
+```text
+Joya Open Source en GitHub: DiscoClaro v2.0 (limpieza segura, salud NVMe, Docker/WSL2 y 9 módulos gratis para Win, Mac y Linux).
+
+Miralo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 25 (Mar 5 Ene) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 mejoras nuevas + Multi-PC

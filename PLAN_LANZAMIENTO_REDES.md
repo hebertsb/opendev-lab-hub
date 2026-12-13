@@ -1,4 +1,4 @@
-# Calendario Oficial Multi-Red (12 Días Completos) — OpenDev.lab
+# Calendario Oficial Multi-Red (14 Días Completos · 56 Publicaciones) — OpenDev.lab
 
 - **Web oficial (Link en bio):** `https://opendev-lab.hebertsb08.workers.dev`
 - **GitHub GlassIsland v2.0:** `https://github.com/hebertsb/glass-island/releases/tag/v2.0.0`
@@ -12,32 +12,34 @@
 | **19:30** | **Instagram Reels** | `*_TikTok_Reels_Shorts.mp4` | Subir MP4 original (sin marca de agua TikTok) + fijar comentario. |
 | **20:00** | **Facebook Reels** | `*_TikTok_Reels_Shorts.mp4` | Sin links en descripción; pegar links SOLO en el primer comentario. |
 
-## Calendario Maestro (12 Días · 9 Videos GlassIsland + 3 Videos DiscoClaro)
+## Calendario Maestro (14 Días · 11 Videos GlassIsland + 3 Videos DiscoClaro)
 
 | Día | Fecha | Producto | Video | Portada sugerida | Palabra clave |
 | :---: | :---: | :--- | :--- | :--- | :---: |
-| **Día 1** | Hoy Sáb 12 | **GlassIsland v2.0** | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck) | 0:04 — Dynamic Island + Stream Deck GRATIS | `ISLA` |
-| **Día 2** | Dom 13 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
+| **Día 1** | Sáb 12 | **GlassIsland v2.0** | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck) | 0:04 — Dynamic Island + Stream Deck GRATIS | `ISLA` |
+| **Día 2** | HOY Dom 13 | **GlassIsland v2.0** | #9 (18s Viral): Windows ya puede tener Isla Dinámica mejorada + Celular | 0:10 — Isla Dinámica en Windows 11 (GRATIS) | `ISLA` |
 | **Día 3** | Lun 14 | **DiscoClaro** | #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic | 0:05 — ¿Disco C: en rojo? Límpialo GRATIS | `DISCO` |
-| **Día 4** | Mar 15 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
-| **Día 5** | Mié 16 | **GlassIsland v2.0** | #4: GlassDrop — AirDrop local gratis para Windows | 0:04 — AirDrop GRATIS para Windows | `DROP` |
+| **Día 4** | Mar 15 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
+| **Día 5** | Mié 16 | **GlassIsland v2.0** | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC) | 0:04 — Isla Dinámica para Programadores | `DEV` |
 | **Día 6** | Jue 17 (Cambio @) | **DiscoClaro** | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar @ a @opendev.lab | 0:12 — 50 GB ocultos en tu SSD | `SSD` |
-| **Día 7** | Vie 18 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
-| **Día 8** | Sáb 19 | **DiscoClaro** | #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
-| **Día 9** | Dom 20 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
-| **Día 10** | Lun 21 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
-| **Día 11** | Mar 22 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
-| **Día 12** | Mié 23 | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
+| **Día 7** | Vie 18 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
+| **Día 8** | Sáb 19 | **GlassIsland v2.0** | #4: GlassDrop — AirDrop local gratis para Windows | 0:04 — AirDrop GRATIS para Windows | `DROP` |
+| **Día 9** | Dom 20 | **DiscoClaro** | #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
+| **Día 10** | Lun 21 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
+| **Día 11** | Mar 22 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
+| **Día 12** | Mié 23 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
+| **Día 13** | Jue 24 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
+| **Día 14** | Vie 25 | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
 
 ---
-## Próximos bloques después del Día 12
-- **Bloque 2 (DiscoClaro v2):** Ajustes/mejoras en DiscoClaro + nueva tanda de videos actualizados.
+## Próximos bloques después del Día 14
+- **Bloque 2 (DiscoClaro v2):** Ajustes/mejoras en DiscoClaro + nueva tanda de videos (incluyendo formato 18s cinético).
 - **Bloque 3 (Skills & Ecosistema OpenDev):** Diagramas UML Skill, OpenDev.lab + MCP por voz, y Serie de 10 Estilos de **OpenDev UI Studio** + Radar Open Source semanal.
 
 ---
-## Copybook Completo (12 Días × 4 Redes = 48 Publicaciones Listas)
+## Copybook Completo (14 Días × 4 Redes = 56 Publicaciones Listas)
 
-### Día 1 (Hoy Sáb 12) — GlassIsland v2.0 | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)
+### Día 1 (Sáb 12) — GlassIsland v2.0 | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Dynamic Island + Stream Deck GRATIS
@@ -97,72 +99,65 @@ Dynamic Island con asistente Nova en tu PC + tu celular convertido en Stream Dec
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 2 (Dom 13) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4`
-- **Portada:** 0:03 — $150 vs $0 · Stream Deck GRATIS
+### Día 2 (HOY Dom 13) — GlassIsland v2.0 | #9 (18s Viral): Windows ya puede tener Isla Dinámica mejorada + Celular
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\09_VIDEO_ISLA_DINAMICA_17S_VIRAL\GlassIsland_v2_09_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\09_VIDEO_ISLA_DINAMICA_17S_VIRAL\GlassIsland_v2_09_WhatsApp_Estado.mp4`
+- **Portada:** 0:10 — Isla Dinámica en Windows 11 (GRATIS)
 
 #### TikTok
 ```text
-Estaba por gastar $150 en un Stream Deck, así que mejor programé GlassIsland v2.0 gratis y Open Source para usar cualquier celular o tablet vieja como panel de control de Windows.
+Tu Windows 11 también puede tener la Isla Dinámica del iPhone, pero mejorada: música reactiva, volumen, Pomodoro Focus, Antigravity + Claude Code, asistente por voz Nova y conexión con tu celular como Stream Deck (QR + PIN).
 
-Comenta "ISLA" y te paso el repo de GitHub 👇
+Se llama GlassIsland v2.0. Es 100% gratis y Open Source. Guardalo para instalarlo luego y entrá al link en mi bio (OpenDev.lab) o comentá "ISLA" 👇
 
-#opensource #windows #programacion #setup
+#windows11 #opensource #setup #tecnologia
 
 ---
-📌 PRIMER COMENTARIO FIJADO (publicarlo apenas subas el video):
-Comenta "ISLA" y te respondo con el link directo de GitHub (v2.0.0 gratis y sin suscripciones) 👇🔥
+📌 PRIMER COMENTARIO FIJADO:
+Guardá este video y comentá "ISLA" para que te pase el link directo de GitHub (también lo tenés en mi bio OpenDev.lab) 👇🔖
 ```
 
 #### Instagram Reels
 ```text
-Convertí mi celular viejo en un Stream Deck y panel táctil en vivo para mi laptop Windows — 100% Open Source y sin instalar apps en el teléfono.
+Windows 11 ya puede tener Isla Dinámica — pero vitaminada con IA y tu celular.
 
-Tiene widgets de CPU/RAM, música, Wi-Fi/Bluetooth, controles multi-monitor y tus apps con sus íconos reales (hasta juegos de Steam).
+Con GlassIsland v2.0 (100% Open Source):
+• Música con Liquid Glass, volumen, Pomodoro Focus y asistente por voz Nova.
+• Avisos en vivo de Antigravity y Claude Code.
+• Atajo Ctrl + Alt + Espacio para expandir todo el panel.
+• Escaneás el QR + PIN y tu celular se vuelve un Stream Deck táctil.
 
-Comentá "ISLA" y te mando el enlace de GitHub por DM 📩
+Guardalo para no perderlo y comentá "ISLA" para recibir el link de GitHub (o mirá mi bio OpenDev.lab) 📩
 
-#opensource #programacion #setupdesk #windows11
+#windows11 #opensource #setupdesk #programacion
 
 ---
 📌 PRIMER COMENTARIO:
-Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en tu PC, comentá "ISLA" o mirá el link en mi bio 👇
+100% gratis y código abierto (MIT). Comentá "ISLA" o descargalo directo desde mi bio OpenDev.lab 👇🔖
 ```
 
 #### Facebook Reels
 ```text
-﻿¿Tenés un celular viejo o una tablet guardada? La podés convertir en un Stream Deck y panel de control en vivo para tu PC con Windows, totalmente gratis.
+Tu Windows 11 también puede tener una Isla Dinámica estilo iPhone, pero mucho más completa y 100% Open Source.
 
-Acabo de lanzar GlassIsland v2.0 (Open Source):
-- Abre tus apps y juegos (VS Code, YouTube, Steam) en 1 toque y podés reordenar los íconos arrastrando.
-- Muestra CPU, RAM, batería y música en tiempo real.
-- Controla Wi-Fi, Bluetooth, brillo, micrófono y doble monitor desde tu mano.
-- Funciona en el navegador del celular, sin instalar nada extra.
+GlassIsland v2.0 integra música, volumen, Pomodoro Focus, monitor para Antigravity y Claude Code, asistente por voz Nova, atajo Ctrl + Alt + Espacio para abrir el panel completo y conexión segura por QR + PIN para usar tu celular como Stream Deck.
 
-Te dejé el link directo de descarga en GitHub en el primer comentario 👇
+Guardá el video para instalarlo después — el link gratis está en el primer comentario 👇
 
-#OpenSource #Windows #Programacion #Tecnologia
+#Windows11 #OpenSource #Setup #Tecnologia
 
 ---
-📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ, NUNCA EN EL POST):
-Aquí tenés el repositorio oficial en GitHub (v2.0.0 gratis y código abierto) 👇
-https://github.com/hebertsb/glass-island
-Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+📌 PRIMER COMENTARIO:
+Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0
 ```
 
 #### Estado de WhatsApp
 ```text
-﻿[TEXTO PARA ESTADO DE WHATSAPP]
-Acabo de lanzar la v2.0 de mi proyecto Open Source 🚀
-Convertís cualquier celular viejo en un Stream Deck táctil para controlar tu Windows (apps, música, CPU, doble monitor).
-Escribime "ISLA" y te paso el link gratis 👇
+✨ Tu Windows 11 también puede tener Isla Dinámica (y mejorada con IA + Stream Deck en tu celular).
 
----
-[MENSAJE LISTO PARA REENVIAR / SIGUIENTE ESTADO]
-Aquí está el repo en GitHub de GlassIsland v2.0 (es gratis y Open Source, si le dejás una ⭐ me ayudás un montón):
-https://github.com/hebertsb/glass-island
-Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Se llama GlassIsland v2.0 — 100% gratis y Open Source.
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
 ### Día 3 (Lun 14) — DiscoClaro | #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic
@@ -231,7 +226,201 @@ Creé DiscoClaro (100% gratis, local y Open Source): te muestra qué carpetas es
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 4 (Mar 15) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
+### Día 4 (Mar 15) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4`
+- **Portada:** 0:03 — $150 vs $0 · Stream Deck GRATIS
+
+#### TikTok
+```text
+Estaba por gastar $150 en un Stream Deck, así que mejor programé GlassIsland v2.0 gratis y Open Source para usar cualquier celular o tablet vieja como panel de control de Windows.
+
+Comenta "ISLA" y te paso el repo de GitHub 👇
+
+#opensource #windows #programacion #setup
+
+---
+📌 PRIMER COMENTARIO FIJADO (publicarlo apenas subas el video):
+Comenta "ISLA" y te respondo con el link directo de GitHub (v2.0.0 gratis y sin suscripciones) 👇🔥
+```
+
+#### Instagram Reels
+```text
+Convertí mi celular viejo en un Stream Deck y panel táctil en vivo para mi laptop Windows — 100% Open Source y sin instalar apps en el teléfono.
+
+Tiene widgets de CPU/RAM, música, Wi-Fi/Bluetooth, controles multi-monitor y tus apps con sus íconos reales (hasta juegos de Steam).
+
+Comentá "ISLA" y te mando el enlace de GitHub por DM 📩
+
+#opensource #programacion #setupdesk #windows11
+
+---
+📌 PRIMER COMENTARIO:
+Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en tu PC, comentá "ISLA" o mirá el link en mi bio 👇
+```
+
+#### Facebook Reels
+```text
+﻿¿Tenés un celular viejo o una tablet guardada? La podés convertir en un Stream Deck y panel de control en vivo para tu PC con Windows, totalmente gratis.
+
+Acabo de lanzar GlassIsland v2.0 (Open Source):
+- Abre tus apps y juegos (VS Code, YouTube, Steam) en 1 toque y podés reordenar los íconos arrastrando.
+- Muestra CPU, RAM, batería y música en tiempo real.
+- Controla Wi-Fi, Bluetooth, brillo, micrófono y doble monitor desde tu mano.
+- Funciona en el navegador del celular, sin instalar nada extra.
+
+Te dejé el link directo de descarga en GitHub en el primer comentario 👇
+
+#OpenSource #Windows #Programacion #Tecnologia
+
+---
+📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ, NUNCA EN EL POST):
+Aquí tenés el repositorio oficial en GitHub (v2.0.0 gratis y código abierto) 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+```
+
+#### Estado de WhatsApp
+```text
+﻿[TEXTO PARA ESTADO DE WHATSAPP]
+Acabo de lanzar la v2.0 de mi proyecto Open Source 🚀
+Convertís cualquier celular viejo en un Stream Deck táctil para controlar tu Windows (apps, música, CPU, doble monitor).
+Escribime "ISLA" y te paso el link gratis 👇
+
+---
+[MENSAJE LISTO PARA REENVIAR / SIGUIENTE ESTADO]
+Aquí está el repo en GitHub de GlassIsland v2.0 (es gratis y Open Source, si le dejás una ⭐ me ayudás un montón):
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 5 (Mié 16) — GlassIsland v2.0 | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_WhatsApp_Estado.mp4`
+- **Portada:** 0:04 — Isla Dinámica para Programadores
+
+#### TikTok
+```text
+Esta Dynamic Island para Windows 11 fue hecha para programadores: te avisa en vivo cuando terminan Antigravity o Claude Code, recibe fotos por Wi-Fi sin cables, vincula 2 PCs en red local y se controla desde cualquier celular o tablet sin instalar apps.
+
+Se llama GlassIsland v2.0. Gratis en mi bio (OpenDev.lab) o comentá "DEV" 👇
+
+#programacion #ia #windows11 #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Guardá el video y comentá "DEV" para recibir el link directo de GitHub (también en mi perfil OpenDev.lab) 👇💻
+```
+
+#### Instagram Reels
+```text
+Una Dynamic Island para Windows 11 pensada específicamente para desarrolladores:
+
+• Notificaciones en vivo de Antigravity y Claude Code cuando terminan o piden aprobación.
+• GlassDrop: fotos y archivos del celular a la PC por Wi-Fi sin perder calidad.
+• GlassMesh: vinculá tu laptop y tu PC de escritorio en red local con PIN.
+• Control desde cualquier teléfono o tablet en el navegador, sin instalar apps móviles.
+
+Guardalo y comentá "DEV" para recibir el enlace de GitHub (o mirá mi bio OpenDev.lab) 📩
+
+#programadores #inteligenciaartificial #opensource #vscode
+
+---
+📌 PRIMER COMENTARIO:
+Gratis y Open Source (MIT). Comentá "DEV" o descargalo desde mi bio OpenDev.lab 👇🔖
+```
+
+#### Facebook Reels
+```text
+Si programás en Windows 11, armé una Dynamic Island Open Source pensada para el día a día dev:
+
+- Te avisa en vivo cuando Antigravity o Claude Code terminan una tarea o esperan aprobación.
+- Recibe fotos, videos y PDFs desde el celular por Wi-Fi local sin cables ni compresión (GlassDrop).
+- Vincula dos computadoras en red local (Multi-PC GlassMesh).
+- Se controla desde cualquier celular o tablet sin instalar ninguna app móvil.
+
+Link de descarga gratis y repositorio en el primer comentario 👇
+
+#Programacion #InteligenciaArtificial #Windows11 #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0
+```
+
+#### Estado de WhatsApp
+```text
+💻 Esta Dynamic Island para Windows 11 fue hecha para devs:
+Avisos en vivo de Antigravity/Claude Code + envío Wi-Fi sin cables + Multi-PC + control desde cualquier celular.
+
+Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 6 (Jue 17 (Cambio @)) — DiscoClaro | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar @ a @opendev.lab
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
+- **Portada:** 0:12 — 50 GB ocultos en tu SSD
+
+#### TikTok
+```text
+Si usás Docker, WSL2 o modelos de IA locales (como Ollama), seguro tenés 50 GB atrapados en tu SSD sin darte cuenta.
+
+Con DiscoClaro podés hacerle una "autopsia" real a tu disco en segundos: detecta docker_data.vhdx, modelos de IA, node_modules y restos de apps desinstaladas. Y nada se borra solo, vos decidís todo.
+
+Comentá "SSD" y te paso el repo gratis en GitHub (o mirá el link en mi bio OpenDev.lab) 👇
+
+#docker #ia #windows11 #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Reglas abiertas en TOML, 100% local y gratis (MIT). Comentá "SSD" y te respondo con el link directo 👇⚡
+```
+
+#### Instagram Reels
+```text
+Hice una autopsia a mi SSD de desarrollo y encontré más de 50 GB escondidos entre Docker WSL2 (`docker_data.vhdx`) y modelos viejos de Ollama.
+
+Con DiscoClaro (Open Source para Windows 10/11):
+• Explora por categorías reales: Contenedores, Modelos IA, Proyectos y Restos.
+• Reglas transparentes en TOML — nada se ejecuta ni se borra solo.
+• 100% local, sin telemetría y licencia MIT.
+
+Comentá "SSD" y te mando el enlace del repo 📩
+
+#programacion #docker #inteligenciaartificial #opensource
+
+---
+📌 PRIMER COMENTARIO:
+Disponible gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "SSD" 👇
+```
+
+#### Facebook Reels
+```text
+Si programás en Windows con Docker, WSL2 o corrés modelos de IA locales con Ollama, probablemente tenés decenas de gigas escondidos en archivos virtuales `.vhdx` y cachés que el Explorador de Windows no te deja ver fácil.
+
+DiscoClaro es mi herramienta Open Source que hace una "autopsia" clara por categorías (Contenedores, Modelos IA, Mapa de disco, Restos de apps) con reglas transparentes: nada se elimina automáticamente sin tu confirmación.
+
+Link gratis en GitHub en el primer comentario 👇
+
+#Docker #Programacion #Windows11 #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Descargalo gratis desde OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Código fuente en GitHub: https://github.com/hebertsb/discoclaro
+```
+
+#### Estado de WhatsApp
+```text
+🔍 ¿Usás Docker o modelos de IA en tu laptop y desapareció el espacio del SSD?
+
+Con DiscoClaro (Open Source) ves al instante qué se está comiendo tu disco por categorías y lo limpiás seguro.
+
+Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 7 (Vie 18) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Agentes IA desde tu celular
@@ -300,7 +489,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 5 (Mié 16) — GlassIsland v2.0 | #4: GlassDrop — AirDrop local gratis para Windows
+### Día 8 (Sáb 19) — GlassIsland v2.0 | #4: GlassDrop — AirDrop local gratis para Windows
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — AirDrop GRATIS para Windows
@@ -371,132 +560,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 6 (Jue 17 (Cambio @)) — DiscoClaro | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar @ a @opendev.lab
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
-- **Portada:** 0:12 — 50 GB ocultos en tu SSD
-
-#### TikTok
-```text
-Si usás Docker, WSL2 o modelos de IA locales (como Ollama), seguro tenés 50 GB atrapados en tu SSD sin darte cuenta.
-
-Con DiscoClaro podés hacerle una "autopsia" real a tu disco en segundos: detecta docker_data.vhdx, modelos de IA, node_modules y restos de apps desinstaladas. Y nada se borra solo, vos decidís todo.
-
-Comentá "SSD" y te paso el repo gratis en GitHub (o mirá el link en mi bio OpenDev.lab) 👇
-
-#docker #ia #windows11 #opensource
-
----
-📌 PRIMER COMENTARIO FIJADO:
-Reglas abiertas en TOML, 100% local y gratis (MIT). Comentá "SSD" y te respondo con el link directo 👇⚡
-```
-
-#### Instagram Reels
-```text
-Hice una autopsia a mi SSD de desarrollo y encontré más de 50 GB escondidos entre Docker WSL2 (`docker_data.vhdx`) y modelos viejos de Ollama.
-
-Con DiscoClaro (Open Source para Windows 10/11):
-• Explora por categorías reales: Contenedores, Modelos IA, Proyectos y Restos.
-• Reglas transparentes en TOML — nada se ejecuta ni se borra solo.
-• 100% local, sin telemetría y licencia MIT.
-
-Comentá "SSD" y te mando el enlace del repo 📩
-
-#programacion #docker #inteligenciaartificial #opensource
-
----
-📌 PRIMER COMENTARIO:
-Disponible gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "SSD" 👇
-```
-
-#### Facebook Reels
-```text
-Si programás en Windows con Docker, WSL2 o corrés modelos de IA locales con Ollama, probablemente tenés decenas de gigas escondidos en archivos virtuales `.vhdx` y cachés que el Explorador de Windows no te deja ver fácil.
-
-DiscoClaro es mi herramienta Open Source que hace una "autopsia" clara por categorías (Contenedores, Modelos IA, Mapa de disco, Restos de apps) con reglas transparentes: nada se elimina automáticamente sin tu confirmación.
-
-Link gratis en GitHub en el primer comentario 👇
-
-#Docker #Programacion #Windows11 #OpenSource
-
----
-📌 PRIMER COMENTARIO:
-Descargalo gratis desde OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
-Código fuente en GitHub: https://github.com/hebertsb/discoclaro
-```
-
-#### Estado de WhatsApp
-```text
-🔍 ¿Usás Docker o modelos de IA en tu laptop y desapareció el espacio del SSD?
-
-Con DiscoClaro (Open Source) ves al instante qué se está comiendo tu disco por categorías y lo limpiás seguro.
-
-Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev
-```
-
-### Día 7 (Vie 18) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4`
-- **Portada:** 0:04 — Asistente IA Nova en tu barra
-
-#### TikTok
-```text
-Le puse un asistente por voz con cara animada dentro de mi Dynamic Island en Windows 11 (se llama Nova). Le hablás y controla música, brillo, apps, Pomodoro y hasta herramientas MCP sin tocar el teclado.
-
-100% local, gratis y Open Source. Link en mi bio (OpenDev.lab) o comentá "NOVA" y te paso el GitHub 👇
-
-#windows11 #opensource #ia #programacion
-
----
-📌 PRIMER COMENTARIO FIJADO:
-Corre local en tu PC y es código abierto (MIT). Comentá "NOVA" y te paso el link de descarga (también está en mi perfil OpenDev.lab) 👇🤖
-```
-
-#### Instagram Reels
-```text
-Integré a Nova dentro de mi Dynamic Island para Windows 11: un asistente por voz con expresiones animadas en tiempo real.
-
-Sin soltar lo que estás haciendo podés pedirle:
-• Cambiar música, volumen o brillo.
-• Abrir VS Code, navegador o cualquier app.
-• Iniciar un bloque Pomodoro Focus.
-• Disparar acciones conectadas por MCP (como actualizar un catálogo web por voz).
-
-100% gratis y Open Source. Comentá "NOVA" y te mando el link por DM (o entrá desde mi bio OpenDev.lab) 📩
-
-#windows11 #inteligenciaartificial #opensource #setupdev
-
----
-📌 PRIMER COMENTARIO:
-Disponible en GlassIsland v2.0 (gratis en GitHub y en mi bio OpenDev.lab). Comentá "NOVA" 👇
-```
-
-#### Facebook Reels
-```text
-Le sumé a mi Dynamic Island para Windows 11 un asistente por voz llamado Nova, con cara animada reactiva.
-
-Le podés hablar directamente para controlar tu computadora sin tocar el teclado: cambiar música, ajustar brillo, abrir programas, arrancar un temporizador Pomodoro Focus o incluso disparar comandos MCP para automatizar tareas.
-
-Es gratis, corre en tu PC y el código es 100% abierto. Te dejé el enlace en el primer comentario 👇
-
-#Windows11 #InteligenciaArtificial #OpenSource #Programacion
-
----
-📌 PRIMER COMENTARIO:
-Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
-Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0
-```
-
-#### Estado de WhatsApp
-```text
-🎙️ Le puse un asistente por voz con cara animada dentro de mi Dynamic Island para Windows 11 (Nova).
-
-Controlás música, apps, brillo, Pomodoro y comandos MCP solo hablando. 100% gratis y Open Source.
-
-Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
-```
-
-### Día 8 (Sáb 19) — DiscoClaro | #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera
+### Día 9 (Dom 20) — DiscoClaro | #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
 - **Portada:** 0:14 — Revisa tu SSD antes de perder todo
@@ -559,7 +623,69 @@ Con DiscoClaro (gratis y Open Source) ves salud, temperatura real y recuperás g
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 9 (Dom 20) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
+### Día 10 (Lun 21) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4`
+- **Portada:** 0:04 — Asistente IA Nova en tu barra
+
+#### TikTok
+```text
+Le puse un asistente por voz con cara animada dentro de mi Dynamic Island en Windows 11 (se llama Nova). Le hablás y controla música, brillo, apps, Pomodoro y hasta herramientas MCP sin tocar el teclado.
+
+100% local, gratis y Open Source. Link en mi bio (OpenDev.lab) o comentá "NOVA" y te paso el GitHub 👇
+
+#windows11 #opensource #ia #programacion
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Corre local en tu PC y es código abierto (MIT). Comentá "NOVA" y te paso el link de descarga (también está en mi perfil OpenDev.lab) 👇🤖
+```
+
+#### Instagram Reels
+```text
+Integré a Nova dentro de mi Dynamic Island para Windows 11: un asistente por voz con expresiones animadas en tiempo real.
+
+Sin soltar lo que estás haciendo podés pedirle:
+• Cambiar música, volumen o brillo.
+• Abrir VS Code, navegador o cualquier app.
+• Iniciar un bloque Pomodoro Focus.
+• Disparar acciones conectadas por MCP (como actualizar un catálogo web por voz).
+
+100% gratis y Open Source. Comentá "NOVA" y te mando el link por DM (o entrá desde mi bio OpenDev.lab) 📩
+
+#windows11 #inteligenciaartificial #opensource #setupdev
+
+---
+📌 PRIMER COMENTARIO:
+Disponible en GlassIsland v2.0 (gratis en GitHub y en mi bio OpenDev.lab). Comentá "NOVA" 👇
+```
+
+#### Facebook Reels
+```text
+Le sumé a mi Dynamic Island para Windows 11 un asistente por voz llamado Nova, con cara animada reactiva.
+
+Le podés hablar directamente para controlar tu computadora sin tocar el teclado: cambiar música, ajustar brillo, abrir programas, arrancar un temporizador Pomodoro Focus o incluso disparar comandos MCP para automatizar tareas.
+
+Es gratis, corre en tu PC y el código es 100% abierto. Te dejé el enlace en el primer comentario 👇
+
+#Windows11 #InteligenciaArtificial #OpenSource #Programacion
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0
+```
+
+#### Estado de WhatsApp
+```text
+🎙️ Le puse un asistente por voz con cara animada dentro de mi Dynamic Island para Windows 11 (Nova).
+
+Controlás música, apps, brillo, Pomodoro y comandos MCP solo hablando. 100% gratis y Open Source.
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 11 (Mar 22) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4`
 - **Portada:** 0:05 — Así aseguras tu PC por Wi-Fi
@@ -626,7 +752,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 10 (Lun 21) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
+### Día 12 (Mié 23) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 trucos en tu Dynamic Island
@@ -689,7 +815,7 @@ Liquid Glass reactivo a tu música + Estante de archivos + Portapapeles + Modo F
 100% gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 11 (Mar 22) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
+### Día 13 (Jue 24) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Reordena apps como iOS en Windows
@@ -748,7 +874,7 @@ GlassIsland v2.0 se adapta a cualquier pantalla (vertical, horizontal o iPad) y 
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 12 (Mié 23) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
+### Día 14 (Vie 25) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 mejoras nuevas + Multi-PC

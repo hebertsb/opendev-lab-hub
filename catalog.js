@@ -25,19 +25,21 @@ window.HUB_CONFIG = {
       "id": "opendev-ui-studio",
       "origin": "own",
       "category": "ia",
-      "name": "Opendev Ui Studio",
-      "badge": "Open Source",
-      "tagline": "Suite Open Source multi-agente para diseñar interfaces con física viva, Esfera 3D y cero clichés de IA.",
-      "description": "Suite Open Source multi-agente para Antigravity, Claude Code, Codex CLI, Cursor y Windsurf (compatible con React, Next.js, Vue, Angular, Astro, Svelte y HTML). Incluye el Estilo #1 Chromatic Motion: 6 ambientes globales, 12 paletas vivas, Esfera 3D arrastrable, Dock elástico con cuerda SVG, Láminas horizontales expansibles, Campo magnético de flechas, video demos en loop e instalación en 1 comando.",
+      "name": "OpenDev UI Studio",
+      "badge": "v1.0.0",
+      "tagline": "Suite Open Source multi-agente para interfaces con física viva y cero clichés de IA.",
+      "description": "Plugin multi-agente (Antigravity, Claude Code, Codex, Cursor y Windsurf) con Esfera 3D, Dock elástico SVG, Láminas expansibles y 6 ambientes vivos.",
       "highlights": [
-        "JavaScript"
+        "Esfera 3D arrastrable, Dock elástico SVG y Láminas expansibles",
+        "Instalación en 1 comando para 5 agentes IA",
+        "Compatible con React, Next.js, Vue, Angular, Astro y HTML"
       ],
-      "image": "./assets/opendev-ui-studio-mxl77y4t.png",
+      "image": "./assets/opendev-ui-studio-mxl8liiu.png",
       "gradient": "linear-gradient(135deg, #7C3AED 0%, #EC4899 55%, #F59E0B 100%)",
       "accent": "#7C3AED",
       "accentSoft": "rgba(124, 58, 237, 0.16)",
       "primaryAction": {
-        "label": "Abrir en GitHub",
+        "label": "Abrir proyecto",
         "url": "https://github.com/hebertsb/opendev-ui-studio"
       }
     },

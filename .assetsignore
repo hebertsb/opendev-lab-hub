@@ -1,6 +1,7 @@
 .git/
 .gitignore
 README.md
+PLAN_LANZAMIENTO_REDES.md
 wrangler.jsonc
 src/
 mcp/

@@ -1,8 +1,10 @@
-# Calendario Oficial Multi-Red (15 Días Completos · 60 Publicaciones) — OpenDev.lab
+# Calendario Oficial Intercalado Multi-Red (18 Días · 72 Publicaciones) — OpenDev.lab
 
 - **Web oficial (Link en bio):** `https://opendev-lab.hebertsb08.workers.dev`
 - **GitHub GlassIsland v2.0:** `https://github.com/hebertsb/glass-island/releases/tag/v2.0.0`
-- **GitHub DiscoClaro:** `https://github.com/hebertsb/discoclaro`
+- **GitHub DiscoClaro v2.0 (Win/Mac/Linux):** `https://github.com/hebertsb/discoclaro/releases/latest`
+
+> **Próxima inserción intercalada:** En cuanto generemos los videos de **OpenDev UI Studio**, **Diagramas UML Skill** y **OpenDev.lab MCP**, los intercalamos cada 2 días para que nunca se repita producto y el calendario supere el mes completo.
 
 ## Rutina diaria (Hora Bolivia)
 | Hora | Red | Archivo | Regla clave |
@@ -12,33 +14,31 @@
 | **19:30** | **Instagram Reels** | `*_TikTok_Reels_Shorts.mp4` | Subir MP4 original (sin marca de agua TikTok) + fijar comentario. |
 | **20:00** | **Facebook Reels** | `*_TikTok_Reels_Shorts.mp4` | Sin links en descripción; pegar links SOLO en el primer comentario. |
 
-## Calendario Maestro (15 Días · 12 Videos GlassIsland + 3 Videos DiscoClaro)
+## Calendario Maestro Intercalado (12 Videos GlassIsland v2.0 + 6 Videos DiscoClaro v2.0)
 
 | Día | Fecha | Producto | Video | Portada sugerida | Palabra clave |
 | :---: | :---: | :--- | :--- | :--- | :---: |
 | **Día 1** | Sáb 12 | **GlassIsland v2.0** | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck) | 0:04 — Dynamic Island + Stream Deck GRATIS | `ISLA` |
 | **Día 2** | HOY Dom 13 | **GlassIsland v2.0** | #9 (18s Viral): Windows ya puede tener Isla Dinámica mejorada + Celular | 0:10 — Isla Dinámica en Windows 11 (GRATIS) | `ISLA` |
-| **Día 3** | Lun 14 | **DiscoClaro** | #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic | 0:05 — ¿Disco C: en rojo? Límpialo GRATIS | `DISCO` |
+| **Día 3** | Lun 14 | **DiscoClaro v2.0** | DC #4 (Storytelling 49s): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos) | 0:07 — DiscoClaro v2.0 (Win · Mac · Linux) | `DISCO` |
 | **Día 4** | Mar 15 | **GlassIsland v2.0** | #11 (Storytelling 46s): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA | 0:03 — Tu PC en tu celular (GRATIS) | `GLASS` |
-| **Día 5** | Mié 16 | **GlassIsland v2.0** | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC) | 0:04 — Isla Dinámica para Programadores | `DEV` |
-| **Día 6** | Jue 17 (Nombre → OpenDev.lab) | **DiscoClaro** | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar Nombre a OpenDev.lab (el @ recién el 9 de ene) | 0:12 — 50 GB ocultos en tu SSD | `SSD` |
-| **Día 7** | Vie 18 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
-| **Día 8** | Sáb 19 | **GlassIsland v2.0** | #4: GlassDrop — AirDrop local gratis para Windows | 0:04 — AirDrop GRATIS para Windows | `DROP` |
-| **Día 9** | Dom 20 | **DiscoClaro** | #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
-| **Día 10** | Lun 21 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
-| **Día 11** | Mar 22 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
-| **Día 12** | Mié 23 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
-| **Día 13** | Jue 24 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
-| **Día 14** | Vie 25 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
-| **Día 15** | Sáb 26 | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
+| **Día 5** | Mié 16 | **DiscoClaro v2.0** | DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis | 0:10 — Particiones y Clonador GRATIS | `CLONAR` |
+| **Día 6** | Jue 17 (Nombre → OpenDev.lab) | **GlassIsland v2.0** | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC) | 0:04 — Isla Dinámica para Programadores | `DEV` |
+| **Día 7** | Vie 18 | **DiscoClaro v2.0** | DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic | 0:05 — ¿Disco C: en rojo? Límpialo GRATIS | `DISCO` |
+| **Día 8** | Sáb 19 | **GlassIsland v2.0** | #1: Tu celular viejo como Stream Deck ($150 vs $0) | 0:03 — $150 vs $0 · Stream Deck GRATIS | `ISLA` |
+| **Día 9** | Dom 20 | **DiscoClaro v2.0** | DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos | 0:14 — Íconos reales + Limpieza segura | `LIMPIAR` |
+| **Día 10** | Lun 21 | **GlassIsland v2.0** | #4: GlassDrop — AirDrop local gratis para Windows sin cables | 0:04 — AirDrop GRATIS para Windows | `DROP` |
+| **Día 11** | Mar 22 | **DiscoClaro v2.0** | DC #2: Autopsia SSD (Docker WSL2 + Ollama IA) | 0:12 — 50 GB ocultos en tu SSD | `SSD` |
+| **Día 12** | Mié 23 | **GlassIsland v2.0** | #2: Controla Antigravity y Claude Code desde el celular | 0:04 — Agentes IA desde tu celular | `AGENTE` |
+| **Día 13** | Jue 24 | **DiscoClaro v2.0** | DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera | 0:14 — Revisa tu SSD antes de perder todo | `NVME` |
+| **Día 14** | Vie 25 | **GlassIsland v2.0** | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11 | 0:04 — Asistente IA Nova en tu barra | `NOVA` |
+| **Día 15** | Sáb 26 | **GlassIsland v2.0** | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock) | 0:05 — Así aseguras tu PC por Wi-Fi | `SEGURIDAD` |
+| **Día 16** | Dom 27 | **GlassIsland v2.0** | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus) | 0:04 — 4 trucos en tu Dynamic Island | `FOCUS` |
+| **Día 17** | Lun 28 | **GlassIsland v2.0** | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad) | 0:04 — Reordena apps como iOS en Windows | `TABLET` |
+| **Día 18** | Mar 29 | **GlassIsland v2.0** | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN | 0:04 — 4 mejoras nuevas + Multi-PC | `REPO` |
 
 ---
-## Próximos bloques después del Día 15
-- **Bloque 2 (DiscoClaro v2):** Ajustes/mejoras en DiscoClaro + nueva tanda de videos (incluyendo formato 18s cinético y 46s storytelling).
-- **Bloque 3 (Skills & Ecosistema OpenDev):** Diagramas UML Skill, OpenDev.lab + MCP por voz, y Serie de 10 Estilos de **OpenDev UI Studio** + Radar Open Source semanal.
-
----
-## Copybook Completo (15 Días × 4 Redes = 60 Publicaciones Listas)
+## Copybook Completo (18 Días × 4 Redes = 72 Publicaciones Listas)
 
 ### Día 1 (Sáb 12) — GlassIsland v2.0 | #0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4`
@@ -161,70 +161,75 @@ Se llama GlassIsland v2.0 — 100% gratis y Open Source.
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 3 (Lun 14) — DiscoClaro | #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4`
-- **Portada:** 0:05 — ¿Disco C: en rojo? Límpialo GRATIS
+### Día 3 (Lun 14) — DiscoClaro v2.0 | DC #4 (Storytelling 49s): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos)
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_WhatsApp_Estado.mp4`
+- **Portada:** 0:07 — DiscoClaro v2.0 (Win · Mac · Linux)
 
 #### TikTok
 ```text
-¿Tu disco C: se puso en rojo y no tenés idea de qué se está comiendo el espacio?
+¿Tu disco se llena solo y ni borrando fotos entendés por qué?
 
-Armé DiscoClaro: una app Open Source y 100% local para Windows 10/11 que te muestra el espacio oculto, te pronostica en cuántos días se llena tu disco y limpia cachés seguras (Docker, pip, npm) en 1 clic sin borrar tus archivos personales.
+Lancé DiscoClaro v2.0 (Open Source para Windows, macOS y Linux): 9 módulos en 1 sola app local y gratis — espacio oculto, pronóstico de llenado, salud S.M.A.R.T. NVMe, limpieza segura de Docker/Ollama/npm, restos de programas con íconos reales, gestor de particiones y clonador DiscoDrop.
 
-Link en mi bio (OpenDev.lab) o comentá "DISCO" y te paso el GitHub 👇
+Sin anuncios, sin cuentas y sin internet. Guardá el video y descargalo en mi bio (OpenDev.lab) o comentá "DISCO" 👇
 
-#windows11 #opensource #trucosdepc #programacion
+#opensource #windows11 #macos #linux
 
 ---
 📌 PRIMER COMENTARIO FIJADO:
-100% gratis, sin anuncios y código abierto (MIT). Comentá "DISCO" y te paso el enlace de descarga (también está en mi bio OpenDev.lab) 👇✨
+Ya salió DiscoClaro v2.0 gratis para Windows, macOS y Linux (licencia MIT). Guardá el video y comentá "DISCO" o entrá a mi perfil OpenDev.lab 👇🔖
 ```
 
 #### Instagram Reels
 ```text
-Cuando el disco C: de Windows se pone en rojo y ni borrando fotos baja… casi siempre son cachés ocultas de desarrollo (Docker, pip, uv, npm) y archivos temporales.
+DiscoClaro v2.0 ya está disponible gratis y Open Source para Windows, macOS y Linux.
 
-Creé DiscoClaro (100% local y Open Source para Windows 10/11):
-• Detecta espacio no explicado fuera de carpetas visibles.
-• Pronostica en cuántos días se llena tu disco según tu crecimiento real.
-• Limpia hasta 30–40 GB en "Nivel 01 Seguro" sin tocar nada importante.
+9 módulos locales para dominar tu almacenamiento sin pagar programas llenos de anuncios:
+• Detecta gigas ocultos y pronostica en cuántos días se llena tu disco.
+• Lee la salud real S.M.A.R.T. de tu SSD NVMe (% vida útil, temperatura, horas).
+• Limpia cachés seguras (Docker, Ollama, npm, pip) en 1 clic.
+• Caza restos de programas desinstalados con sus íconos reales.
+• NUEVO Módulo 09: Gestor visual de particiones + clonador verificado DiscoDrop.
 
-Comentá "DISCO" y te mando el enlace de GitHub por DM (o entrá desde mi bio OpenDev.lab) 📩
+Guardá este video y comentá "DISCO" para recibir el link (o descargalo desde mi bio OpenDev.lab) 📩
 
-#windows11 #opensource #programacion #productividad
+#opensource #programacion #windows11 #tecnologia
 
 ---
 📌 PRIMER COMENTARIO:
-Gratis y código abierto bajo licencia MIT. Comentá "DISCO" o descargalo desde el link de mi perfil OpenDev.lab 👇
+100% local, sin telemetría y código abierto (MIT). Comentá "DISCO" o entrá por mi perfil OpenDev.lab 👇🔖
 ```
 
 #### Facebook Reels
 ```text
-¿Alguna vez tu disco C: en Windows se puso en rojo y no sabías qué estaba ocupando tantos gigas?
+Si tu disco se llena solo y no sabés qué borrar sin romper tu computadora, lancé DiscoClaro v2.0: una suite Open Source gratuita que ahora funciona en Windows, macOS y Linux.
 
-Armé DiscoClaro, un ejecutable 100% local y Open Source para Windows 10 y 11 que analiza tu almacenamiento sin subir nada a la nube:
-- Te muestra cuántos GB "invisibles" hay fuera de tus carpetas normales.
-- Calcula un pronóstico real de cuántos días te quedan antes de llenarlo.
-- Clasifica todo en niveles de riesgo para que limpies cachés regenerables (Docker, npm, pip, temporales) en 1 clic sin miedo a romper nada.
+Trae 9 módulos 100% locales (sin subir datos a internet ni anuncios):
+- Espacio oculto y pronóstico de llenado en días.
+- Salud física S.M.A.R.T. de tu SSD NVMe sin permisos molestos.
+- Limpieza por niveles de riesgo (Docker, Ollama, npm, pip, temporales).
+- Programas instalados con sus íconos reales + cazador de restos huérfanos.
+- Nuevo Módulo 09: mapa visual de particiones y clonador DiscoDrop con verificación.
+- Confirmación nativa del sistema antes de borrar o clonar cualquier cosa.
 
-Te dejé el link de descarga gratis y el repositorio de GitHub en el primer comentario 👇
+Guardá el video y descargalo gratis desde el primer comentario 👇
 
-#Windows11 #OpenSource #Tecnologia #Programacion
+#OpenSource #Windows11 #Linux #Tecnologia
 
 ---
-📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ):
-Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
-Repositorio oficial DiscoClaro (MIT): https://github.com/hebertsb/discoclaro
+📌 PRIMER COMENTARIO:
+Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Release v2.0.0 en GitHub (Windows / macOS / Linux): https://github.com/hebertsb/discoclaro/releases/latest
 ```
 
 #### Estado de WhatsApp
 ```text
-💾 ¿Tu disco C: en Windows se llena solo y no sabés qué borrar?
+💾 Lanzamiento: DiscoClaro v2.0 (ahora para Windows, macOS y Linux — 100% Open Source)
 
-Creé DiscoClaro (100% gratis, local y Open Source): te muestra qué carpetas están creciendo y limpia GB de caché segura en 1 clic sin riesgo.
+9 módulos en 1 app local sin anuncios: espacio oculto, salud S.M.A.R.T. NVMe, limpieza segura de cachés y nuevo gestor de particiones + clonador DiscoDrop.
 
-Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
 ### Día 4 (Mar 15) — GlassIsland v2.0 | #11 (Storytelling 46s): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA
@@ -299,7 +304,69 @@ GlassIsland v2.0 (Open Source): Dynamic Island en Windows 11 + cambias ventanas 
 Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 5 (Mié 16) — GlassIsland v2.0 | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)
+### Día 5 (Mié 16) — DiscoClaro v2.0 | DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_WhatsApp_Estado.mp4`
+- **Portada:** 0:10 — Particiones y Clonador GRATIS
+
+#### TikTok
+```text
+Dejá de instalar programas de pago o llenos de anuncios para particionar discos o clonar carpetas pesadas.
+
+En DiscoClaro v2.0 sumé el Módulo 09: mapa visual de particiones (reducir, extender, crear NTFS/exFAT, cambiar letra) + clonador visual DiscoDrop con verificación sin escribir rutas a mano.
+
+Gratis y Open Source para Windows, Mac y Linux. Guardalo y entrá a mi bio (OpenDev.lab) o comentá "CLONAR" 👇
+
+#windows11 #opensource #trucosdepc #tecnologia
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+100% gratis, sin anuncios y código abierto (MIT). Guardá el video y comentá "CLONAR" para recibir el link (también está en mi bio OpenDev.lab) 👇🔖
+```
+
+#### Instagram Reels
+```text
+¿Necesitás redimensionar una partición o clonar carpetas gigantes a otro disco sin apps de pago?
+
+El nuevo Módulo 09 de DiscoClaro v2.0 (Open Source para Windows, macOS y Linux) incluye:
+• Mapa visual de tus discos físicos y particiones.
+• Reducir, extender, crear volúmenes y cambiar letra de unidad con confirmación nativa.
+• Clonador DiscoDrop en modo espejo o migración verificada sin escribir rutas a mano.
+
+Guardalo y comentá "CLONAR" para recibir el link (o mirá mi bio OpenDev.lab) 📩
+
+#opensource #windows11 #productividad #hardware
+
+---
+📌 PRIMER COMENTARIO:
+Disponible en DiscoClaro v2.0.0 gratis en GitHub y en OpenDev.lab (link en bio). Comentá "CLONAR" 👇🔖
+```
+
+#### Facebook Reels
+```text
+Ya no hace falta instalar programas de particiones llenos de anuncios para acomodar tus discos o migrar carpetas pesadas.
+
+En DiscoClaro v2.0 agregué el Módulo 09 (Particiones y Clonador DiscoDrop): ves el mapa completo de tus discos, reducís o creás volúmenes, cambiás la letra de unidad y clonás o movés carpetas con verificación automática — gratis y Open Source para Windows, macOS y Linux.
+
+Guardá el video y descargalo desde el primer comentario 👇
+
+#Windows11 #OpenSource #Hardware #Tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+DiscoClaro v2.0.0 en GitHub: https://github.com/hebertsb/discoclaro/releases/latest
+```
+
+#### Estado de WhatsApp
+```text
+🧩 Nuevo Módulo 09 en DiscoClaro v2.0 (Gratis y Open Source):
+Gestor visual de particiones + clonador verificado DiscoDrop para Windows, Mac y Linux, sin anuncios ni programas de pago.
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 6 (Jue 17 (Nombre → OpenDev.lab)) — GlassIsland v2.0 | #10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Isla Dinámica para Programadores
@@ -362,70 +429,73 @@ Avisos en vivo de Antigravity/Claude Code + envío Wi-Fi sin cables + Multi-PC +
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 6 (Jue 17 (Nombre → OpenDev.lab)) — DiscoClaro | #2: Autopsia SSD (Docker WSL2 + Ollama IA) + Cambiar Nombre a OpenDev.lab (el @ recién el 9 de ene)
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
-- **Portada:** 0:12 — 50 GB ocultos en tu SSD
+### Día 7 (Vie 18) — DiscoClaro v2.0 | DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4`
+- **Portada:** 0:05 — ¿Disco C: en rojo? Límpialo GRATIS
 
 #### TikTok
 ```text
-Si usás Docker, WSL2 o modelos de IA locales (como Ollama), seguro tenés 50 GB atrapados en tu SSD sin darte cuenta.
+﻿¿Tu disco C: se puso en rojo y no tenés idea de qué se está comiendo el espacio?
 
-Con DiscoClaro podés hacerle una "autopsia" real a tu disco en segundos: detecta docker_data.vhdx, modelos de IA, node_modules y restos de apps desinstaladas. Y nada se borra solo, vos decidís todo.
+Armé DiscoClaro: una app Open Source y 100% local v2.0 para Windows, macOS y Linux que te muestra el espacio oculto, te pronostica en cuántos días se llena tu disco y limpia cachés seguras (Docker, pip, npm) en 1 clic sin borrar tus archivos personales.
 
-Comentá "SSD" y te paso el repo gratis en GitHub (o mirá el link en mi bio OpenDev.lab) 👇
+Link en mi bio (OpenDev.lab) o comentá "DISCO" y te paso el GitHub 👇
 
-#docker #ia #windows11 #opensource
+#windows11 #opensource #trucosdepc #programacion
 
 ---
 📌 PRIMER COMENTARIO FIJADO:
-Reglas abiertas en TOML, 100% local y gratis (MIT). Comentá "SSD" y te respondo con el link directo 👇⚡
+100% gratis, sin anuncios y código abierto (MIT). Comentá "DISCO" y te paso el enlace de descarga (también está en mi bio OpenDev.lab) 👇✨
 ```
 
 #### Instagram Reels
 ```text
-Hice una autopsia a mi SSD de desarrollo y encontré más de 50 GB escondidos entre Docker WSL2 (`docker_data.vhdx`) y modelos viejos de Ollama.
+﻿Cuando el disco C: de Windows se pone en rojo y ni borrando fotos baja… casi siempre son cachés ocultas de desarrollo (Docker, pip, uv, npm) y archivos temporales.
 
-Con DiscoClaro (Open Source para Windows 10/11):
-• Explora por categorías reales: Contenedores, Modelos IA, Proyectos y Restos.
-• Reglas transparentes en TOML — nada se ejecuta ni se borra solo.
-• 100% local, sin telemetría y licencia MIT.
+Creé DiscoClaro (100% local y Open Source v2.0 para Windows, macOS y Linux):
+• Detecta espacio no explicado fuera de carpetas visibles.
+• Pronostica en cuántos días se llena tu disco según tu crecimiento real.
+• Limpia hasta 30–40 GB en "Nivel 01 Seguro" sin tocar nada importante.
 
-Comentá "SSD" y te mando el enlace del repo 📩
+Comentá "DISCO" y te mando el enlace de GitHub por DM (o entrá desde mi bio OpenDev.lab) 📩
 
-#programacion #docker #inteligenciaartificial #opensource
+#windows11 #opensource #programacion #productividad
 
 ---
 📌 PRIMER COMENTARIO:
-Disponible gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "SSD" 👇
+Gratis y código abierto bajo licencia MIT. Comentá "DISCO" o descargalo desde el link de mi perfil OpenDev.lab 👇
 ```
 
 #### Facebook Reels
 ```text
-Si programás en Windows con Docker, WSL2 o corrés modelos de IA locales con Ollama, probablemente tenés decenas de gigas escondidos en archivos virtuales `.vhdx` y cachés que el Explorador de Windows no te deja ver fácil.
+﻿¿Alguna vez tu disco C: en Windows se puso en rojo y no sabías qué estaba ocupando tantos gigas?
 
-DiscoClaro es mi herramienta Open Source que hace una "autopsia" clara por categorías (Contenedores, Modelos IA, Mapa de disco, Restos de apps) con reglas transparentes: nada se elimina automáticamente sin tu confirmación.
+Armé DiscoClaro, un ejecutable 100% local y Open Source v2.0 para Windows, macOS y Linux que analiza tu almacenamiento sin subir nada a la nube:
+- Te muestra cuántos GB "invisibles" hay fuera de tus carpetas normales.
+- Calcula un pronóstico real de cuántos días te quedan antes de llenarlo.
+- Clasifica todo en niveles de riesgo para que limpies cachés regenerables (Docker, npm, pip, temporales) en 1 clic sin miedo a romper nada.
 
-Link gratis en GitHub en el primer comentario 👇
+Te dejé el link de descarga gratis y el repositorio de GitHub en el primer comentario 👇
 
-#Docker #Programacion #Windows11 #OpenSource
+#Windows11 #OpenSource #Tecnologia #Programacion
 
 ---
-📌 PRIMER COMENTARIO:
-Descargalo gratis desde OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
-Código fuente en GitHub: https://github.com/hebertsb/discoclaro
+📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ):
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio oficial DiscoClaro (MIT): https://github.com/hebertsb/discoclaro
 ```
 
 #### Estado de WhatsApp
 ```text
-🔍 ¿Usás Docker o modelos de IA en tu laptop y desapareció el espacio del SSD?
+﻿💾 ¿Tu disco C: en Windows se llena solo y no sabés qué borrar?
 
-Con DiscoClaro (Open Source) ves al instante qué se está comiendo tu disco por categorías y lo limpiás seguro.
+Creé DiscoClaro (100% gratis, local y Open Source): te muestra qué carpetas están creciendo y limpia GB de caché segura en 1 clic sin riesgo.
 
-Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 7 (Vie 18) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
+### Día 8 (Sáb 19) — GlassIsland v2.0 | #1: Tu celular viejo como Stream Deck ($150 vs $0)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4`
 - **Portada:** 0:03 — $150 vs $0 · Stream Deck GRATIS
@@ -493,7 +563,67 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 8 (Sáb 19) — GlassIsland v2.0 | #4: GlassDrop — AirDrop local gratis para Windows
+### Día 9 (Dom 20) — DiscoClaro v2.0 | DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_TikTok_Reels_Shorts.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_WhatsApp_Estado.mp4`
+- **Portada:** 0:14 — Íconos reales + Limpieza segura
+
+#### TikTok
+```text
+Cuando desinstalás un programa en Windows casi siempre te deja gigas escondidos en AppData. Y si programás, tus proyectos viejos acumulan toneladas de node_modules y .venv que ya ni tocás.
+
+Con DiscoClaro v2.0 ves tus programas con sus íconos reales, filtrás por peso y limpiás restos ocultos y compilados viejos sin tocar tu código fuente. Gratis en mi bio (OpenDev.lab) o comentá "LIMPIAR" 👇
+
+#programacion #windows11 #opensource #trucosdepc
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+100% local, sin borrar tu código fuente y código abierto (MIT). Comentá "LIMPIAR" o entrá desde mi perfil OpenDev.lab 👇✨
+```
+
+#### Instagram Reels
+```text
+Dos lugares donde se esconde casi todo el espacio que "desaparece" en tu PC:
+
+1. Restos huérfanos en AppData de programas que ya desinstalaste hace meses.
+2. Carpetas compiladas (node_modules, .venv, build, target) de proyectos viejos que ya no tocás.
+
+Con DiscoClaro v2.0 (Windows, Mac y Linux) ves tus apps con sus íconos reales, buscás y ordenás por peso en 1 clic, y recuperás decenas de gigas manteniendo intacto tu código fuente.
+
+Comentá "LIMPIAR" y te paso el enlace (o descargalo desde mi bio OpenDev.lab) 📩
+
+#programadores #windows11 #opensource #productividad
+
+---
+📌 PRIMER COMENTARIO:
+Gratis y Open Source (MIT) para Windows, macOS y Linux. Comentá "LIMPIAR" o mirá mi bio OpenDev.lab 👇
+```
+
+#### Facebook Reels
+```text
+¿Desinstalás programas y tu disco casi no libera espacio? Casi siempre quedan carpetas huérfanas en AppData, y si programás, los proyectos antiguos acumulan decenas de gigas en node_modules, .venv y compilados.
+
+En DiscoClaro v2.0 (gratis y Open Source para Windows, macOS y Linux) podés ver tus programas con sus íconos reales, filtrar y ordenar por peso al instante, eliminar restos huérfanos y limpiar artefactos regenerables de proyectos antiguos sin tocar una sola línea de tu código fuente.
+
+Link de descarga gratis en el primer comentario 👇
+
+#Programacion #Windows11 #OpenSource #Tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+DiscoClaro v2.0.0 en GitHub: https://github.com/hebertsb/discoclaro/releases/latest
+```
+
+#### Estado de WhatsApp
+```text
+🧹 ¿Desinstalás apps y el disco sigue lleno?
+DiscoClaro v2.0 te muestra tus programas con íconos reales, caza restos ocultos en AppData y limpia node_modules/.venv de proyectos viejos sin tocar tu código.
+
+Gratis (Win/Mac/Linux) 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 10 (Lun 21) — GlassIsland v2.0 | #4: GlassDrop — AirDrop local gratis para Windows sin cables
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — AirDrop GRATIS para Windows
@@ -564,70 +694,70 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 9 (Dom 20) — DiscoClaro | #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera
-- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
-- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
-- **Portada:** 0:14 — Revisa tu SSD antes de perder todo
+### Día 11 (Mar 22) — DiscoClaro v2.0 | DC #2: Autopsia SSD (Docker WSL2 + Ollama IA)
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4`
+- **Portada:** 0:12 — 50 GB ocultos en tu SSD
 
 #### TikTok
 ```text
-Antes de que muera tu SSD NVMe de golpe, revisá estos 3 datos: salud restante, temperatura real y horas encendidas.
+﻿Si usás Docker, WSL2 o modelos de IA locales (como Ollama), seguro tenés 50 GB atrapados en tu SSD sin darte cuenta.
 
-En DiscoClaro integré monitoreo S.M.A.R.T. real + limpieza en 3 niveles de riesgo (Seguro, Revisar y Mover) en 1 solo clic, 100% gratis y sin instalar programas llenos de publicidad.
+Con DiscoClaro podés hacerle una "autopsia" real a tu disco en segundos: detecta docker_data.vhdx, modelos de IA, node_modules y restos de apps desinstaladas. Y nada se borra solo, vos decidís todo.
 
-Comentá "NVME" y te paso el link gratis (o entrá directo por mi bio OpenDev.lab) 👇
+Comentá "SSD" y te paso el repo gratis en GitHub (o mirá el link en mi bio OpenDev.lab) 👇
 
-#ssd #hardware #windows11 #opensource
+#docker #ia #windows11 #opensource
 
 ---
 📌 PRIMER COMENTARIO FIJADO:
-Gratis, Open Source y 100% local para Windows 10/11. Comentá "NVME" y te respondo con el enlace de GitHub 👇💾
+Reglas abiertas en TOML, 100% local y gratis (MIT). Comentá "SSD" y te respondo con el link directo 👇⚡
 ```
 
 #### Instagram Reels
 ```text
-¿Sabés cuánta vida útil le queda realmente a tu SSD NVMe antes de que falle?
+﻿Hice una autopsia a mi SSD de desarrollo y encontré más de 50 GB escondidos entre Docker WSL2 (`docker_data.vhdx`) y modelos viejos de Ollama.
 
-DiscoClaro no solo limpia tu Windows sin riesgo:
-• Lee el desgaste real S.M.A.R.T. de tu SSD (% de salud, temperatura y horas de uso).
-• Separa tus gigas recuperables en 3 niveles: Seguro, Revisar y Mover.
-• Vacía papelera y cachés seguras en 1 clic, sin anuncios ni cuentas.
+Con DiscoClaro (Open Source v2.0 para Windows, macOS y Linux):
+• Explora por categorías reales: Contenedores, Modelos IA, Proyectos y Restos.
+• Reglas transparentes en TOML — nada se ejecuta ni se borra solo.
+• 100% local, sin telemetría y licencia MIT.
 
-Comentá "NVME" y te mando el repo por DM (o entrá desde mi perfil OpenDev.lab) 📩
+Comentá "SSD" y te mando el enlace del repo 📩
 
-#hardware #windows11 #opensource #tecnologia
+#programacion #docker #inteligenciaartificial #opensource
 
 ---
 📌 PRIMER COMENTARIO:
-Proyecto Open Source bajo licencia MIT. Comentá "NVME" o mirá el link de mi perfil OpenDev.lab 👇
+Disponible gratis en GitHub y en mi catálogo OpenDev.lab (link en bio). Comentá "SSD" 👇
 ```
 
 #### Facebook Reels
 ```text
-Mucha gente recién se acuerda de respaldar sus archivos cuando el SSD ya dejó de arrancar.
+﻿Si programás en Windows con Docker, WSL2 o corrés modelos de IA locales con Ollama, probablemente tenés decenas de gigas escondidos en archivos virtuales `.vhdx` y cachés que el Explorador de Windows no te deja ver fácil.
 
-En DiscoClaro (herramienta gratis y Open Source para Windows 10/11) podés ver en segundos el estado real S.M.A.R.T. de tu SSD NVMe — vida restante, temperatura y horas de uso — además de liberar gigas con 3 niveles claros de riesgo (Seguro, Revisar y Mover).
+DiscoClaro es mi herramienta Open Source que hace una "autopsia" clara por categorías (Contenedores, Modelos IA, Mapa de disco, Restos de apps) con reglas transparentes: nada se elimina automáticamente sin tu confirmación.
 
-Link directo de descarga y código fuente en el primer comentario 👇
+Link gratis en GitHub en el primer comentario 👇
 
-#SSD #Windows11 #Hardware #OpenSource
+#Docker #Programacion #Windows11 #OpenSource
 
 ---
 📌 PRIMER COMENTARIO:
 Descargalo gratis desde OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
-Repositorio en GitHub: https://github.com/hebertsb/discoclaro
+Código fuente en GitHub: https://github.com/hebertsb/discoclaro
 ```
 
 #### Estado de WhatsApp
 ```text
-⚠️ ¿Revisaste alguna vez cuánta vida útil le queda a tu SSD NVMe?
+﻿🔍 ¿Usás Docker o modelos de IA en tu laptop y desapareció el espacio del SSD?
 
-Con DiscoClaro (gratis y Open Source) ves salud, temperatura real y recuperás gigas en 1 clic sin borrar nada importante.
+Con DiscoClaro (Open Source) ves al instante qué se está comiendo tu disco por categorías y lo limpiás seguro.
 
-Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 10 (Lun 21) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
+### Día 12 (Mié 23) — GlassIsland v2.0 | #2: Controla Antigravity y Claude Code desde el celular
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Agentes IA desde tu celular
@@ -696,7 +826,70 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 11 (Mar 22) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
+### Día 13 (Jue 24) — DiscoClaro v2.0 | DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera
+- **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
+- **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4`
+- **Portada:** 0:14 — Revisa tu SSD antes de perder todo
+
+#### TikTok
+```text
+﻿Antes de que muera tu SSD NVMe de golpe, revisá estos 3 datos: salud restante, temperatura real y horas encendidas.
+
+En DiscoClaro integré monitoreo S.M.A.R.T. real + limpieza en 3 niveles de riesgo (Seguro, Revisar y Mover) en 1 solo clic, 100% gratis y sin instalar programas llenos de publicidad.
+
+Comentá "NVME" y te paso el link gratis (o entrá directo por mi bio OpenDev.lab) 👇
+
+#ssd #hardware #windows11 #opensource
+
+---
+📌 PRIMER COMENTARIO FIJADO:
+Gratis, Open Source y 100% local v2.0 para Windows, macOS y Linux. Comentá "NVME" y te respondo con el enlace de GitHub 👇💾
+```
+
+#### Instagram Reels
+```text
+﻿¿Sabés cuánta vida útil le queda realmente a tu SSD NVMe antes de que falle?
+
+DiscoClaro no solo limpia tu Windows sin riesgo:
+• Lee el desgaste real S.M.A.R.T. de tu SSD (% de salud, temperatura y horas de uso).
+• Separa tus gigas recuperables en 3 niveles: Seguro, Revisar y Mover.
+• Vacía papelera y cachés seguras en 1 clic, sin anuncios ni cuentas.
+
+Comentá "NVME" y te mando el repo por DM (o entrá desde mi perfil OpenDev.lab) 📩
+
+#hardware #windows11 #opensource #tecnologia
+
+---
+📌 PRIMER COMENTARIO:
+Proyecto Open Source bajo licencia MIT. Comentá "NVME" o mirá el link de mi perfil OpenDev.lab 👇
+```
+
+#### Facebook Reels
+```text
+﻿Mucha gente recién se acuerda de respaldar sus archivos cuando el SSD ya dejó de arrancar.
+
+En DiscoClaro (herramienta gratis y Open Source v2.0 para Windows, macOS y Linux) podés ver en segundos el estado real S.M.A.R.T. de tu SSD NVMe — vida restante, temperatura y horas de uso — además de liberar gigas con 3 niveles claros de riesgo (Seguro, Revisar y Mover).
+
+Link directo de descarga y código fuente en el primer comentario 👇
+
+#SSD #Windows11 #Hardware #OpenSource
+
+---
+📌 PRIMER COMENTARIO:
+Descargalo gratis desde OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio en GitHub: https://github.com/hebertsb/discoclaro
+```
+
+#### Estado de WhatsApp
+```text
+﻿⚠️ ¿Revisaste alguna vez cuánta vida útil le queda a tu SSD NVMe?
+
+Con DiscoClaro (gratis y Open Source) ves salud, temperatura real y recuperás gigas en 1 clic sin borrar nada importante.
+
+Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
+```
+
+### Día 14 (Vie 25) — GlassIsland v2.0 | #6: Asistente por voz Nova + Cara animada + MCP en Windows 11
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Asistente IA Nova en tu barra
@@ -758,7 +951,7 @@ Controlás música, apps, brillo, Pomodoro y comandos MCP solo hablando. 100% gr
 Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 12 (Mié 23) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
+### Día 15 (Sáb 26) — GlassIsland v2.0 | #3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4`
 - **Portada:** 0:05 — Así aseguras tu PC por Wi-Fi
@@ -825,7 +1018,7 @@ https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 13 (Jue 24) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
+### Día 16 (Dom 27) — GlassIsland v2.0 | #7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 trucos en tu Dynamic Island
@@ -888,7 +1081,7 @@ Liquid Glass reactivo a tu música + Estante de archivos + Portapapeles + Modo F
 100% gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 14 (Vie 25) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
+### Día 17 (Lun 28) — GlassIsland v2.0 | #8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — Reordena apps como iOS en Windows
@@ -947,7 +1140,7 @@ GlassIsland v2.0 se adapta a cualquier pantalla (vertical, horizontal o iPad) y 
 Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev
 ```
 
-### Día 15 (Sáb 26) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
+### Día 18 (Mar 29) — GlassIsland v2.0 | #5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN
 - **Video TikTok / IG / FB:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4`
 - **Video WhatsApp Estado:** `d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4`
 - **Portada:** 0:04 — 4 mejoras nuevas + Multi-PC

@@ -46,7 +46,7 @@ window.HUB_CONFIG = {
       "accentSoft": "rgba(124, 58, 237, 0.16)",
       "primaryAction": {
         "label": "Abrir proyecto",
-        "url": "https://github.com/hebertsb/opendev-ui-studio"
+        "url": "https://hebertsb.github.io/opendev-ui-studio/"
       }
     },
     {

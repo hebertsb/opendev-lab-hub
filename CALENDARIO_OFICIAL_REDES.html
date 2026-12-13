@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Calendario Oficial Intercalado — OpenDev.lab (21 Días · 84 Publicaciones)</title>
+<title>Calendario Oficial Intercalado — OpenDev.lab (26 Días · 104 Publicaciones + Portadas PNG)</title>
 <style>
   :root {
     --bg: #f6f8fc; --surface: #ffffff; --ink: #0f172a; --muted: #475569;
@@ -27,6 +27,13 @@
   .day-card { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 22px 24px; margin-bottom: 22px; box-shadow: 0 10px 28px rgba(15,23,42,.05); }
   .day-card.hot-day { border: 2px solid #2563eb; box-shadow: 0 14px 36px rgba(37,99,235,.14); }
   .day-header h2 { margin: 10px 0 12px; font-size: 21px; }
+  .day-top-flex { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 14px; }
+  .day-meta-col { flex: 1; min-width: 0; }
+  .cover-thumb-wrap { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; flex-shrink: 0; }
+  .cover-thumb { width: 122px; height: 216px; object-fit: cover; border-radius: 14px; border: 2px solid #cbd5e1; box-shadow: 0 10px 24px rgba(15,23,42,.18); transition: transform .18s ease; }
+  .cover-thumb:hover { transform: scale(1.04); border-color: var(--primary); }
+  .cover-cap { font-size: 11px; font-weight: 800; color: var(--primary); }
+  @media (max-width: 720px) { .day-top-flex { flex-direction: column; } .cover-thumb { width: 140px; height: 248px; } }
   .day-pill, .prod-pill, .kw-pill { display: inline-block; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; margin-right: 8px; }
   .day-pill { background: #e0f2fe; color: #0369a1; }
   .badge-gi { background: #ede9fe; color: #6d28d9; }
@@ -51,7 +58,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>Calendario Oficial Intercalado — OpenDev.lab (25 Días · 100 Publicaciones)</h1>
+    <h1>Calendario Oficial Intercalado — OpenDev.lab (26 Días · 104 Publicaciones)</h1>
     <p>Rotación multi-app entre <strong>GlassIsland v2.0</strong>, <strong>DiscoClaro v2.0</strong>, <strong>OpenDev UI Studio</strong>, <strong>Diagramas UML Skill</strong> y <strong>OpenDev.lab MCP</strong>.</p>
     <div class="links">
       <a href="https://opendev-lab.hebertsb08.workers.dev" target="_blank">Web OpenDev.lab</a>
@@ -68,22 +75,31 @@
   </div>
 
   <nav class="nav-days">
-    <a href="#dia-1">Día 1 (Sáb 12)</a><a href="#dia-2">Día 2 (HOY Dom 13)</a><a href="#dia-3">Día 3 (Lun 14)</a><a href="#dia-4">Día 4 (Mar 15)</a><a href="#dia-5">Día 5 (Mié 16)</a><a href="#dia-6">Día 6 (Jue 17 (Nombre → OpenDev.lab))</a><a href="#dia-7">Día 7 (Vie 18)</a><a href="#dia-8">Día 8 (Sáb 19)</a><a href="#dia-9">Día 9 (Dom 20)</a><a href="#dia-10">Día 10 (Lun 21)</a><a href="#dia-11">Día 11 (Mar 22)</a><a href="#dia-12">Día 12 (Mié 23)</a><a href="#dia-13">Día 13 (Jue 24)</a><a href="#dia-14">Día 14 (Vie 25)</a><a href="#dia-15">Día 15 (Sáb 26)</a><a href="#dia-16">Día 16 (Dom 27)</a><a href="#dia-17">Día 17 (Lun 28)</a><a href="#dia-18">Día 18 (Mar 29)</a><a href="#dia-19">Día 19 (Mié 30)</a><a href="#dia-20">Día 20 (Jue 31)</a><a href="#dia-21">Día 21 (Vie 1 Ene)</a><a href="#dia-22">Día 22 (Sáb 2 Ene)</a><a href="#dia-23">Día 23 (Dom 3 Ene)</a><a href="#dia-24">Día 24 (Lun 4 Ene)</a><a href="#dia-25">Día 25 (Mar 5 Ene)</a>
+    <a href="#dia-1">Día 1 (Sáb 12 ✓)</a><a href="#dia-2">Día 2 (Dom 13 ✓)</a><a href="#dia-3">Día 3 (SIGUIENTE · Lun 14)</a><a href="#dia-4">Día 4 (Mar 15)</a><a href="#dia-5">Día 5 (Mié 16)</a><a href="#dia-6">Día 6 (Jue 17 (Nombre → OpenDev.lab))</a><a href="#dia-7">Día 7 (Vie 18)</a><a href="#dia-8">Día 8 (Sáb 19)</a><a href="#dia-9">Día 9 (Dom 20)</a><a href="#dia-10">Día 10 (Lun 21)</a><a href="#dia-11">Día 11 (Mar 22)</a><a href="#dia-12">Día 12 (Mié 23)</a><a href="#dia-13">Día 13 (Jue 24)</a><a href="#dia-14">Día 14 (Vie 25)</a><a href="#dia-15">Día 15 (Sáb 26)</a><a href="#dia-16">Día 16 (Dom 27)</a><a href="#dia-17">Día 17 (Lun 28)</a><a href="#dia-18">Día 18 (Mar 29)</a><a href="#dia-19">Día 19 (Mié 30)</a><a href="#dia-20">Día 20 (Jue 31)</a><a href="#dia-21">Día 21 (Vie 1 Ene)</a><a href="#dia-22">Día 22 (Sáb 2 Ene)</a><a href="#dia-23">Día 23 (Dom 3 Ene)</a><a href="#dia-24">Día 24 (Lun 4 Ene)</a><a href="#dia-25">Día 25 (Mar 5 Ene)</a><a href="#dia-26">Día 26 (Mié 6 Ene)</a>
   </nav>
 
   
       <section class="day-card" id="dia-1">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 1 · Sáb 12</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: ISLA</span>
-          </div>
-          <h2>#0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — Dynamic Island + Stream Deck GRATIS</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/00_VIDEO_ECOSISTEMA_COMPLETO/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/00_VIDEO_ECOSISTEMA_COMPLETO/portada_oficial.png" alt="Portada Día 1" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 1 · Sáb 12 ✓</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: ISLA</span>
+              </div>
+              <h2>#0: Ecosistema 2 en 1 (Dynamic Island + GlassDeck)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — Dynamic Island + Stream Deck GRATIS</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\00_VIDEO_ECOSISTEMA_COMPLETO\GlassIsland_v2_00_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -170,18 +186,27 @@ Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
         </div>
       </section>
     
-      <section class="day-card hot-day" id="dia-2">
+      <section class="day-card" id="dia-2">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 2 · HOY Dom 13</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: ISLA</span>
-          </div>
-          <h2>#9 (18s Viral): Windows ya puede tener Isla Dinámica mejorada + Celular</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\09_VIDEO_ISLA_DINAMICA_17S_VIRAL\GlassIsland_v2_09_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\09_VIDEO_ISLA_DINAMICA_17S_VIRAL\GlassIsland_v2_09_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:10 — Isla Dinámica en Windows 11 (GRATIS)</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/09_VIDEO_ISLA_DINAMICA_17S_VIRAL/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/09_VIDEO_ISLA_DINAMICA_17S_VIRAL/portada_oficial.png" alt="Portada Día 2" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 2 · Dom 13 ✓</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: ISLA</span>
+              </div>
+              <h2>#9 (18s Viral): Windows ya puede tener Isla Dinámica mejorada + Celular</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\09_VIDEO_ISLA_DINAMICA_17S_VIRAL\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:10 — Isla Dinámica en Windows 11 (GRATIS)</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\09_VIDEO_ISLA_DINAMICA_17S_VIRAL\GlassIsland_v2_09_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\09_VIDEO_ISLA_DINAMICA_17S_VIRAL\GlassIsland_v2_09_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -269,18 +294,27 @@ Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
         </div>
       </section>
     
-      <section class="day-card" id="dia-3">
+      <section class="day-card hot-day" id="dia-3">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 3 · Lun 14</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: DISCO</span>
-          </div>
-          <h2>DC #4 (49s Storytelling): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:07 — DiscoClaro v2.0 (Win · Mac · Linux)</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS/portada_oficial.png" alt="Portada Día 3" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 3 · SIGUIENTE · Lun 14</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: DISCO</span>
+              </div>
+              <h2>DC #4 (49s Storytelling): DiscoClaro v2.0 Multiplataforma (Win/Mac/Linux · 9 módulos)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:07 — DiscoClaro v2.0 (Win · Mac · Linux)</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\04_DISCOCLARO_V2_MULTIPLATAFORMA_9_MODULOS\DiscoClaro_v2_04_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -380,16 +414,25 @@ Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-4">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 4 · Mar 15</span>
-            <span class="prod-pill badge-ui">OpenDev UI Studio</span>
-            <span class="kw-pill">Palabra clave: ESTILO</span>
-          </div>
-          <h2>UI #1 (38s Demos Reales): ¿Por qué todas las webs de IA se ven iguales? 6 estilos vivos</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-ui-studio\marketing_redes\01_OPENDEV_UI_STUDIO_6_ESTILOS\OpenDevUIStudio_01_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-ui-studio\marketing_redes\01_OPENDEV_UI_STUDIO_6_ESTILOS\OpenDevUIStudio_01_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:21 — 6 estilos UI reales para tu agente IA</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/opendev-ui-studio/marketing_redes/01_OPENDEV_UI_STUDIO_6_ESTILOS/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/opendev-ui-studio/marketing_redes/01_OPENDEV_UI_STUDIO_6_ESTILOS/portada_oficial.png" alt="Portada Día 4" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 4 · Mar 15</span>
+                <span class="prod-pill badge-ui">OpenDev UI Studio</span>
+                <span class="kw-pill">Palabra clave: ESTILO</span>
+              </div>
+              <h2>UI #1 (38s Demos Reales): ¿Por qué todas las webs de IA se ven iguales? 6 estilos vivos</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-ui-studio\marketing_redes\01_OPENDEV_UI_STUDIO_6_ESTILOS\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:21 — 6 estilos UI reales para tu agente IA</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-ui-studio\marketing_redes\01_OPENDEV_UI_STUDIO_6_ESTILOS\OpenDevUIStudio_01_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-ui-studio\marketing_redes\01_OPENDEV_UI_STUDIO_6_ESTILOS\OpenDevUIStudio_01_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -484,16 +527,25 @@ Probalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-5">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 5 · Mié 16</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: GLASS</span>
-          </div>
-          <h2>#11 (46s Storytelling): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:03 — Tu PC en tu celular (GRATIS)</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/12_VIDEO_DESK_NOVA_STREAMDECK_GRATIS/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/12_VIDEO_DESK_NOVA_STREAMDECK_GRATIS/portada_oficial.png" alt="Portada Día 5" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 5 · Mié 16</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: ISLA</span>
+              </div>
+              <h2>#12 (40s Desk + Nova): ¿Para qué pagar $150 en un Stream Deck? Isla Dinámica + GlassDeck sin cables</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\12_VIDEO_DESK_NOVA_STREAMDECK_GRATIS\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:03 — $150 vs $0 · Isla + GlassDeck GRATIS</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\12_VIDEO_DESK_NOVA_STREAMDECK_GRATIS\GlassIsland_v2_12_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\12_VIDEO_DESK_NOVA_STREAMDECK_GRATIS\GlassIsland_v2_12_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -506,17 +558,19 @@ Probalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
                 <button class="copy-btn" data-target="d5_tiktok">Copiar texto</button>
               </div>
             </div>
-            <pre id="d5_tiktok">¿Querés manejar tu PC desde el celular, cambiar ventanas de monitor, abrir tus apps y juegos favoritos y contestarle a Antigravity o Claude Code sin pagar nada?
+            <pre id="d5_tiktok">¿Para qué gastar $150 USD en un Stream Deck si ya tenés un celular viejo o una tablet a la mano?
 
-Se llama GlassIsland v2.0: Dynamic Island en Windows 11 + panel táctil GlassDeck en tu celular por Wi-Fi local (QR 1 uso + PIN de 6 dígitos), sin instalar apps en el teléfono, sin cuenta y sin anuncios.
+Solo instalás GlassIsland en tu PC (gratis y Open Source) y sin instalar ninguna app en el celular ganás 2 en 1:
+1. Isla Dinámica en Windows 11 con música, estante de archivos, portapapeles y Nova por voz
+2. Escaneás el QR por Wi-Fi (sin cables) y tu celular o tablet se vuelve GlassDeck para lanzar apps, ver CPU/RAM y aprobar tareas de Claude Code y Antigravity
 
-Guardá el video para instalarlo después — link directo en mi bio (OpenDev.lab) o comentá &quot;GLASS&quot; 👇
+Sígueme, guardalo y comentá &quot;ISLA&quot; (o descargalo gratis en mi bio OpenDev.lab) 👇
 
-#opensource #windows11 #programacion #setup
+#setup #windows11 #opensource #streamdeck
 
 ---
 📌 PRIMER COMENTARIO FIJADO:
-100% gratis, sin cuenta y código abierto (MIT). Guardá el video y comentá &quot;GLASS&quot; para recibir el link directo (también está en mi perfil OpenDev.lab) 👇🔖</pre>
+100% gratis y Open Source (Licencia MIT) — sin cables ni APK en tu celular o tablet. Comentá &quot;ISLA&quot; o descargalo directo en mi perfil OpenDev.lab 👇</pre>
           </div>
         
           <div class="net-card">
@@ -527,23 +581,20 @@ Guardá el video para instalarlo después — link directo en mi bio (OpenDev.la
                 <button class="copy-btn" data-target="d5_instagram_reels">Copiar texto</button>
               </div>
             </div>
-            <pre id="d5_instagram_reels">Controlá tu PC con Windows 11 desde tu celular o tablet — sin instalar apps en el teléfono, sin cuenta y sin pagar nada.
+            <pre id="d5_instagram_reels">$150 USD en un Stream Deck vs $0 usando el celular viejo o la tablet que ya tenés en tu escritorio.
 
-Con GlassIsland v2.0 (Open Source):
-• Dynamic Island en tu escritorio con música, Focus y asistente de voz Nova.
-• Movés ventanas entre tus 2 monitores o minimizás todo en 1 toque.
-• Abrís tus apps y juegos favoritos con sus íconos reales.
-• Contestás y aprobás acciones a Antigravity y Claude Code en vivo.
-• Pasás fotos por Wi-Fi sin cables y vinculás 2 PCs en red local.
-• Seguridad real: QR de 1 uso + PIN de 6 dígitos que se destruye tras 3 fallos.
+Con GlassIsland v2.0 (solo se instala en tu PC, sin instalar nada en el celular ni usar cables):
+• Dynamic Island en Windows 11 con música, estante, portapapeles y asistente Nova
+• GlassDeck por Wi-Fi QR en cualquier Android, iPhone o iPad
+• Lanzá apps con íconos reales, mirá CPU/RAM y aprobá tareas de Claude Code y Antigravity
 
-Guardá este video para no perderlo y comentá &quot;GLASS&quot; para recibir el link (o entrá desde mi bio OpenDev.lab) 📩
+Guardá este video, sígueme y comentá &quot;ISLA&quot; (link directo en mi bio OpenDev.lab) 👇
 
-#opensource #windows11 #programadores #setupdesk
+#programadores #setupgamer #windows11 #opensource
 
 ---
 📌 PRIMER COMENTARIO:
-Disponible gratis en GitHub (`hebertsb/glass-island`) y en mi catálogo OpenDev.lab (link en bio). Comentá &quot;GLASS&quot; 👇🔖</pre>
+Gratis con licencia MIT en GitHub (hebertsb/glass-island) y en mi catálogo OpenDev.lab (link en bio). Comentá &quot;ISLA&quot; 👇</pre>
           </div>
         
           <div class="net-card">
@@ -554,24 +605,20 @@ Disponible gratis en GitHub (`hebertsb/glass-island`) y en mi catálogo OpenDev.
                 <button class="copy-btn" data-target="d5_facebook">Copiar texto</button>
               </div>
             </div>
-            <pre id="d5_facebook">¿Querés manejar tu PC con Windows 11 desde el celular, cambiar ventanas de monitor, abrir tus apps favoritas y aprobar acciones de Antigravity o Claude Code sin pagar nada?
+            <pre id="d5_facebook">¿Para qué gastar $150 en un Stream Deck físico si tenés un celular viejo o una tablet guardada?
 
-GlassIsland v2.0 une una Dynamic Island para tu escritorio con GlassDeck, un panel táctil por Wi-Fi local que funciona en Android y iPhone sin instalar ninguna app móvil:
-- Movés ventanas entre 2 monitores y minimizás todo en 1 toque.
-- Abrís tus programas y juegos con sus íconos reales.
-- Controlás Wi-Fi, Bluetooth, brillo y volumen.
-- Contestás y confirmás acciones a Antigravity o Claude Code en tiempo real.
-- Pasás fotos y archivos por Wi-Fi local sin perder calidad (GlassDrop) y vinculás 2 PCs.
-- Sin cuenta, sin anuncios y protegido con QR de 1 uso + PIN de 6 dígitos.
+Con GlassIsland v2.0 solo instalás un programa gratis y Open Source en tu PC (sin cables y sin instalar ninguna app en el celular):
+• En tu Windows ganás una Dynamic Island con controles, estante de archivos, portapapeles y Nova por voz.
+• Escaneás el QR por Wi-Fi y tu celular o tablet se convierte en GlassDeck para abrir apps y juegos, controlar ventanas, ver CPU/RAM y aprobar tareas de agentes IA.
 
-Guardá el video y descargalo gratis desde el primer comentario 👇
+Guardá el video y descargalo gratis en el primer comentario 👇
 
-#OpenSource #Windows11 #Programacion #Tecnologia
+#Windows11 #Setup #OpenSource #Productividad
 
 ---
 📌 PRIMER COMENTARIO:
-Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
-Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0</pre>
+Catálogo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+GitHub GlassIsland v2.0: https://github.com/hebertsb/glass-island</pre>
           </div>
         
           <div class="net-card">
@@ -582,11 +629,9 @@ Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag
                 <button class="copy-btn" data-target="d5_whatsapp_estado">Copiar texto</button>
               </div>
             </div>
-            <pre id="d5_whatsapp_estado">📱 ¿Querés manejar tu PC desde tu celular sin pagar nada ni instalar apps?
+            <pre id="d5_whatsapp_estado">¿Por qué pagar $150 por un Stream Deck? Convertí cualquier celular viejo o tablet en tu Deck sin cables ni apps + Dynamic Island en Windows 11 con GlassIsland v2.0.
 
-GlassIsland v2.0 (Open Source): Dynamic Island en Windows 11 + cambias ventanas de monitor, abrís tus apps, contestás a Antigravity/Claude Code y pasás fotos por Wi-Fi con QR + PIN.
-
-Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+100% gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
           </div>
         
         </div>
@@ -594,16 +639,25 @@ Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-6">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 6 · Jue 17 (Nombre → OpenDev.lab)</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: CLONAR</span>
-          </div>
-          <h2>DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:10 — Particiones y Clonador GRATIS</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/05_MODULO09_PARTICIONES_DISCODROP_18S/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/05_MODULO09_PARTICIONES_DISCODROP_18S/portada_oficial.png" alt="Portada Día 6" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 6 · Jue 17 (Nombre → OpenDev.lab)</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: CLONAR</span>
+              </div>
+              <h2>DC #5 (23s Cinético): Módulo 09 Particiones + Clonador DiscoDrop gratis</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:10 — Particiones y Clonador GRATIS</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\05_MODULO09_PARTICIONES_DISCODROP_18S\DiscoClaro_v2_05_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -694,16 +748,25 @@ Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-7">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 7 · Vie 18</span>
-            <span class="prod-pill badge-uml">Diagramas UML Skill</span>
-            <span class="kw-pill">Palabra clave: UML</span>
-          </div>
-          <h2>UML #1 (32s Dev): Genera tus 5 diagramas UML listos para Enterprise Architect en menos de 1 min</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:14 — 5 diagramas UML en Enterprise Architect</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/opendev-lab-hub/marketing_redes/01_DIAGRAMAS_UML_SKILL/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/opendev-lab-hub/marketing_redes/01_DIAGRAMAS_UML_SKILL/portada_oficial.png" alt="Portada Día 7" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 7 · Vie 18</span>
+                <span class="prod-pill badge-uml">Diagramas UML Skill</span>
+                <span class="kw-pill">Palabra clave: UML</span>
+              </div>
+              <h2>UML #1 (32s Dev): Genera tus 5 diagramas UML listos para Enterprise Architect en menos de 1 min</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:14 — 5 diagramas UML en Enterprise Architect</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\01_DIAGRAMAS_UML_SKILL\DiagramasUML_01_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -797,16 +860,25 @@ Skill 100% gratis y Open Source para Claude Code y Antigravity 👉 https://open
     
       <section class="day-card" id="dia-8">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 8 · Sáb 19</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: DEV</span>
-          </div>
-          <h2>#10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — Isla Dinámica para Programadores</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/11_VIDEO_HISTORIA_MOVIL_GLASSDECK/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/11_VIDEO_HISTORIA_MOVIL_GLASSDECK/portada_oficial.png" alt="Portada Día 8" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 8 · Sáb 19</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: GLASS</span>
+              </div>
+              <h2>#11 (46s Storytelling): Tu PC en tu celular — 7 escenas motion graphics + Agentes IA</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:03 — Tu PC en tu celular (GRATIS)</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\11_VIDEO_HISTORIA_MOVIL_GLASSDECK\GlassIsland_v2_11_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -819,15 +891,17 @@ Skill 100% gratis y Open Source para Claude Code y Antigravity 👉 https://open
                 <button class="copy-btn" data-target="d8_tiktok">Copiar texto</button>
               </div>
             </div>
-            <pre id="d8_tiktok">Esta Dynamic Island para Windows 11 fue hecha para programadores: te avisa en vivo cuando terminan Antigravity o Claude Code, recibe fotos por Wi-Fi sin cables, vincula 2 PCs en red local y se controla desde cualquier celular o tablet sin instalar apps.
+            <pre id="d8_tiktok">¿Querés manejar tu PC desde el celular, cambiar ventanas de monitor, abrir tus apps y juegos favoritos y contestarle a Antigravity o Claude Code sin pagar nada?
 
-Se llama GlassIsland v2.0. Gratis en mi bio (OpenDev.lab) o comentá &quot;DEV&quot; 👇
+Se llama GlassIsland v2.0: Dynamic Island en Windows 11 + panel táctil GlassDeck en tu celular por Wi-Fi local (QR 1 uso + PIN de 6 dígitos), sin instalar apps en el teléfono, sin cuenta y sin anuncios.
 
-#programacion #ia #windows11 #opensource
+Guardá el video para instalarlo después — link directo en mi bio (OpenDev.lab) o comentá &quot;GLASS&quot; 👇
+
+#opensource #windows11 #programacion #setup
 
 ---
 📌 PRIMER COMENTARIO FIJADO:
-Guardá el video y comentá &quot;DEV&quot; para recibir el link directo de GitHub (también en mi perfil OpenDev.lab) 👇💻</pre>
+100% gratis, sin cuenta y código abierto (MIT). Guardá el video y comentá &quot;GLASS&quot; para recibir el link directo (también está en mi perfil OpenDev.lab) 👇🔖</pre>
           </div>
         
           <div class="net-card">
@@ -838,20 +912,23 @@ Guardá el video y comentá &quot;DEV&quot; para recibir el link directo de GitH
                 <button class="copy-btn" data-target="d8_instagram_reels">Copiar texto</button>
               </div>
             </div>
-            <pre id="d8_instagram_reels">Una Dynamic Island para Windows 11 pensada específicamente para desarrolladores:
+            <pre id="d8_instagram_reels">Controlá tu PC con Windows 11 desde tu celular o tablet — sin instalar apps en el teléfono, sin cuenta y sin pagar nada.
 
-• Notificaciones en vivo de Antigravity y Claude Code cuando terminan o piden aprobación.
-• GlassDrop: fotos y archivos del celular a la PC por Wi-Fi sin perder calidad.
-• GlassMesh: vinculá tu laptop y tu PC de escritorio en red local con PIN.
-• Control desde cualquier teléfono o tablet en el navegador, sin instalar apps móviles.
+Con GlassIsland v2.0 (Open Source):
+• Dynamic Island en tu escritorio con música, Focus y asistente de voz Nova.
+• Movés ventanas entre tus 2 monitores o minimizás todo en 1 toque.
+• Abrís tus apps y juegos favoritos con sus íconos reales.
+• Contestás y aprobás acciones a Antigravity y Claude Code en vivo.
+• Pasás fotos por Wi-Fi sin cables y vinculás 2 PCs en red local.
+• Seguridad real: QR de 1 uso + PIN de 6 dígitos que se destruye tras 3 fallos.
 
-Guardalo y comentá &quot;DEV&quot; para recibir el enlace de GitHub (o mirá mi bio OpenDev.lab) 📩
+Guardá este video para no perderlo y comentá &quot;GLASS&quot; para recibir el link (o entrá desde mi bio OpenDev.lab) 📩
 
-#programadores #inteligenciaartificial #opensource #vscode
+#opensource #windows11 #programadores #setupdesk
 
 ---
 📌 PRIMER COMENTARIO:
-Gratis y Open Source (MIT). Comentá &quot;DEV&quot; o descargalo desde mi bio OpenDev.lab 👇🔖</pre>
+Disponible gratis en GitHub (`hebertsb/glass-island`) y en mi catálogo OpenDev.lab (link en bio). Comentá &quot;GLASS&quot; 👇🔖</pre>
           </div>
         
           <div class="net-card">
@@ -862,16 +939,19 @@ Gratis y Open Source (MIT). Comentá &quot;DEV&quot; o descargalo desde mi bio O
                 <button class="copy-btn" data-target="d8_facebook">Copiar texto</button>
               </div>
             </div>
-            <pre id="d8_facebook">Si programás en Windows 11, armé una Dynamic Island Open Source pensada para el día a día dev:
+            <pre id="d8_facebook">¿Querés manejar tu PC con Windows 11 desde el celular, cambiar ventanas de monitor, abrir tus apps favoritas y aprobar acciones de Antigravity o Claude Code sin pagar nada?
 
-- Te avisa en vivo cuando Antigravity o Claude Code terminan una tarea o esperan aprobación.
-- Recibe fotos, videos y PDFs desde el celular por Wi-Fi local sin cables ni compresión (GlassDrop).
-- Vincula dos computadoras en red local (Multi-PC GlassMesh).
-- Se controla desde cualquier celular o tablet sin instalar ninguna app móvil.
+GlassIsland v2.0 une una Dynamic Island para tu escritorio con GlassDeck, un panel táctil por Wi-Fi local que funciona en Android y iPhone sin instalar ninguna app móvil:
+- Movés ventanas entre 2 monitores y minimizás todo en 1 toque.
+- Abrís tus programas y juegos con sus íconos reales.
+- Controlás Wi-Fi, Bluetooth, brillo y volumen.
+- Contestás y confirmás acciones a Antigravity o Claude Code en tiempo real.
+- Pasás fotos y archivos por Wi-Fi local sin perder calidad (GlassDrop) y vinculás 2 PCs.
+- Sin cuenta, sin anuncios y protegido con QR de 1 uso + PIN de 6 dígitos.
 
-Link de descarga gratis y repositorio en el primer comentario 👇
+Guardá el video y descargalo gratis desde el primer comentario 👇
 
-#Programacion #InteligenciaArtificial #Windows11 #OpenSource
+#OpenSource #Windows11 #Programacion #Tecnologia
 
 ---
 📌 PRIMER COMENTARIO:
@@ -887,10 +967,11 @@ Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag
                 <button class="copy-btn" data-target="d8_whatsapp_estado">Copiar texto</button>
               </div>
             </div>
-            <pre id="d8_whatsapp_estado">💻 Esta Dynamic Island para Windows 11 fue hecha para devs:
-Avisos en vivo de Antigravity/Claude Code + envío Wi-Fi sin cables + Multi-PC + control desde cualquier celular.
+            <pre id="d8_whatsapp_estado">📱 ¿Querés manejar tu PC desde tu celular sin pagar nada ni instalar apps?
 
-Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
+GlassIsland v2.0 (Open Source): Dynamic Island en Windows 11 + cambias ventanas de monitor, abrís tus apps, contestás a Antigravity/Claude Code y pasás fotos por Wi-Fi con QR + PIN.
+
+Descargalo gratis aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
           </div>
         
         </div>
@@ -898,16 +979,25 @@ Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-9">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 9 · Dom 20</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: DISCO</span>
-          </div>
-          <h2>DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:05 — ¿Disco C: en rojo? Límpialo GRATIS</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/01_DISCO_ROJO_LIMPIEZA_SEGURA/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/01_DISCO_ROJO_LIMPIEZA_SEGURA/portada_oficial.png" alt="Portada Día 9" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 9 · Dom 20</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: DISCO</span>
+              </div>
+              <h2>DC #1: ¿Disco C: en rojo? Limpia 39 GB seguros en 1 clic</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:05 — ¿Disco C: en rojo? Límpialo GRATIS</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\01_DISCO_ROJO_LIMPIEZA_SEGURA\DiscoClaro_01_DiscoRojo_9x16.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1002,16 +1092,25 @@ Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-10">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 10 · Lun 21</span>
-            <span class="prod-pill badge-mcp">OpenDev.lab MCP</span>
-            <span class="kw-pill">Palabra clave: MCP</span>
-          </div>
-          <h2>HUB #1 (25s MCP + Voz): Actualizo mi web y portafolio hablándole a mi Dynamic Island</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\02_OPENDEV_HUB_MCP_VOZ\OpenDevHubMCP_01_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\02_OPENDEV_HUB_MCP_VOZ\OpenDevHubMCP_01_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:03 — Actualizo mi web por voz (MCP)</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/opendev-lab-hub/marketing_redes/02_OPENDEV_HUB_MCP_VOZ/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/opendev-lab-hub/marketing_redes/02_OPENDEV_HUB_MCP_VOZ/portada_oficial.png" alt="Portada Día 10" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 10 · Lun 21</span>
+                <span class="prod-pill badge-mcp">OpenDev.lab MCP</span>
+                <span class="kw-pill">Palabra clave: MCP</span>
+              </div>
+              <h2>HUB #1 (25s MCP + Voz): Actualizo mi web y portafolio hablándole a mi Dynamic Island</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\02_OPENDEV_HUB_MCP_VOZ\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:03 — Actualizo mi web por voz (MCP)</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\02_OPENDEV_HUB_MCP_VOZ\OpenDevHubMCP_01_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\opendev-lab-hub\marketing_redes\02_OPENDEV_HUB_MCP_VOZ\OpenDevHubMCP_01_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1100,16 +1199,25 @@ Mirá el catálogo en vivo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
     
       <section class="day-card" id="dia-11">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 11 · Mar 22</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: ISLA</span>
-          </div>
-          <h2>#1: Tu celular viejo como Stream Deck ($150 vs $0)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:03 — $150 vs $0 · Stream Deck GRATIS</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/10_VIDEO_ISLA_MODO_DEV_PRO_18S/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/10_VIDEO_ISLA_MODO_DEV_PRO_18S/portada_oficial.png" alt="Portada Día 11" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 11 · Mar 22</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: DEV</span>
+              </div>
+              <h2>#10 (19s Viral Dev): La Isla Dinámica para Programadores (IA + Wi-Fi + Multi-PC)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — Isla Dinámica para Programadores</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\10_VIDEO_ISLA_MODO_DEV_PRO_18S\GlassIsland_v2_10_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1122,15 +1230,15 @@ Mirá el catálogo en vivo aquí 👉 https://opendev-lab.hebertsb08.workers.dev
                 <button class="copy-btn" data-target="d11_tiktok">Copiar texto</button>
               </div>
             </div>
-            <pre id="d11_tiktok">Estaba por gastar $150 en un Stream Deck, así que mejor programé GlassIsland v2.0 gratis y Open Source para usar cualquier celular o tablet vieja como panel de control de Windows.
+            <pre id="d11_tiktok">Esta Dynamic Island para Windows 11 fue hecha para programadores: te avisa en vivo cuando terminan Antigravity o Claude Code, recibe fotos por Wi-Fi sin cables, vincula 2 PCs en red local y se controla desde cualquier celular o tablet sin instalar apps.
 
-Comenta &quot;ISLA&quot; y te paso el repo de GitHub 👇
+Se llama GlassIsland v2.0. Gratis en mi bio (OpenDev.lab) o comentá &quot;DEV&quot; 👇
 
-#opensource #windows #programacion #setup
+#programacion #ia #windows11 #opensource
 
 ---
-📌 PRIMER COMENTARIO FIJADO (publicarlo apenas subas el video):
-Comenta &quot;ISLA&quot; y te respondo con el link directo de GitHub (v2.0.0 gratis y sin suscripciones) 👇🔥</pre>
+📌 PRIMER COMENTARIO FIJADO:
+Guardá el video y comentá &quot;DEV&quot; para recibir el link directo de GitHub (también en mi perfil OpenDev.lab) 👇💻</pre>
           </div>
         
           <div class="net-card">
@@ -1141,17 +1249,20 @@ Comenta &quot;ISLA&quot; y te respondo con el link directo de GitHub (v2.0.0 gra
                 <button class="copy-btn" data-target="d11_instagram_reels">Copiar texto</button>
               </div>
             </div>
-            <pre id="d11_instagram_reels">Convertí mi celular viejo en un Stream Deck y panel táctil en vivo para mi laptop Windows — 100% Open Source y sin instalar apps en el teléfono.
+            <pre id="d11_instagram_reels">Una Dynamic Island para Windows 11 pensada específicamente para desarrolladores:
 
-Tiene widgets de CPU/RAM, música, Wi-Fi/Bluetooth, controles multi-monitor y tus apps con sus íconos reales (hasta juegos de Steam).
+• Notificaciones en vivo de Antigravity y Claude Code cuando terminan o piden aprobación.
+• GlassDrop: fotos y archivos del celular a la PC por Wi-Fi sin perder calidad.
+• GlassMesh: vinculá tu laptop y tu PC de escritorio en red local con PIN.
+• Control desde cualquier teléfono o tablet en el navegador, sin instalar apps móviles.
 
-Comentá &quot;ISLA&quot; y te mando el enlace de GitHub por DM 📩
+Guardalo y comentá &quot;DEV&quot; para recibir el enlace de GitHub (o mirá mi bio OpenDev.lab) 📩
 
-#opensource #programacion #setupdesk #windows11
+#programadores #inteligenciaartificial #opensource #vscode
 
 ---
 📌 PRIMER COMENTARIO:
-Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en tu PC, comentá &quot;ISLA&quot; o mirá el link en mi bio 👇</pre>
+Gratis y Open Source (MIT). Comentá &quot;DEV&quot; o descargalo desde mi bio OpenDev.lab 👇🔖</pre>
           </div>
         
           <div class="net-card">
@@ -1162,23 +1273,21 @@ Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en t
                 <button class="copy-btn" data-target="d11_facebook">Copiar texto</button>
               </div>
             </div>
-            <pre id="d11_facebook">﻿¿Tenés un celular viejo o una tablet guardada? La podés convertir en un Stream Deck y panel de control en vivo para tu PC con Windows, totalmente gratis.
+            <pre id="d11_facebook">Si programás en Windows 11, armé una Dynamic Island Open Source pensada para el día a día dev:
 
-Acabo de lanzar GlassIsland v2.0 (Open Source):
-- Abre tus apps y juegos (VS Code, YouTube, Steam) en 1 toque y podés reordenar los íconos arrastrando.
-- Muestra CPU, RAM, batería y música en tiempo real.
-- Controla Wi-Fi, Bluetooth, brillo, micrófono y doble monitor desde tu mano.
-- Funciona en el navegador del celular, sin instalar nada extra.
+- Te avisa en vivo cuando Antigravity o Claude Code terminan una tarea o esperan aprobación.
+- Recibe fotos, videos y PDFs desde el celular por Wi-Fi local sin cables ni compresión (GlassDrop).
+- Vincula dos computadoras en red local (Multi-PC GlassMesh).
+- Se controla desde cualquier celular o tablet sin instalar ninguna app móvil.
 
-Te dejé el link directo de descarga en GitHub en el primer comentario 👇
+Link de descarga gratis y repositorio en el primer comentario 👇
 
-#OpenSource #Windows #Programacion #Tecnologia
+#Programacion #InteligenciaArtificial #Windows11 #OpenSource
 
 ---
-📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ, NUNCA EN EL POST):
-Aquí tenés el repositorio oficial en GitHub (v2.0.0 gratis y código abierto) 👇
-https://github.com/hebertsb/glass-island
-Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+📌 PRIMER COMENTARIO:
+Catálogo oficial OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev
+Repositorio GitHub v2.0.0: https://github.com/hebertsb/glass-island/releases/tag/v2.0.0</pre>
           </div>
         
           <div class="net-card">
@@ -1189,16 +1298,10 @@ Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
                 <button class="copy-btn" data-target="d11_whatsapp_estado">Copiar texto</button>
               </div>
             </div>
-            <pre id="d11_whatsapp_estado">﻿[TEXTO PARA ESTADO DE WHATSAPP]
-Acabo de lanzar la v2.0 de mi proyecto Open Source 🚀
-Convertís cualquier celular viejo en un Stream Deck táctil para controlar tu Windows (apps, música, CPU, doble monitor).
-Escribime &quot;ISLA&quot; y te paso el link gratis 👇
+            <pre id="d11_whatsapp_estado">💻 Esta Dynamic Island para Windows 11 fue hecha para devs:
+Avisos en vivo de Antigravity/Claude Code + envío Wi-Fi sin cables + Multi-PC + control desde cualquier celular.
 
----
-[MENSAJE LISTO PARA REENVIAR / SIGUIENTE ESTADO]
-Aquí está el repo en GitHub de GlassIsland v2.0 (es gratis y Open Source, si le dejás una ⭐ me ayudás un montón):
-https://github.com/hebertsb/glass-island
-Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
           </div>
         
         </div>
@@ -1206,16 +1309,25 @@ Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-12">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 12 · Mié 23</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: LIMPIAR</span>
-          </div>
-          <h2>DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:14 — Íconos reales + Limpieza segura</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS/portada_oficial.png" alt="Portada Día 12" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 12 · Mié 23</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: LIMPIAR</span>
+              </div>
+              <h2>DC #6 (25s): Íconos reales, restos ocultos en AppData y node_modules viejos</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:14 — Íconos reales + Limpieza segura</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\06_PROGRAMAS_ICONOS_RESTOS_PROYECTOS\DiscoClaro_v2_06_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1304,16 +1416,25 @@ Gratis (Win/Mac/Linux) 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-13">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 13 · Jue 24</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: DROP</span>
-          </div>
-          <h2>#4: GlassDrop — AirDrop local gratis para Windows sin cables</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — AirDrop GRATIS para Windows</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/04_VIDEO_GLASSDROP_SIN_CABLES/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/04_VIDEO_GLASSDROP_SIN_CABLES/portada_oficial.png" alt="Portada Día 13" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 13 · Jue 24</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: DROP</span>
+              </div>
+              <h2>#4: GlassDrop — AirDrop local gratis para Windows sin cables</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — AirDrop GRATIS para Windows</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\04_VIDEO_GLASSDROP_SIN_CABLES\GlassIsland_v2_04_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1413,16 +1534,25 @@ Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-14">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 14 · Vie 25</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: SSD</span>
-          </div>
-          <h2>DC #2: Autopsia SSD (Docker WSL2 + Ollama IA)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:12 — 50 GB ocultos en tu SSD</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/02_AUTOPSIA_SSD_DOCKER_IA/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/02_AUTOPSIA_SSD_DOCKER_IA/portada_oficial.png" alt="Portada Día 14" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 14 · Vie 25</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: SSD</span>
+              </div>
+              <h2>DC #2: Autopsia SSD (Docker WSL2 + Ollama IA)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:12 — 50 GB ocultos en tu SSD</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\02_AUTOPSIA_SSD_DOCKER_IA\DiscoClaro_02_AutopsiaSSD_9x16.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1514,16 +1644,25 @@ Descargalo gratis 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-15">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 15 · Sáb 26</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: AGENTE</span>
-          </div>
-          <h2>#2: Controla Antigravity y Claude Code desde el celular</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — Agentes IA desde tu celular</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/02_VIDEO_AGENTES_IA_MOVIL/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/02_VIDEO_AGENTES_IA_MOVIL/portada_oficial.png" alt="Portada Día 15" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 15 · Sáb 26</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: AGENTE</span>
+              </div>
+              <h2>#2: Controla Antigravity y Claude Code desde el celular</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — Agentes IA desde tu celular</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\02_VIDEO_AGENTES_IA_MOVIL\GlassIsland_v2_02_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1621,16 +1760,25 @@ Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-16">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 16 · Dom 27</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: NVME</span>
-          </div>
-          <h2>DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:14 — Revisa tu SSD antes de perder todo</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/03_SALUD_NVME_ANTES_AHORA/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/03_SALUD_NVME_ANTES_AHORA/portada_oficial.png" alt="Portada Día 16" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 16 · Dom 27</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: NVME</span>
+              </div>
+              <h2>DC #3: Salud S.M.A.R.T. real de tu SSD NVMe antes de que muera</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:14 — Revisa tu SSD antes de perder todo</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\03_SALUD_NVME_ANTES_AHORA\DiscoClaro_03_SaludNVMe_9x16.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1722,16 +1870,25 @@ Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-17">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 17 · Lun 28</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: NOVA</span>
-          </div>
-          <h2>#6: Asistente por voz Nova + Cara animada + MCP en Windows 11</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — Asistente IA Nova en tu barra</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND/portada_oficial.png" alt="Portada Día 17" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 17 · Lun 28</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: NOVA</span>
+              </div>
+              <h2>#6: Asistente por voz Nova + Cara animada + MCP en Windows 11</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — Asistente IA Nova en tu barra</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\06_VIDEO_NOVA_VOZ_DYNAMIC_ISLAND\GlassIsland_v2_06_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1822,16 +1979,25 @@ Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-18">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 18 · Mar 29</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: DISCO</span>
-          </div>
-          <h2>DC #7 (Laptop 3D · 24s): Lanzamiento v2.0 — 3 niveles seguros sin romper el sistema</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\07_LAPTOP_3D_LANZAMIENTO_V2\DiscoClaro_v2_07_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\07_LAPTOP_3D_LANZAMIENTO_V2\DiscoClaro_v2_07_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — DiscoClaro v2.0 en Laptop 3D</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/07_LAPTOP_3D_LANZAMIENTO_V2/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/07_LAPTOP_3D_LANZAMIENTO_V2/portada_oficial.png" alt="Portada Día 18" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 18 · Mar 29</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: DISCO</span>
+              </div>
+              <h2>DC #7 (Laptop 3D · 24s): Lanzamiento v2.0 — 3 niveles seguros sin romper el sistema</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\07_LAPTOP_3D_LANZAMIENTO_V2\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — DiscoClaro v2.0 en Laptop 3D</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\07_LAPTOP_3D_LANZAMIENTO_V2\DiscoClaro_v2_07_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\07_LAPTOP_3D_LANZAMIENTO_V2\DiscoClaro_v2_07_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -1920,16 +2086,25 @@ GitHub DiscoClaro v2.0: https://github.com/hebertsb/discoclaro</pre>
     
       <section class="day-card" id="dia-19">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 19 · Mié 30</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: SEGURIDAD</span>
-          </div>
-          <h2>#3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:05 — Así aseguras tu PC por Wi-Fi</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/03_VIDEO_SEGURIDAD_QR_PIN/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/03_VIDEO_SEGURIDAD_QR_PIN/portada_oficial.png" alt="Portada Día 19" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 19 · Mié 30</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: SEGURIDAD</span>
+              </div>
+              <h2>#3: Seguridad nivel LAN (QR 1 uso + PIN 6 dígitos + Auto-Lock)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:05 — Así aseguras tu PC por Wi-Fi</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\03_VIDEO_SEGURIDAD_QR_PIN\GlassIsland_v2_03_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -2025,16 +2200,25 @@ Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-20">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 20 · Jue 31</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: DISCO</span>
-          </div>
-          <h2>DC #8 (Laptop 3D · 31s): Tour paso a paso — Mapa, SQLite, 3 niveles y Salud NVMe</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\08_LAPTOP_3D_TOUR_PASO_A_PASO\DiscoClaro_v2_08_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\08_LAPTOP_3D_TOUR_PASO_A_PASO\DiscoClaro_v2_08_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:23 — Tour completo + Salud NVMe</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/08_LAPTOP_3D_TOUR_PASO_A_PASO/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/08_LAPTOP_3D_TOUR_PASO_A_PASO/portada_oficial.png" alt="Portada Día 20" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 20 · Jue 31</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: DISCO</span>
+              </div>
+              <h2>DC #8 (Laptop 3D · 31s): Tour paso a paso — Mapa, SQLite, 3 niveles y Salud NVMe</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\08_LAPTOP_3D_TOUR_PASO_A_PASO\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:23 — Tour completo + Salud NVMe</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\08_LAPTOP_3D_TOUR_PASO_A_PASO\DiscoClaro_v2_08_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\08_LAPTOP_3D_TOUR_PASO_A_PASO\DiscoClaro_v2_08_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -2129,16 +2313,25 @@ Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-21">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 21 · Vie 1 Ene</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: FOCUS</span>
-          </div>
-          <h2>#7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — 4 trucos en tu Dynamic Island</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS/portada_oficial.png" alt="Portada Día 21" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 21 · Vie 1 Ene</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: FOCUS</span>
+              </div>
+              <h2>#7: 4 herramientas ocultas de Dynamic Island (Liquid Glass, Estante, Portapapeles, Focus)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — 4 trucos en tu Dynamic Island</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\07_VIDEO_DYNAMIC_ISLAND_4_HERRAMIENTAS\GlassIsland_v2_07_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -2230,16 +2423,25 @@ Liquid Glass reactivo a tu música + Estante de archivos + Portapapeles + Modo F
     
       <section class="day-card" id="dia-22">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 22 · Sáb 2 Ene</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: DISCO</span>
-          </div>
-          <h2>DC #9 (Laptop 3D · 25s): Programas y Restos + Terminal PowerShell Integrada</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL\DiscoClaro_v2_09_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL\DiscoClaro_v2_09_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:10 — Terminal Integrada + Cazador Restos</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL/portada_oficial.png" alt="Portada Día 22" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 22 · Sáb 2 Ene</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: DISCO</span>
+              </div>
+              <h2>DC #9 (Laptop 3D · 25s): Programas y Restos + Terminal PowerShell Integrada</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:10 — Terminal Integrada + Cazador Restos</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL\DiscoClaro_v2_09_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\09_LAPTOP_3D_FUNCIONES_PRO_TERMINAL\DiscoClaro_v2_09_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -2330,16 +2532,25 @@ Descargalo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-23">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 23 · Dom 3 Ene</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: TABLET</span>
-          </div>
-          <h2>#8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — Reordena apps como iOS en Windows</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET/portada_oficial.png" alt="Portada Día 23" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 23 · Dom 3 Ene</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: TABLET</span>
+              </div>
+              <h2>#8: Se adapta a cualquier pantalla (iPhone SE, Horizontal, Modo Jiggle iOS e iPad)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — Reordena apps como iOS en Windows</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\08_VIDEO_JIGGLE_MODO_HORIZONTAL_TABLET\GlassIsland_v2_08_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -2427,16 +2638,25 @@ Gratis y Open Source 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-24">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 24 · Lun 4 Ene</span>
-            <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
-            <span class="kw-pill">Palabra clave: DISCO</span>
-          </div>
-          <h2>DC #10 (GitHub 3D · 51s): Joya Open Source en GitHub — recorrido completo del repo v2.0</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\10_GITHUB_REPO_3D_SCROLL_V2\DiscoClaro_v2_10_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\10_GITHUB_REPO_3D_SCROLL_V2\DiscoClaro_v2_10_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:18 — Joya Open Source en GitHub</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/10_GITHUB_REPO_3D_SCROLL_V2/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/discoclaro/marketing_redes/10_GITHUB_REPO_3D_SCROLL_V2/portada_oficial.png" alt="Portada Día 24" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 24 · Lun 4 Ene</span>
+                <span class="prod-pill badge-dc">DiscoClaro v2.0</span>
+                <span class="kw-pill">Palabra clave: DISCO</span>
+              </div>
+              <h2>DC #10 (GitHub 3D · 51s): Joya Open Source en GitHub — recorrido completo del repo v2.0</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\10_GITHUB_REPO_3D_SCROLL_V2\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:18 — Joya Open Source en GitHub</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\10_GITHUB_REPO_3D_SCROLL_V2\DiscoClaro_v2_10_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\discoclaro\marketing_redes\10_GITHUB_REPO_3D_SCROLL_V2\DiscoClaro_v2_10_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -2527,16 +2747,25 @@ Miralo aquí 👉 https://opendev-lab.hebertsb08.workers.dev</pre>
     
       <section class="day-card" id="dia-25">
         <div class="day-header">
-          <div>
-            <span class="day-pill">Día 25 · Mar 5 Ene</span>
-            <span class="prod-pill badge-gi">GlassIsland v2.0</span>
-            <span class="kw-pill">Palabra clave: REPO</span>
-          </div>
-          <h2>#5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN</h2>
-          <div class="meta-paths">
-            <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4</code></div>
-            <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4</code></div>
-            <div><strong>Portada sugerida:</strong> 0:04 — 4 mejoras nuevas + Multi-PC</div>
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/05_VIDEO_MULTI_PC_OPEN_SOURCE/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/05_VIDEO_MULTI_PC_OPEN_SOURCE/portada_oficial.png" alt="Portada Día 25" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 25 · Mar 5 Ene</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: REPO</span>
+              </div>
+              <h2>#5: Release v2.0 — 4 mejoras nuevas + Multi-PC GlassMesh LAN</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:04 — 4 mejoras nuevas + Multi-PC</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\05_VIDEO_MULTI_PC_OPEN_SOURCE\GlassIsland_v2_05_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="nets-grid">
@@ -2628,6 +2857,121 @@ Escribime &quot;REPO&quot; y te paso el link 👇
 ---
 [SIGUIENTE ESTADO / LINK]
 GlassIsland v2.0.0 en GitHub:
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+        </div>
+      </section>
+    
+      <section class="day-card" id="dia-26">
+        <div class="day-header">
+          <div class="day-top-flex">
+            <a class="cover-thumb-wrap" href="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/01_VIDEO_STREAM_DECK_GRATIS/portada_oficial.png" target="_blank" title="Clic para abrir portada oficial 1080×1920">
+              <img class="cover-thumb" src="file:///d:/UNIVERSIDAD/proyectos_Personales/glass-island/marketing_v2/01_VIDEO_STREAM_DECK_GRATIS/portada_oficial.png" alt="Portada Día 26" loading="lazy" />
+              <span class="cover-cap">Portada PNG · 1080×1920</span>
+            </a>
+            <div class="day-meta-col">
+              <div>
+                <span class="day-pill">Día 26 · Mié 6 Ene</span>
+                <span class="prod-pill badge-gi">GlassIsland v2.0</span>
+                <span class="kw-pill">Palabra clave: ISLA</span>
+              </div>
+              <h2>#1: Tu celular viejo como Stream Deck ($150 vs $0 · Edición Clásica)</h2>
+              <div class="meta-paths">
+                <div><strong>Portada PNG oficial (subir en TikTok / IG):</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\portada_oficial.png</code></div>
+                <div><strong>Alternativa manual (segundo + texto):</strong> 0:03 — $150 vs $0 · Stream Deck GRATIS</div>
+                <div><strong>MP4 TikTok / IG / FB:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_TikTok_Reels_Shorts.mp4</code></div>
+                <div><strong>MP4 WhatsApp:</strong> <code>d:\UNIVERSIDAD\proyectos_Personales\glass-island\marketing_v2\01_VIDEO_STREAM_DECK_GRATIS\GlassIsland_v2_01_WhatsApp_Estado.mp4</code></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nets-grid">
+          
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">TikTok</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d26_tiktok" /> Publicado</label>
+                <button class="copy-btn" data-target="d26_tiktok">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d26_tiktok">Estaba por gastar $150 en un Stream Deck, así que mejor programé GlassIsland v2.0 gratis y Open Source para usar cualquier celular o tablet vieja como panel de control de Windows.
+
+Comenta &quot;ISLA&quot; y te paso el repo de GitHub 👇
+
+#opensource #windows #programacion #setup
+
+---
+📌 PRIMER COMENTARIO FIJADO (publicarlo apenas subas el video):
+Comenta &quot;ISLA&quot; y te respondo con el link directo de GitHub (v2.0.0 gratis y sin suscripciones) 👇🔥</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Instagram Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d26_instagram_reels" /> Publicado</label>
+                <button class="copy-btn" data-target="d26_instagram_reels">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d26_instagram_reels">Convertí mi celular viejo en un Stream Deck y panel táctil en vivo para mi laptop Windows — 100% Open Source y sin instalar apps en el teléfono.
+
+Tiene widgets de CPU/RAM, música, Wi-Fi/Bluetooth, controles multi-monitor y tus apps con sus íconos reales (hasta juegos de Steam).
+
+Comentá &quot;ISLA&quot; y te mando el enlace de GitHub por DM 📩
+
+#opensource #programacion #setupdesk #windows11
+
+---
+📌 PRIMER COMENTARIO:
+Acabo de lanzar la v2.0.0 en GitHub totalmente gratis. Si la querés probar en tu PC, comentá &quot;ISLA&quot; o mirá el link en mi bio 👇</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Facebook Reels</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d26_facebook" /> Publicado</label>
+                <button class="copy-btn" data-target="d26_facebook">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d26_facebook">﻿¿Tenés un celular viejo o una tablet guardada? La podés convertir en un Stream Deck y panel de control en vivo para tu PC con Windows, totalmente gratis.
+
+Acabo de lanzar GlassIsland v2.0 (Open Source):
+- Abre tus apps y juegos (VS Code, YouTube, Steam) en 1 toque y podés reordenar los íconos arrastrando.
+- Muestra CPU, RAM, batería y música en tiempo real.
+- Controla Wi-Fi, Bluetooth, brillo, micrófono y doble monitor desde tu mano.
+- Funciona en el navegador del celular, sin instalar nada extra.
+
+Te dejé el link directo de descarga en GitHub en el primer comentario 👇
+
+#OpenSource #Windows #Programacion #Tecnologia
+
+---
+📌 PRIMER COMENTARIO (PONER EL LINK AQUÍ, NUNCA EN EL POST):
+Aquí tenés el repositorio oficial en GitHub (v2.0.0 gratis y código abierto) 👇
+https://github.com/hebertsb/glass-island
+Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
+          </div>
+        
+          <div class="net-card">
+            <div class="net-head">
+              <span class="net-name">Estado de WhatsApp</span>
+              <div class="net-actions">
+                <label class="done-chk"><input type="checkbox" data-key="d26_whatsapp_estado" /> Publicado</label>
+                <button class="copy-btn" data-target="d26_whatsapp_estado">Copiar texto</button>
+              </div>
+            </div>
+            <pre id="d26_whatsapp_estado">﻿[TEXTO PARA ESTADO DE WHATSAPP]
+Acabo de lanzar la v2.0 de mi proyecto Open Source 🚀
+Convertís cualquier celular viejo en un Stream Deck táctil para controlar tu Windows (apps, música, CPU, doble monitor).
+Escribime &quot;ISLA&quot; y te paso el link gratis 👇
+
+---
+[MENSAJE LISTO PARA REENVIAR / SIGUIENTE ESTADO]
+Aquí está el repo en GitHub de GlassIsland v2.0 (es gratis y Open Source, si le dejás una ⭐ me ayudás un montón):
 https://github.com/hebertsb/glass-island
 Catálogo completo OpenDev.lab: https://opendev-lab.hebertsb08.workers.dev</pre>
           </div>

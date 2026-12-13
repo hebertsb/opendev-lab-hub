@@ -32,9 +32,9 @@ window.HUB_CONFIG = {
       "origin": "own",
       "category": "ia",
       "name": "OpenDev UI Studio",
-      "badge": "v1.11.0",
+      "badge": "v2.0.0",
       "tagline": "Suite Open Source multi-agente para interfaces con física viva y cero clichés de IA.",
-      "description": "Plugin multi-agente (Antigravity, Claude Code, Codex, Cursor y Windsurf) con Esfera 3D, Dock elástico SVG, Láminas expansibles y 6 ambientes vivos.",
+      "description": "Suite Open Source multi-agente con 12 estilos maestros (6 Webs & Landings + 6 Dashboards), adaptador de marca de cliente (client-brand-adapter), Galería Showcase Interactiva con videos en vivo e instalación en 1 comando.",
       "highlights": [
         "Esfera 3D arrastrable, Dock elástico SVG y Láminas expansibles",
         "Instalación en 1 comando para 5 agentes IA",

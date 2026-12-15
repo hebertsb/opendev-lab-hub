@@ -130,6 +130,7 @@
 
           <nav class="workspace-nav" id="workspaceNav">
             <button type="button" class="nav-pill active" data-view="catalog">Catálogo</button>
+            <button type="button" class="nav-pill" data-view="analytics">Estadísticas</button>
             <button type="button" class="nav-pill" data-view="profile">Perfil y Seguridad</button>
           </nav>
 
@@ -314,7 +315,74 @@
           </div>
         </div>
 
-        <!-- VISTA 2: PERFIL FORMAL, CAMBIO DE CONTRASEÑA, 2FA Y GOOGLE -->
+        <!-- VISTA 2: ESTADÍSTICAS Y ANALÍTICA NATIVA (CLOUDFLARE KV) -->
+        <div id="viewAnalytics" class="analytics-grid hidden">
+          <div class="analytics-topbar full-span">
+            <div>
+              <h2>Estadísticas de OpenDev.lab</h2>
+              <p id="analyticsUpdated">Analítica nativa en Cloudflare KV · Sin trackers externos ni IPs guardadas.</p>
+            </div>
+            <div class="analytics-actions">
+              <button type="button" class="btn dark small" id="refreshAnalyticsBtn">Actualizar</button>
+              <button type="button" class="btn danger-ghost small" id="resetAnalyticsBtn">Reiniciar contador</button>
+            </div>
+          </div>
+
+          <div class="kpi-strip full-span">
+            <div class="kpi-card">
+              <span class="kpi-label">VISITAS TOTALES</span>
+              <strong class="kpi-value" id="kpiTotalVisits">0</strong>
+              <span class="kpi-sub">Sesiones reales acumuladas</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">VISITAS HOY</span>
+              <strong class="kpi-value accent-green" id="kpiTodayVisits">0</strong>
+              <span class="kpi-sub">Hora Bolivia (UTC-4)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">ÚLTIMOS 7 DÍAS</span>
+              <strong class="kpi-value accent-blue" id="kpi7dVisits">0</strong>
+              <span class="kpi-sub">Tráfico semanal</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">CLICS EN PROYECTOS</span>
+              <strong class="kpi-value accent-pink" id="kpiTotalClicks">0</strong>
+              <span class="kpi-sub">Descargas y repos abiertos</span>
+            </div>
+          </div>
+
+          <section class="panel full-span">
+            <div class="panel-head">
+              <div>
+                <h2>Actividad últimos 7 días</h2>
+                <p>Visitas diarias (azul) y clics en botones de proyectos (esmeralda).</p>
+              </div>
+            </div>
+            <div class="bar-chart-7d" id="analyticsChart7d"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Ranking de proyectos</h2>
+                <p>Cuáles proyectos exploran y descargan más tus visitantes.</p>
+              </div>
+            </div>
+            <div class="rank-list" id="analyticsTopProjects"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Top países</h2>
+                <p>Detectado automáticamente en el borde de Cloudflare sin guardar IPs.</p>
+              </div>
+            </div>
+            <div class="rank-list" id="analyticsTopCountries"></div>
+          </section>
+        </div>
+
+        <!-- VISTA 3: PERFIL FORMAL, CAMBIO DE CONTRASEÑA, 2FA Y GOOGLE -->
         <div id="viewProfile" class="profile-grid hidden">
           <!-- PERFIL DEL ADMINISTRADOR -->
           <section class="panel">

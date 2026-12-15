@@ -191,14 +191,118 @@
     updateLivePreview();
   }
 
-  // Navegación Catálogo <-> Perfil y Seguridad
+  // Navegación Catálogo <-> Estadísticas <-> Perfil y Seguridad
   function switchView(view) {
     $("workspaceNav").querySelectorAll(".nav-pill").forEach((b) => {
       b.classList.toggle("active", b.dataset.view === view);
     });
     $("viewCatalog").classList.toggle("hidden", view !== "catalog");
+    $("viewAnalytics").classList.toggle("hidden", view !== "analytics");
     $("viewProfile").classList.toggle("hidden", view !== "profile");
+    if (view === "analytics") loadAdminAnalytics();
   }
+
+  function renderAdminAnalytics(data) {
+    const fmt = (n) => Number(n || 0).toLocaleString("es-BO");
+    $("kpiTotalVisits").textContent = fmt(data.totalVisits);
+    $("kpiTodayVisits").textContent = fmt(data.todayVisits);
+    $("kpi7dVisits").textContent = fmt(data.last7DaysTotal);
+    $("kpiTotalClicks").textContent = fmt(data.totalProjectClicks);
+    if (data.updatedAt) {
+      $("analyticsUpdated").textContent = `Actualizado: ${new Date(data.updatedAt).toLocaleString("es-BO")} · Analítica nativa en Cloudflare KV.`;
+    }
+
+    // 7-day bar chart
+    const days = data.last7Days || [];
+    const maxVal = Math.max(1, ...days.map((d) => Math.max(d.visits, d.clicks)));
+    $("analyticsChart7d").innerHTML = days
+      .map((d) => {
+        const vh = Math.max(5, Math.round((d.visits / maxVal) * 100));
+        const ch = d.clicks > 0 ? Math.max(5, Math.round((d.clicks / maxVal) * 100)) : 3;
+        return `
+          <div class="bar-col" title="${d.date}: ${d.visits} visitas · ${d.clicks} clics">
+            <span class="bar-val">${d.visits}</span>
+            <div class="bar-stack">
+              <div class="bar-fill visits" style="height:${vh}%;"></div>
+              <div class="bar-fill clicks" style="height:${ch}%;"></div>
+            </div>
+            <span class="bar-lbl">${d.label}</span>
+          </div>
+        `;
+      })
+      .join("");
+
+    // Top projects
+    const projs = data.topProjects || [];
+    if (!projs.length) {
+      $("analyticsTopProjects").innerHTML = `<div class="rank-empty">Aún no hay clics o vistas de proyectos registrados. En cuanto alguien navegue tu web aparecerán aquí.</div>`;
+    } else {
+      const maxP = Math.max(1, ...projs.map((p) => p.clicks + p.views));
+      $("analyticsTopProjects").innerHTML = projs
+        .map((p) => {
+          const pct = Math.max(6, Math.round(((p.clicks + p.views) / maxP) * 100));
+          return `
+            <div class="rank-row">
+              <div class="rank-head">
+                <span>${p.name}</span>
+                <span class="rank-meta">${fmt(p.views)} vistas · ${fmt(p.clicks)} clics</span>
+              </div>
+              <div class="rank-track"><div class="rank-fill" style="width:${pct}%;"></div></div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    // Top countries
+    const countries = data.topCountries || [];
+    if (!countries.length) {
+      $("analyticsTopCountries").innerHTML = `<div class="rank-empty">Todavía no hay visitas registradas por país.</div>`;
+    } else {
+      $("analyticsTopCountries").innerHTML = countries
+        .map(
+          (c) => `
+          <div class="rank-row">
+            <div class="rank-head">
+              <span>${c.name} <small style="color:var(--muted);font-weight:600;">(${c.code})</small></span>
+              <span class="rank-meta">${fmt(c.visits)} (${c.pct}%)</span>
+            </div>
+            <div class="rank-track"><div class="rank-fill" style="width:${Math.max(5, c.pct)}%;"></div></div>
+          </div>
+        `,
+        )
+        .join("");
+    }
+  }
+
+  async function loadAdminAnalytics() {
+    try {
+      const { ok, data } = await apiFetch("/api/analytics/admin");
+      if (ok && data.ok) {
+        renderAdminAnalytics(data);
+      } else {
+        showToast(data.error || "No se pudieron cargar las estadísticas.", "err");
+      }
+    } catch {
+      showToast("Error al conectar con el Worker para cargar estadísticas.", "err");
+    }
+  }
+
+  $("refreshAnalyticsBtn").addEventListener("click", async () => {
+    await loadAdminAnalytics();
+    showToast("Estadísticas actualizadas.", "ok");
+  });
+
+  $("resetAnalyticsBtn").addEventListener("click", async () => {
+    if (!confirm("¿Seguro que querés reiniciar el contador de visitas y clics a 0?")) return;
+    const { ok, data } = await apiFetch("/api/analytics/reset", { method: "POST" });
+    if (ok && data.ok) {
+      await loadAdminAnalytics();
+      showToast("Contador reiniciado a cero.", "ok");
+    } else {
+      showToast(data.error || "No se pudo reiniciar el contador.", "err");
+    }
+  });
 
   $("workspaceNav").addEventListener("click", (e) => {
     const btn = e.target.closest(".nav-pill");

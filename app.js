@@ -37,6 +37,96 @@
   let activeIndex = 0;
   let activeFilter = "all";
   let searchQuery = "";
+  let analyticsCache = { totalVisits: 0, todayVisits: 0, projects: {} };
+  const viewedInSession = new Set();
+
+  function projectSlug(p) {
+    return String(p?.id || p?.name || "app")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+  }
+
+  function formatNum(n) {
+    return Number(n || 0).toLocaleString("es-BO");
+  }
+
+  function paintVisitorPill() {
+    const cntEl = document.getElementById("visitCountText");
+    const todayEl = document.getElementById("visitTodayText");
+    if (!cntEl || !todayEl) return;
+    const total = Number(analyticsCache.totalVisits || 0);
+    const today = Number(analyticsCache.todayVisits || 0);
+    cntEl.textContent = `${formatNum(total)} ${total === 1 ? "visita" : "visitas"}`;
+    todayEl.textContent = `${formatNum(today)} hoy`;
+  }
+
+  function sendAnalyticsHit(payload) {
+    const isHttp = location.protocol === "http:" || location.protocol === "https:";
+    if (!isHttp) return;
+    try {
+      const body = JSON.stringify(payload);
+      if (payload.type === "project_click" && navigator.sendBeacon) {
+        navigator.sendBeacon("/api/analytics/hit", new Blob([body], { type: "text/plain" }));
+        return;
+      }
+      fetch("/api/analytics/hit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body,
+        keepalive: true,
+      })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          if (d && d.ok) {
+            analyticsCache = d;
+            paintVisitorPill();
+            renderCatalog();
+          }
+        })
+        .catch(() => {});
+    } catch (_) {}
+  }
+
+  function trackProjectView(p) {
+    if (!p) return;
+    const pid = projectSlug(p);
+    if (viewedInSession.has(pid)) return;
+    viewedInSession.add(pid);
+    sendAnalyticsHit({ type: "project_view", projectId: pid, projectName: p.name });
+  }
+
+  function trackProjectClick(p) {
+    if (!p) return;
+    const pid = projectSlug(p);
+    sendAnalyticsHit({ type: "project_click", projectId: pid, projectName: p.name });
+  }
+
+  function initAnalytics() {
+    const isHttp = location.protocol === "http:" || location.protocol === "https:";
+    if (!isHttp) {
+      paintVisitorPill();
+      return;
+    }
+    const alreadyVisited = sessionStorage.getItem("opendev_visited_v1");
+    if (!alreadyVisited) {
+      sessionStorage.setItem("opendev_visited_v1", "1");
+      sendAnalyticsHit({ type: "visit" });
+    } else {
+      fetch("/api/analytics/public")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          if (d && d.ok) {
+            analyticsCache = d;
+            paintVisitorPill();
+            renderCatalog();
+          }
+        })
+        .catch(() => {});
+    }
+  }
 
   // SVG vectoriales limpios (cero emojis)
   const SOCIAL_SVG = {
@@ -110,7 +200,11 @@
       spotlightEl.classList.remove("pulse-swap");
       void spotlightEl.offsetWidth;
       spotlightEl.classList.add("pulse-swap");
+      trackProjectView(p);
     }
+
+    spotPrimary.onclick = () => trackProjectClick(p);
+    spotSecondary.onclick = () => trackProjectClick(p);
 
     orbitPills.querySelectorAll(".orbit-dot").forEach((dot, i) => {
       dot.classList.toggle("active", i === activeIndex);
@@ -290,10 +384,10 @@
             <div class="blade-details">
               <p class="blade-desc">${p.description}</p>
               <div class="blade-actions">
-                <a class="blade-btn solid" href="${p.primaryAction.url}" target="_blank" rel="noopener noreferrer">${p.primaryAction.label}</a>
+                <a class="blade-btn solid" data-track-pid="${projectSlug(p)}" data-track-pname="${p.name}" href="${p.primaryAction.url}" target="_blank" rel="noopener noreferrer">${p.primaryAction.label}</a>
                 ${
                   p.secondaryAction
-                    ? `<a class="blade-btn ghost" href="${p.secondaryAction.url}" target="_blank" rel="noopener noreferrer">${p.secondaryAction.label}</a>`
+                    ? `<a class="blade-btn ghost" data-track-pid="${projectSlug(p)}" data-track-pname="${p.name}" href="${p.secondaryAction.url}" target="_blank" rel="noopener noreferrer">${p.secondaryAction.label}</a>`
                     : ""
                 }
               </div>
@@ -309,13 +403,19 @@
     .join("");
 
   const bladeNodes = Array.from(bladesEl.querySelectorAll(".blade"));
-  bladeNodes.forEach((blade) => {
+  bladeNodes.forEach((blade, idx) => {
     const activate = () => {
       bladeNodes.forEach((b) => b.classList.remove("expanded"));
       blade.classList.add("expanded");
+      trackProjectView(ownProjects[idx]);
     };
     blade.addEventListener("mouseenter", activate);
     blade.addEventListener("click", activate);
+  });
+  bladesEl.querySelectorAll("[data-track-pid]").forEach((lnk) => {
+    lnk.addEventListener("click", () => {
+      sendAnalyticsHit({ type: "project_click", projectId: lnk.dataset.trackPid, projectName: lnk.dataset.trackPname });
+    });
   });
 
   // --- DOCK ELÁSTICO + CUERDA ANIMADA + FILTRO CATÁLOGO ---
@@ -376,7 +476,11 @@
 
     fluidGrid.innerHTML = filtered
       .map(
-        (p) => `
+        (p) => {
+          const pid = projectSlug(p);
+          const pStat = analyticsCache.projects?.[pid];
+          const interestCount = pStat ? Number(pStat.views || 0) + Number(pStat.clicks || 0) : 0;
+          return `
       <article class="catalog-card" style="--card-accent:${p.accent};">
         <div class="catalog-banner" style="background:${p.gradient};">
           ${renderMediaInner(p, false)}
@@ -389,22 +493,34 @@
           <p class="catalog-desc">${p.description}</p>
           <div class="catalog-tags">
             ${p.highlights.map((h) => `<span class="catalog-tag">${h}</span>`).join("")}
+            ${
+              interestCount > 0
+                ? `<span class="card-views-pill"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>${formatNum(interestCount)}</span>`
+                : ""
+            }
           </div>
           <div class="catalog-footer">
-            <a class="catalog-link" style="background:${p.gradient};" href="${p.primaryAction.url}" target="_blank" rel="noopener noreferrer">
+            <a class="catalog-link" data-track-pid="${pid}" data-track-pname="${p.name}" style="background:${p.gradient};" href="${p.primaryAction.url}" target="_blank" rel="noopener noreferrer">
               ${p.primaryAction.label}
             </a>
             ${
               p.secondaryAction
-                ? `<a class="catalog-link muted" href="${p.secondaryAction.url}" target="_blank" rel="noopener noreferrer">Código</a>`
+                ? `<a class="catalog-link muted" data-track-pid="${pid}" data-track-pname="${p.name}" href="${p.secondaryAction.url}" target="_blank" rel="noopener noreferrer">Código</a>`
                 : ""
             }
           </div>
         </div>
       </article>
-    `,
+    `;
+        },
       )
       .join("");
+
+    fluidGrid.querySelectorAll("[data-track-pid]").forEach((lnk) => {
+      lnk.addEventListener("click", () => {
+        sendAnalyticsHit({ type: "project_click", projectId: lnk.dataset.trackPid, projectName: lnk.dataset.trackPname });
+      });
+    });
 
     // Micro tilt 3D suave al pasar el cursor
     fluidGrid.querySelectorAll(".catalog-card").forEach((card) => {
@@ -473,5 +589,6 @@
   }, 550);
 
   renderCatalog();
+  initAnalytics();
   requestAnimationFrame(() => positionIndicator(tabs[0], false));
 })();

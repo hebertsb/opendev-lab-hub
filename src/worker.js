@@ -11,6 +11,166 @@
 
 const COOKIE_NAME = "opendev_session";
 const KV_AUTH_KEY = "admin_auth_v1";
+const KV_ANALYTICS_KEY = "site_analytics_v1";
+
+const COUNTRY_NAMES = {
+  BO: "Bolivia",
+  MX: "México",
+  AR: "Argentina",
+  CO: "Colombia",
+  PE: "Perú",
+  CL: "Chile",
+  ES: "España",
+  US: "Estados Unidos",
+  EC: "Ecuador",
+  PY: "Paraguay",
+  UY: "Uruguay",
+  VE: "Venezuela",
+  BR: "Brasil",
+  GT: "Guatemala",
+  CR: "Costa Rica",
+  DO: "Rep. Dominicana",
+  PA: "Panamá",
+  HN: "Honduras",
+  SV: "El Salvador",
+  NI: "Nicaragua",
+};
+
+function createEmptyAnalytics() {
+  return {
+    totalVisits: 0,
+    totalProjectClicks: 0,
+    daily: {},
+    projects: {},
+    countries: {},
+    updatedAt: new Date().toISOString(),
+  };
+}
+
+function getDayKey(daysAgo = 0) {
+  // Ajuste UTC-4 (hora Bolivia) para que "hoy" coincida con tu día real
+  const d = new Date(Date.now() - 4 * 3600 * 1000 - daysAgo * 86400 * 1000);
+  return d.toISOString().slice(0, 10);
+}
+
+function isLikelyBot(ua) {
+  const s = String(ua || "").toLowerCase();
+  if (!s) return true;
+  return /bot|crawler|spider|slurp|curl|wget|headless|lighthouse|pingdom|uptime|facebookexternalhit|whatsapp|telegrambot|discordbot|preview/.test(s);
+}
+
+async function loadAnalytics(env) {
+  if (env.AUTH_KV) {
+    const raw = await env.AUTH_KV.get(KV_ANALYTICS_KEY);
+    if (raw) {
+      try {
+        const parsed = JSON.parse(raw);
+        return {
+          totalVisits: Number(parsed.totalVisits || 0),
+          totalProjectClicks: Number(parsed.totalProjectClicks || 0),
+          daily: parsed.daily && typeof parsed.daily === "object" ? parsed.daily : {},
+          projects: parsed.projects && typeof parsed.projects === "object" ? parsed.projects : {},
+          countries: parsed.countries && typeof parsed.countries === "object" ? parsed.countries : {},
+          updatedAt: parsed.updatedAt || new Date().toISOString(),
+        };
+      } catch {
+        // fallback vacío si KV corrupto
+      }
+    }
+  }
+  return createEmptyAnalytics();
+}
+
+async function saveAnalytics(env, stats) {
+  // Mantener solo los últimos 45 días en daily para no crecer indefinidamente
+  const keys = Object.keys(stats.daily || {}).sort();
+  if (keys.length > 45) {
+    for (const oldKey of keys.slice(0, keys.length - 45)) {
+      delete stats.daily[oldKey];
+    }
+  }
+  stats.updatedAt = new Date().toISOString();
+  if (env.AUTH_KV) {
+    await env.AUTH_KV.put(KV_ANALYTICS_KEY, JSON.stringify(stats));
+  }
+}
+
+function buildPublicAnalytics(stats) {
+  const today = getDayKey(0);
+  const projOut = {};
+  for (const [id, info] of Object.entries(stats.projects || {})) {
+    projOut[id] = {
+      views: Number(info?.views || 0),
+      clicks: Number(info?.clicks || 0),
+    };
+  }
+  return {
+    ok: true,
+    totalVisits: Number(stats.totalVisits || 0),
+    todayVisits: Number(stats.daily?.[today]?.visits || 0),
+    totalProjectClicks: Number(stats.totalProjectClicks || 0),
+    projects: projOut,
+  };
+}
+
+function buildAdminAnalytics(stats) {
+  const today = getDayKey(0);
+  const last7Days = [];
+  let last7Total = 0;
+  let last7Clicks = 0;
+  const dayNames = ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"];
+
+  for (let i = 6; i >= 0; i--) {
+    const key = getDayKey(i);
+    const entry = stats.daily?.[key] || { visits: 0, clicks: 0 };
+    const dt = new Date(`${key}T12:00:00Z`);
+    const v = Number(entry.visits || 0);
+    const c = Number(entry.clicks || 0);
+    last7Total += v;
+    last7Clicks += c;
+    last7Days.push({
+      date: key,
+      label: i === 0 ? "Hoy" : `${dayNames[dt.getUTCDay()]} ${key.slice(8, 10)}`,
+      visits: v,
+      clicks: c,
+    });
+  }
+
+  const topProjects = Object.entries(stats.projects || {})
+    .map(([id, info]) => ({
+      id,
+      name: info?.name || id,
+      views: Number(info?.views || 0),
+      clicks: Number(info?.clicks || 0),
+    }))
+    .sort((a, b) => b.clicks * 2 + b.views - (a.clicks * 2 + a.views))
+    .slice(0, 15);
+
+  const totalCountryHits = Object.values(stats.countries || {}).reduce((s, n) => s + Number(n || 0), 0) || 1;
+  const topCountries = Object.entries(stats.countries || {})
+    .map(([code, count]) => ({
+      code,
+      name: COUNTRY_NAMES[code] || (code === "XX" ? "Otros / Local" : code),
+      visits: Number(count || 0),
+      pct: Math.round((Number(count || 0) / totalCountryHits) * 100),
+    }))
+    .sort((a, b) => b.visits - a.visits)
+    .slice(0, 10);
+
+  return {
+    ok: true,
+    hasKv: Boolean(true),
+    totalVisits: Number(stats.totalVisits || 0),
+    todayVisits: Number(stats.daily?.[today]?.visits || 0),
+    last7DaysTotal: last7Total,
+    last7DaysClicks: last7Clicks,
+    totalProjectClicks: Number(stats.totalProjectClicks || 0),
+    last7Days,
+    topProjects,
+    topCountries,
+    updatedAt: stats.updatedAt,
+  };
+}
 
 const GLOBAL_THEMES = [
   "aurora-pearl",
@@ -547,6 +707,60 @@ export default {
           });
         }
 
+        // --- ANALÍTICA NATIVA PRIVADA (CONTADOR PÚBLICO + TRACKEO PROYECTOS/PAÍSES) ---
+        if (url.pathname === "/api/analytics/public" && request.method === "GET") {
+          const stats = await loadAnalytics(env);
+          return jsonRes(buildPublicAnalytics(stats));
+        }
+
+        if (url.pathname === "/api/analytics/hit" && request.method === "POST") {
+          const ua = request.headers.get("User-Agent") || "";
+          const rawText = await request.text().catch(() => "");
+          let body = {};
+          try {
+            body = rawText ? JSON.parse(rawText) : {};
+          } catch {
+            body = {};
+          }
+
+          const stats = await loadAnalytics(env);
+          if (isLikelyBot(ua)) {
+            return jsonRes(buildPublicAnalytics(stats));
+          }
+
+          const type = String(body.type || "visit");
+          const today = getDayKey(0);
+          if (!stats.daily[today]) stats.daily[today] = { visits: 0, clicks: 0 };
+
+          if (type === "visit") {
+            stats.totalVisits += 1;
+            stats.daily[today].visits += 1;
+            const country = String(request.cf?.country || "XX").toUpperCase().slice(0, 2);
+            stats.countries[country] = Number(stats.countries[country] || 0) + 1;
+            await saveAnalytics(env, stats);
+          } else if (type === "project_view" || type === "project_click") {
+            const pid = String(body.projectId || "")
+              .toLowerCase()
+              .replace(/[^a-z0-9_-]/g, "")
+              .slice(0, 64);
+            const pname = String(body.projectName || pid).trim().slice(0, 80);
+            if (pid) {
+              if (!stats.projects[pid]) stats.projects[pid] = { name: pname, views: 0, clicks: 0 };
+              if (pname) stats.projects[pid].name = pname;
+              if (type === "project_view") {
+                stats.projects[pid].views += 1;
+              } else {
+                stats.projects[pid].clicks += 1;
+                stats.totalProjectClicks += 1;
+                stats.daily[today].clicks += 1;
+              }
+              await saveAnalytics(env, stats);
+            }
+          }
+
+          return jsonRes(buildPublicAnalytics(stats));
+        }
+
         // --- ENDPOINT MCP REMOTO (/api/mcp, PROTEGIDO CON MCP_BEARER_TOKEN) ---
         if (url.pathname === "/api/mcp" && request.method === "POST") {
           const expected = (env.MCP_BEARER_TOKEN || "").trim();
@@ -709,6 +923,20 @@ export default {
             }),
           });
           return jsonRes({ ok: true, path: `./${assetPath}` });
+        }
+
+        // Analítica detallada para el Panel Admin (protegido por sesión)
+        if (url.pathname === "/api/analytics/admin" && request.method === "GET") {
+          const stats = await loadAnalytics(env);
+          const payload = buildAdminAnalytics(stats);
+          payload.hasKv = Boolean(env.AUTH_KV);
+          return jsonRes(payload);
+        }
+
+        if (url.pathname === "/api/analytics/reset" && request.method === "POST") {
+          const empty = createEmptyAnalytics();
+          await saveAnalytics(env, empty);
+          return jsonRes({ ok: true, message: "Contador reiniciado a cero." });
         }
 
         return jsonRes({ ok: false, error: "Ruta API no encontrada." }, 404);

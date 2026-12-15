@@ -181,7 +181,18 @@
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <span id="footerName">OpenDev.lab</span>
+        <div class="footer-left">
+          <span id="footerName">OpenDev.lab</span>
+          <span class="visit-counter-pill" id="visitCounterPill" title="Contador nativo de visitas en Cloudflare">
+            <span class="visit-live-dot" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <span id="visitCountText">— visitas</span>
+            <span class="visit-today-sep" id="visitTodayWrap">· <strong id="visitTodayText">0 hoy</strong></span>
+          </span>
+        </div>
         <div class="footer-right">
           <span>Código abierto real, cero intermediarios.</span>
           <a href="./admin.html" class="footer-admin-btn" title="Acceso administrador" aria-label="Acceso administrador">
